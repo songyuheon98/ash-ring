@@ -54,7 +54,7 @@ class Vector3 {
 }
 class Vector2 { constructor(x, y) { this.x = x || 0; this.y = y || 0; } set(x, y) { this.x = x; this.y = y; return this; } copy(v) { return this.set(v.x, v.y); } clone() { return new Vector2(this.x, this.y); } length() { return Math.hypot(this.x, this.y); } }
 class Quaternion {
-  constructor(x, y, z, w) { this.x = x || 0; this.y = y || 0; this.z = z || 0; this.w = w === undefined ? 1 : w; }
+  constructor(x, y, z, w) { this.isQuaternion = true; this.x = x || 0; this.y = y || 0; this.z = z || 0; this.w = w === undefined ? 1 : w; }
   set(x, y, z, w) { this.x = x; this.y = y; this.z = z; this.w = w; return this; } copy(q) { return this.set(q.x, q.y, q.z, q.w); } clone() { return new Quaternion(this.x, this.y, this.z, this.w); } identity() { return this.set(0, 0, 0, 1); }
   setFromEuler(e) { const c1 = Math.cos(e.x / 2), c2 = Math.cos(e.y / 2), c3 = Math.cos(e.z / 2), s1 = Math.sin(e.x / 2), s2 = Math.sin(e.y / 2), s3 = Math.sin(e.z / 2), p = e.order === 'YXZ' ? [1, 1, -1, -1] : e.order === 'ZXY' ? [-1, 1, 1, -1] : [1, -1, 1, -1]; const a = s1 * c2 * c3, b = c1 * s2 * s3, c = c1 * s2 * c3, d = s1 * c2 * s3, g = c1 * c2 * s3, h = s1 * s2 * c3, i = c1 * c2 * c3, j = s1 * s2 * s3; return e.order === 'YXZ' ? this.set(a + b, c - d, g - h, i + j) : e.order === 'ZXY' ? this.set(a - b, c + d, g + h, i - j) : e.order === 'ZYX' ? this.set(a - b, c + d, g - h, i + j) : this.set(a + b, c - d, g + h, i - j); }
   setFromAxisAngle(a, t) { const s = Math.sin(t / 2); return this.set(a.x * s, a.y * s, a.z * s, Math.cos(t / 2)); }

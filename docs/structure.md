@@ -4,7 +4,7 @@
 
 ## 돌아가는 차례
 
-1. `page.html`이 원본이다. `python -X utf8 dev/wrap.py`가 이것을 감싸 `index.html`(게임)과 `dev-xr.html`(시험용, 가짜 헤드셋 포함)을 만든다.
+1. `page.html`이 원본이다. `python -X utf8 dev/wrap.py`가 이것을 감싸 `index.html`(게임)과 `dev-xr.html`(시험용, 헤드셋 에뮬레이터 포함)을 만든다.
 2. 스크립트는 `page.html`에 적힌 차례대로 실행된다. 뒤의 파일은 앞의 파일이 만든 것을 쓴다. 새 파일을 넣으면 `page.html`에 태그를 더하고 `dev/wrap.py`를 돌린다.
 3. `main.js`가 마지막이다. 화면을 만들고 `G.tick(시각)`을 프레임마다 부른다. `G.state`는 `title`(대기실), `room`(비행선 갑판), `play`(판), `over`(끝) 가운데 하나다.
 
