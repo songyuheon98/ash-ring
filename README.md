@@ -7,14 +7,14 @@
 | | |
 |---|---|
 | **장르** | 1인칭 배틀로얄. 개인전·2인조·분대전·번개전·재기전과 훈련장 |
-| **돌아가는 곳** | PC의 크롬·엣지, Meta Quest 3·3S의 브라우저(WebXR) |
-| **쓴 기술** | JavaScript, WebGL(three.js r149 위에 직접 쓴 셰이더), WebXR, Web Audio, WebSocket, Python 표준 라이브러리 |
+| **기기** | PC의 크롬·엣지, Meta Quest 3·3S의 브라우저(WebXR) |
+| **기술** | JavaScript, WebGL(three.js r149 위에 직접 쓴 셰이더), WebXR, Web Audio, WebSocket, Python 표준 라이브러리 |
 | **코드** | 게임 코드 파일 304개, 빈 줄을 빼고 약 6만 6천 줄. 그 밖에 얼굴·머리카락·옷 주름의 자료 파일 63개 |
 | **섬** | 동서와 남북이 약 1.9 km인 본섬에 걸어서 건너는 작은 섬 셋. 땅 넓이는 모두 2.4 km², 가장 높은 곳 108 m. 이름 붙은 장소 44곳, 들어가 볼 수 있는 건물 246채, 방 435칸, 길 14 km, 나무 10,429그루 |
 | **한 판** | 사람과 봇을 합쳐 48명(번개전은 24명). 혼자 켜도 봇이 빈자리를 채운다 |
-| **여럿이 하기** | 직접 만든 WebSocket 중계 서버. 방 코드로 모여 같은 판을 한다 |
+| **여럿이** | 직접 만든 WebSocket 중계 서버. 방 코드로 모여 같은 판을 한다 |
 | **시험** | 창 없는 크롬으로 게임을 열어 보는 자동 시험 7가지, 헤드셋 에뮬레이터로 하는 VR 시험, 화면 여러 개를 붙이는 접속 시험 |
-| **자세한 문서** | [기능 문서 10편](docs/README.md) · 판 1부터 162까지의 [개발 이력](docs/history.md) · [문제 해결 모음](docs/problem-solving.md) · [파일 지도](docs/structure.md) |
+| **문서** | [기능 문서 10편](docs/README.md) · 판 1부터 162까지의 [개발 이력](docs/history.md) · [문제 해결 모음](docs/problem-solving.md) · [파일 지도](docs/structure.md) |
 
 <table>
 <tr>
@@ -1402,6 +1402,8 @@ flowchart LR
   J --> N
   I --> D["dev/bundle.py<br/>다른 곳에 올릴 묶음"]
   J --> D
+  D ~~~ Z[" "]
+  style Z fill:none,stroke:none
 ```
 
 three.js r149는 페이지가 cdnjs에서 받는다. 헤드셋인지는 `G.isQuest`가 브라우저 이름으로 가리고, 파일마다 헤드셋용 값(그리는 수, 무늬 크기, 소리 수)을 따로 고른다. 중계가 없는 정적 서버에 올리면 혼자 하는 게임으로 돈다.
@@ -1410,20 +1412,30 @@ three.js r149는 페이지가 cdnjs에서 받는다. 헤드셋인지는 `G.isQue
 
 ```mermaid
 flowchart TB
-  F["frame, tick<br/>걸음을 1~50 ms로 자른다"] --> L["비행선과 대기실<br/>G.updateFlight, G.updateLobby"]
-  L --> K["입력<br/>PC는 G.updateDesk, VR은 G.updateXR"]
-  K --> M["나<br/>G.updatePlayer, G.updateItems"]
-  M --> Q{"봇을 굴리는<br/>화면인가"}
-  Q -->|"혼자이거나 방장"| B1["생각하고 움직인다<br/>G.updateBots"]
-  Q -->|"손님"| B2["받은 자리로 옮긴다<br/>G.puppetBots"]
-  B1 --> E["세계<br/>G.updateVehicles, G.updateZone, G.updateCombat ...<br/>G.updateSquad, G.checkDecided"]
-  B2 --> E
-  E --> V["끼어든 기능들<br/>G.emit('tick')"]
-  V --> N["네트워크와 거리별 모습<br/>G.net.update, G.updateLod"]
-  N --> S["소리<br/>G.audio.windLevel, G.updateAmbient, G.audio.engine"]
-  S --> U["화면 표시<br/>G.updateXRUI, G.updateBody, G.updateMap, G.updateHud"]
-  U --> C["가리기<br/>G.cullInstances, G.cullWorld"]
-  C --> D["그리기 G.draw<br/>PC는 마무리 효과까지, VR은 두 눈"]
+  subgraph R1["1. 받는다"]
+    direction LR
+    F["frame, tick<br/>걸음을 1~50 ms로 자른다"] --> L["비행선과 대기실<br/>G.updateFlight, G.updateLobby"]
+    L --> K["입력<br/>PC는 G.updateDesk, VR은 G.updateXR"]
+    K --> M["나<br/>G.updatePlayer, G.updateItems"]
+  end
+  subgraph R2["2. 셈한다"]
+    direction LR
+    Q{"봇을 굴리는<br/>화면인가"} -->|"혼자이거나 방장"| B1["생각하고 움직인다<br/>G.updateBots"]
+    Q -->|"손님"| B2["받은 자리로 옮긴다<br/>G.puppetBots"]
+    B1 --> E["세계: 차, 폭풍, 탄, 분대<br/>G.updateVehicles … G.checkDecided"]
+    B2 --> E
+    E --> V["끼어든 기능들<br/>G.emit('tick')"]
+  end
+  subgraph R3["3. 보내고 들려준다"]
+    direction LR
+    N["네트워크와 거리별 모습<br/>G.net.update, G.updateLod"] --> S["소리<br/>G.updateAmbient, G.audio.engine"]
+    S --> U["화면 표시<br/>G.updateHud, G.updateMap, G.updateXRUI"]
+  end
+  subgraph R4["4. 그린다"]
+    direction LR
+    C["가리기<br/>G.cullInstances, G.cullWorld"] --> D["그리기 G.draw<br/>PC는 마무리 효과까지, VR은 두 눈"]
+  end
+  R1 --> R2 --> R3 --> R4
 ```
 
 프레임 하나가 오류를 내도 장면은 그리고, 다음 프레임을 이어 간다. 1초마다 잰 값을 `G.perf`에 적고, 헤드셋은 이 값을 보고 화질을 스스로 낮추거나 되돌린다.
