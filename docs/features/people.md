@@ -26,7 +26,7 @@
 
 자주 나오는 말
 
-| 말 | 뜻 |
+| &numsp;&numsp;&numsp;말&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 벌 | 한 사람의 겉모습 한 단계(LOD). 자세한 벌(0번), 줄인 벌(1번), 먼 벌(2번)이 있다. 헤드셋의 0번은 옷, 손, 장비를 메시 하나로 묶어 줄인 '가운데 벌'이다 |
 | 틀 | 옷, 신발, 장비 한 가지를 지어 둔 바탕 메시. 사람마다 여기에 체형과 색을 입힌다 |
@@ -44,7 +44,7 @@
 
 ### 숫자로 보기
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 고를 수 있는 부위 | 14(모두 더하면 266가지) |
 | 얼굴 | 28(여 15, 남 13) |
@@ -69,7 +69,7 @@
 
 ### 고를 것 266가지의 이름
 
-| 부위 | 화면 | 코드 | 수 | 이름(목록 차례) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;화&NoBreak;면&numsp;&numsp;&numsp; | &numsp;코&NoBreak;드&numsp;&numsp; | 수&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&NoBreak;(&NoBreak;목&NoBreak;록&nbsp;차&NoBreak;례&NoBreak;)&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 얼굴 | 얼굴 | `face` | 28 | 아래의 [얼굴 28명](#얼굴-28명) |
 | 머리 모양(모자 포함) | 머리 | `hat` | 35 | 방탄모, 챙 넓은 모자, 야구모자, 비니, 짧은 머리, 단발, 긴 머리, 묶은 머리, 낮은 양 갈래 묶음, 땋은 머리, 일자 앞머리 긴 머리, 올림머리, 물결 긴 머리, 옆으로 묶은 머리, 늘어뜨린 양 갈래, 양옆 반묶음, 긴 포니테일, 양옆 올림머리, 가르마 짧은 머리, 쓸어 넘긴 머리, 반삭, 투블럭, 곱슬 짧은 머리, 아프로, 촘촘히 땋은 머리, 굵게 꼰 머리, 층 낸 머리, 아주 짧은 층머리, 보글보글 파마, 쪽 찐 머리, 어깨 단발, 옆으로 땋은 머리, 반묶음, 숱 적은 짧은 머리, 더벅머리 |
@@ -107,7 +107,7 @@
 
 ### 얼굴 28명
 
-| 번호 | 성별 | 인상 | 눈 색 | 대표 머리(번호) | 대표 머리 색 | 장신구 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;성&NoBreak;별&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;인&NoBreak;상&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;눈&nbsp;색&numsp;&numsp;&numsp;&numsp;&numsp; | 대&NoBreak;표&nbsp;머&NoBreak;리&NoBreak;(&NoBreak;번&NoBreak;호&NoBreak;)&numsp; | &numsp;대&NoBreak;표&nbsp;머&NoBreak;리&nbsp;색&numsp;&numsp; | 장&NoBreak;신&NoBreak;구 |
 |---|---|---|---|---|---|---|
 | 0 | 여 | 푸른 잿빛 눈, 옅은 미소 | 푸른 잿빛 | 물결 긴 머리(12) | 흙갈색 | 없음 |
 | 1 | 남 | 단정한 정통 미남 | 갈색 | 가르마 짧은 머리(18) | 먹빛 검정 | 없음 |
@@ -205,7 +205,7 @@
 
 ### 장신구 30가지
 
-| 갈래 | 장신구 | 모양 |
+| &numsp;&numsp;갈&NoBreak;래&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;장&NoBreak;신&NoBreak;구&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;양&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 머리띠 | 펠트 머리띠, 머리띠, 가죽·꼰·넓은 머리띠, 땀받이 띠, 리본 | 띠 폭 30, 17, 10.5, 21, 24, 39 mm. 남자는 0.82배. 리본은 나비 매듭 |
 | 머리핀 | 머리핀, 집게 머리핀 | 머리카락을 누르고 꽂힌다 |
@@ -222,7 +222,7 @@
 
 ### 윗옷 30벌
 
-| 번호 | 이름 | 만들어 붙인 것 | 장갑 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;만&NoBreak;들&NoBreak;어&nbsp;붙&NoBreak;인&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;장&NoBreak;갑&numsp; |
 |---|---|---|---|
 | 0 | 후드티 | 기모 천, 시보리 단, 캥거루 주머니, 늘어진 모자, 끈 두 줄 | 맨손 |
 | 1 | 스웨터와 넥타이 | 꽈배기 8줄(주기 5.2 cm) V넥 스웨터, 셔츠 깃, 넥타이 | 맨손 |
@@ -261,7 +261,7 @@
 
 ### 아래옷 14벌
 
-| 번호 | 이름 | 천 | 밑단(엉덩이 관절 아래, m) | 특징 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;천&numsp;&numsp;&numsp; | &numsp;&numsp;밑&NoBreak;단&NoBreak;(&NoBreak;엉&NoBreak;덩&NoBreak;이&nbsp;관&NoBreak;절&numsp;&numsp; 아&NoBreak;래&NoBreak;,&nbsp;m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 0 | 긴 바지 | 능직 | 0.856 | 곧은 통, 신발 등에 걸리는 꺾임 6 mm |
 | 1 | 반바지와 양말 | 능직 | 0.375 | 줄 둘이 든 골지 양말 |
@@ -282,7 +282,7 @@
 
 ### 신발 9켤레
 
-| 번호 | 이름 | 갑피 | 목 높이(m) | 밑창 두께(mm) | 끈 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;갑&NoBreak;피&numsp;&numsp; | 목&nbsp;높&NoBreak;이&NoBreak;(m) | 밑&NoBreak;창&nbsp;두&NoBreak;께&NoBreak;(mm) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;끈&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 0 | 목 긴 운동화 | 데님 | 0.148 | 27 | 7줄 |
 | 1 | 운동화 | 가죽 | 0.088 | 30 | 6줄 |
@@ -311,7 +311,7 @@
 
 ### 체형과 키
 
-| 체형 | 어깨·가슴 옆 | 가슴 앞뒤 | 허리 옆 | 배 앞 | 등허리 뒤 | 골반 옆 | 엉덩이 뒤 | 위팔 | 아래팔 | 허벅지 | 종아리 | 키 배율 | 맞는 몸 굵기 |
+| 체형 | 어&NoBreak;깨&NoBreak;·가&NoBreak;슴 옆 | 가&NoBreak;슴&numsp; 앞&NoBreak;뒤 | 허&NoBreak;리&numsp; 옆 | 배&nbsp;앞 | 등&NoBreak;허&numsp;&ZeroWidthSpace;리 뒤 | 골&NoBreak;반&numsp; 옆 | 엉&NoBreak;덩&numsp;&ZeroWidthSpace;이 뒤 | 위&NoBreak;팔&numsp; | 아&NoBreak;래&numsp;&ZeroWidthSpace;팔 | 허&NoBreak;벅&numsp;&ZeroWidthSpace;지 | 종&NoBreak;아&numsp;&ZeroWidthSpace;리 | 키 배&NoBreak;율 | 맞&numsp;&ZeroWidthSpace;는 몸 굵&ZeroWidthSpace;기 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 보통 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
 | 마른 | −4% | −6% | −8% | −8% | −7% | −6% | −8% | −10% | −8% | −10% | −8% | 1.012 | 0.93 |
@@ -329,7 +329,7 @@
 
 ### 방탄 조끼, 방탄모, 배낭
 
-| 장비 | 1단계 | 2단계 | 3단계 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;장&NoBreak;비&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;1&NoBreak;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;2&NoBreak;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;3&NoBreak;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 방탄 조끼: 판 두께 | 1.6 cm | 2.6 cm | 3.4 cm |
 | 방탄 조끼: 어깨끈 두께와 너비 | 1.0, 4.6 cm | 1.8, 6.2 cm | 2.4, 7.2 cm |
@@ -352,7 +352,7 @@
 
 ### 몸에 드러나는 것
 
-| 드러나는 것 | 내용 |
+| 드&NoBreak;러&NoBreak;나&NoBreak;는&nbsp;것&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 젖음 | 헤엄치면 1초에 1.5씩, 비를 맞으면 0.08×(비의 세기)씩 젖고 1초에 0.02씩 마른다. 젖은 옷은 어두워지고(최대 −30%) 매끄러워진다(거칠기 최대 −50%). 지붕 아래면 비에 젖지 않는다(0.7초마다 살핀다) |
 | 다침 | 체력이 46 아래로 내려가면 절뚝이고 몸을 숙인다. [맞음과 절뚝임](#맞음과-절뚝임) |
@@ -373,7 +373,7 @@
 - 게임에서 쓰는 표정은 여섯이다: 평온, 겨눔, 힘씀, 아픔, 웃음, 죽음
 - 표정은 일곱 값(찌푸린 눈, 웃음, 턱, 눈썹 찡그림·올림, 입술 다묾, 아픔, 크게 뜬 눈)의 섞임이다. 초마다 7의 빠르기로 다가간다.
 
-| 때 | 표정 | 세기 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;표&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; | 세&NoBreak;기 |
 |---|---|---|
 | 맞은 뒤 0.45초, 섬광에 눈이 부실 때 | 아픔 | 1 |
 | 기절해 있을 때 | 아픔 | 0.6 |
@@ -397,7 +397,7 @@
 
 ### 움직임의 상태
 
-| 상태 | 무엇을 하나 | 섞는 시간(초) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;상&NoBreak;태&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;을&nbsp;하&NoBreak;나&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 섞&NoBreak;는&nbsp;시&NoBreak;간&NoBreak;(&NoBreak;초&NoBreak;) |
 |---|---|---|
 | 서기, 걷기, 뛰기, 앉기 | 바탕 걸음 켜. [서기, 걷기, 뛰기, 앉기](#서기-걷기-뛰기-앉기) | 상태에 따라 |
 | 뜀 | 솟을 때 앞무릎을 당기고 뒷다리로 민다. 꼭대기를 지나면 두 발을 모은다. 사람 절반은 좌우가 반대다. 총이 있으면 손은 총에 남는다 | 0.16 |
@@ -425,7 +425,7 @@
 
 ### 서기, 걷기, 뛰기, 앉기
 
-| 걷기 빠르기(m/s) | 1초 바퀴 수 | 디딘 몫 | 디딜 때 발이 몸 앞에 있는 거리(m) |
+| 걷&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp; 있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
 |---|---|---|---|
 | 0.2 | 0.55 | 0.70 | 0.10 |
 | 0.7 | 0.72 | 0.655 | 0.22 |
@@ -433,7 +433,7 @@
 | 2.0 | 1.18 | 0.575 | 0.44 |
 | 2.6 | 1.40 | 0.55 | 0.47 |
 
-| 뛰기 빠르기(m/s) | 1초 바퀴 수 | 디딘 몫 | 디딜 때 발이 몸 앞에 있는 거리(m) |
+| 뛰&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp; 있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
 |---|---|---|---|
 | 1.8 | 1.26 | 0.37 | 0.19 |
 | 2.4 | 1.32 | 0.34 | 0.24 |
@@ -478,7 +478,7 @@
 
 ### 총을 다루는 동작
 
-| 무기 | 다루는 법 | 무게 계수 | 가늠쇠 높이(cm) |
+| &numsp;&numsp;&numsp;무&NoBreak;기&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;다&NoBreak;루&NoBreak;는&nbsp;법&numsp;&numsp; | 무&NoBreak;게&nbsp;계&NoBreak;수 | 가&NoBreak;늠&NoBreak;쇠&nbsp;높&NoBreak;이&NoBreak;(cm) |
 |---|---|---|---|
 | 돌격소총 | 탄창 | 1 | 10 |
 | 기관단총 | 탄창 | 0.8 | 9.2 |
@@ -493,7 +493,7 @@
 | 리볼버 | 실린더 | 0.45 | 7.1 |
 | 손도끼 | 장전 없음 | 0.6 | 없음 |
 
-| 장전 | 순서 | 때(장전 시간의 몫) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;장&NoBreak;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;순&NoBreak;서&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;때&NoBreak;(&NoBreak;장&NoBreak;전&nbsp;시&NoBreak;간&NoBreak;의&nbsp;몫&NoBreak;)&numsp;&numsp; |
 |---|---|---|
 | 탄창, 불펍, 드럼 | 탄창을 쥐고 뺀다 → 주머니에 넣고 새 탄창을 꺼낸다 → 꽂는다 → 장전 손잡이를 당긴다 | 빠짐 0.16, 꽂음 0.685, 당김 0.86 |
 | 탄띠 | 덮개를 연다 → 빈 상자를 뺀다 → 새 상자를 단다 → 탄띠를 얹는다 → 덮개를 닫는다 → 손잡이를 당긴다 | 빠짐 0.24, 달기 0.6, 당김 0.93 |
@@ -557,7 +557,7 @@
 - 캡슐은 보이는 몸과 같은 뼈를 따라 움직인다. 앉기, 엎드리기, 기울이기, 헤엄, 차 안에서도 보이는 몸과 맞는 몸이 같다.
 - 반지름은 옷 입은 윤곽에 맞췄다. 옷자락, 배낭, 삐져나온 머리카락은 맞지 않는다.
 
-| 부위 | 여자(m) | 남자(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;여&NoBreak;자&NoBreak;(m)&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;남&NoBreak;자&NoBreak;(m)&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 머리 | 0.086 | 0.090 |
 | 목 | 0.058 | 0.062 |
@@ -662,7 +662,7 @@
 - 주머니, 덮개, 띠, 단추는 자리(각, 높이, 겉에서 뜬 거리)로 적는다. 도구가 옷의 겉면을 찾아 그 위에 얹는다.
 - 겉면은 부피의 식으로 구하고, 겨드랑이 아래에서는 다 지은 메시를 바로 재어 주름까지 든 자리를 쓴다. 주름이 들린 만큼 더 띄운다.
 
-| 도구 | 만드는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;도&NoBreak;구&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;만&NoBreak;드&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | plate, pocket | 판, 주머니와 덮개. 가장자리를 4 mm 옷 속으로 접어 넣는다. 줄인 벌은 칸 수가 0.45배다 |
 | ribbon, vert, belt | 납작한 띠. 3.2 cm마다(줄인 벌 7 cm) 끊어 옷의 굽이를 따른다. 앞단, 지퍼, 허리띠에 쓴다 |
@@ -692,7 +692,7 @@
 
 - 속눈썹, 이, 홍채 무늬는 MakeHuman의 자료에서 왔다.
 
-| 자료 | 크기 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;자&NoBreak;료&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;크&NoBreak;기&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 함께 쓰는 얼굴 메시 | 꼭짓점 4,352, 삼각형 7,676. 줄인 벌은 꼭짓점 1,630, 삼각형 3,100. 헤드셋에서 5.5 m 너머는 삼각형 1,650 |
 | 얼굴 한 사람 | 자리 26,112바이트(표준 머리와의 차이, 0.01 mm 단위), 살빛 1024², 높이 1024²(0.004 mm 단위), 윤기 256² |
@@ -730,7 +730,7 @@
 
 ### 머리카락의 네 방식
 
-| 방식 | 언제 | 어떻게 |
+| &numsp;&numsp;&numsp;방&NoBreak;식&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;떻&NoBreak;게&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 그림 껍질 | 대표 머리를 골랐을 때(28명) | 두 귀를 극으로 한 껍질 33×37점에 그림을 펼친다. 이마 선은 알파로 스며들고, 비스듬한 겉선에서는 올 사이가 비친다. PC에서는 결을 따라 들뜬 잔머리 320올을 더한다 |
 | 긴 자락 | 그 가운데 여성 열 사람 | 길 여럿을 어깨와 옷 위로 늘어뜨리고 안쪽의 넓고 짙은 것부터 바깥의 가늘고 밝은 것까지 여섯 층의 자락을 심는다. 삼각형 한도는 PC 4,900과 1,500, 헤드셋 2,500과 1,000이다 |
@@ -759,7 +759,7 @@
 
 ### 세 벌의 겉모습
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 0번 벌 | 14 m 안, 가까운 8명까지. 자세한 몸과 머리 | 20 m 안, 가까운 7명까지. 옷, 손, 장비를 한 메시로 접은 몸과 줄인 머리 |
 | 1번 벌 | 110 m 안, 24명까지. 줄인 몸과 머리 | 3.2 m 안의 가까운 두 사람(셋째와 넷째는 2 m 안). PC의 1번 벌과 같은 몸 |
@@ -770,7 +770,7 @@
 - 접힌 단, 깊은 그늘 속, 윗옷에 가린 허리춤, 20 cm(바지 12 cm)보다 작은 조각은 처음부터 뺀다.
 - 헤드셋의 가운데 벌은 손 모양 다섯을 한 인덱스 버퍼의 이어진 다섯 구간에 담는다. 쥔 모양이 바뀌어도 그리기 호출은 한 번이다.
 
-| 접어서 남기는 삼각형 | 먼 벌 | 헤드셋 가운데 벌 |
+| 접&NoBreak;어&NoBreak;서&nbsp;남&NoBreak;기&NoBreak;는&nbsp;삼&NoBreak;각&NoBreak;형&numsp; | 먼&nbsp;벌 | 헤&NoBreak;드&NoBreak;셋&nbsp;가&NoBreak;운&NoBreak;데&nbsp;벌 |
 |---|---|---|
 | 윗옷 | 370 | 980 |
 | 바지 | 290 | 600 |
@@ -782,7 +782,7 @@
 | 끈 | 56 | 90 |
 | 장신구 | 40 | 80 |
 
-| 삼각형 / 그리기 호출 | 자세한 벌 | 줄인 벌 | 먼 벌 | 헤드셋 가운데 벌 |
+| 삼&NoBreak;각&NoBreak;형&nbsp;/&nbsp;그&NoBreak;리&NoBreak;기&numsp; 호&NoBreak;출 | &numsp;&numsp;&numsp;&numsp;자&NoBreak;세&NoBreak;한&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;줄&NoBreak;인&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;먼&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;가&NoBreak;운&NoBreak;데&nbsp;벌 |
 |---|---|---|---|---|
 | 몸 | 13,900~18,100 / 2 | 5,200~6,800 / 2 | 1,150~1,300 / 1(머리까지) | 5,100~5,900 / 1 |
 | 머리와 머리카락 | 12,600~18,000 / 4~5 | 4,600~5,900 / 3~5 | | |
@@ -927,7 +927,7 @@
 
 ### 비용
 
-| 무엇 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 한 프레임에 짓는 시간의 한도 | PC 1.8 ms, 헤드셋 1 ms |
 | 얼굴 하나의 1024² 그림 두 장 | 10.7 MB(512² 2.7 MB, 256² 0.7 MB) |
@@ -961,7 +961,7 @@
 - 문제: 윗옷 30, 아래옷 14, 신발 9에 장비 세 단계가 있다. 먼 모습을 따로 지으면 옷이 늘 때마다 하나씩 더 만들어야 하고, 가까운 모습과 겉모양이 어긋난다.
 - 해결: 중간 거리에서 쓰는 틀을 모서리 접기(이차 오차, quadric edge collapse)로 게임 안에서 줄인다. 점은 원래 있던 자리로만 옮기므로 뼈 무게, 색, 무늬 그림의 자리가 그대로 남는다. 그대로 접으면 생기는 세 가지는 따로 막는다.
 
-| 그대로 접으면 | 막은 방법 |
+| &numsp;그&NoBreak;대&NoBreak;로&nbsp;접&NoBreak;으&NoBreak;면&numsp;&numsp; | &numsp;&numsp;&numsp;막&NoBreak;은&nbsp;방&NoBreak;법&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 관절이 꺾인다 | 뼈 무게가 다른 점끼리 접을 때는 다른 만큼 벌점을 준다 |
 | 소매 끝과 밑단이 줄거나 톱니가 된다 | 열린 끝에 수직인 면을 하나 더 세워 붙들고, 옷단의 점은 옷단의 점으로만 접는다 |
@@ -987,7 +987,7 @@
 - 문제: 한 사람의 그림은 1024² 두 장이고, 작은 그림(mip)까지 10.7 MB다. 28명을 모두 올리면 약 300 MB다. 정해 둔 한도는 PC 62 MB, 헤드셋 22 MB다. 그림을 푸는 동안에는 화면이 멈춘다.
 - 해결: 거리와 사람 수로 그림의 크기를 나눈다.
 
-| 기기 | 1024² | 512² | 256² |
+| &numsp;기&NoBreak;기&numsp; | &numsp;&numsp;&numsp;&numsp;1024²&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;512²&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;256²&numsp; |
 |---|---|---|---|
 | PC | 9 m까지 네 사람 | 24 m까지 다섯 사람 | 나머지 |
 | 헤드셋 | 쓰지 않는다 | 7 m까지 세 사람 | 나머지 |
@@ -1186,7 +1186,7 @@
 - 문제: 셔츠, 겉옷, 조끼, 살이 저마다 뼈 무게를 가지면 팔을 들 때 다르게 움직여 서로 뚫는다.
 - 해결: 뼈 무게를 메시마다 칠하지 않고, 바탕 자세의 자리에서 바로 계산한다. 같은 자리의 천과 살은 같은 무게를 받아 똑같이 움직인다. 이 식만으로 모자란 자리는 따로 손본다.
 
-| 생기는 일 | 막은 방법 |
+| &numsp;&numsp;&numsp;생&NoBreak;기&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;막&NoBreak;은&nbsp;방&NoBreak;법&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 팔을 머리 위로 들면 어깨가 꺼진다 | 반만 돌아간 도움 뼈 둘을 남는 칸에 둔다 |
 | 숙이면 코트의 뒷자락이 꼬리처럼 뻗는다 | 골반이 숙은 만큼 뒷자락을 땅 쪽으로 늘어뜨린다 |
@@ -1230,7 +1230,7 @@
 
 **30. 작은 것들**
 
-| 문제 | 해결 | 코드 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 접힌 모서리에서 법선이 서로 지워져 검은 점이 생긴다 | 그 점만 제 삼각형의 면 법선을 쓴다 | [ppbody0.js](../../js/ppbody0.js) |
 | 신발 앞코가 각져 보인다 | 바닥 테두리의 굽은 데일수록 점을 촘촘히 나눈다 | [pplow2.js](../../js/pplow2.js) |

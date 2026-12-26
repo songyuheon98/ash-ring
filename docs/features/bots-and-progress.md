@@ -40,7 +40,7 @@
 
 설정의 봇 세기는 쉬움·보통·어려움이고 기본은 보통이다. 여럿이 할 때는 방장의 설정을 따른다. 체력과 피해는 세 단계가 같다. 봇이 사람에게 주는 피해에는 늘 0.85를 곱한다.
 
-| 값 | 쉬움 | 보통 | 어려움 | 뜻 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;쉬&NoBreak;움&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;보&NoBreak;통&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;어&NoBreak;려&NoBreak;움&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | see | 0.72 | 1 | 1.15 | 보는 거리와 알아채는 빠르기 |
 | react | 1.7 | 1 | 0.72 | 알아챈 뒤 겨누기까지의 시간 배율 |
@@ -60,7 +60,7 @@
 
 판마다 봇에게 성격을 하나씩 뽑아 준다(여덟 칸 가운데 하나).
 
-| 성격 | 비율 | 공격성 aggr | 원으로 미리 떠나는 때 early(초) | 잔꾀 wit | 물자 욕심 greed | 다른 점 |
+| 성&NoBreak;격 | 비&NoBreak;율 | 공&NoBreak;격&NoBreak;성&nbsp;aggr | &numsp;원&NoBreak;으&NoBreak;로&nbsp;미&NoBreak;리&nbsp;떠&NoBreak;나&NoBreak;는&numsp; 때&nbsp;early&NoBreak;(&NoBreak;초&NoBreak;) | 잔&NoBreak;꾀&nbsp;wit | 물&NoBreak;자&nbsp;욕&NoBreak;심&nbsp;greed | &numsp;&numsp;&numsp;&numsp;&numsp;다&NoBreak;른&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|
 | 대담 | 2/8 | 0.72~0.98 | 6~20 | 0~1 | 0.5~0.7 | 밀어붙인다. 쓰러진 적을 30 m까지 마저 쏜다. 13 m 안의 싸움에서는 엄폐하지 않는다 |
 | 신중 | 2/8 | 0.14~0.34 | 26~52 | 0.55~1 | 0.5~1 | 한 엄폐에서 34초까지 버티고(다른 성격은 24초), 숨은 채 놓친 상대를 11초 기다린다(다른 성격은 7초) |
@@ -77,7 +77,7 @@
 
 알아볼 수 있는 거리는 상대의 자세와 움직임으로 정해진다.
 
-| 상대의 상태 | 거리(m) |
+| &numsp;&numsp;상&NoBreak;대&NoBreak;의&nbsp;상&NoBreak;태&numsp;&numsp;&numsp; | 거&NoBreak;리&NoBreak;(m) |
 |---|---|
 | 엎드림 | 34 |
 | 앉음 | 62 |
@@ -86,7 +86,7 @@
 | 뛰기(4.5 m/s 넘음) | 132 |
 | 차에 탐 | 170 |
 
-| 조건 | 배율 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;배&NoBreak;율&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 풀밭·습지·마른풀에서 낮추고 2 m/s 밑 | ×0.78 |
 | 밤 | 최대 −32% |
@@ -113,7 +113,7 @@
 
 ## 듣기
 
-| 소리 | 들리는 거리(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;들&NoBreak;리&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m)&numsp; |
 |---|---|
 | 총성 | 150 × 소음기 계수 |
 | 뛰는 발소리(4.6 m/s 넘음) | 17 |
@@ -135,7 +135,7 @@
 
 봇은 한 걸음마다 아래 목록을 위에서부터 보고, 처음 맞는 것 하나를 한다.
 
-| 차례 | 할 일 | 조건과 값 |
+| 차&NoBreak;례 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;할&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;건&NoBreak;과&nbsp;값&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 1 | 차에 타고 있기 | 운전·동승은 botdrive.js가 맡는다 |
 | 2 | 담 넘기 | 넘는 동안에는 다른 일을 하지 않는다 |
@@ -165,7 +165,7 @@
 
 ### 생각하는 빈도
 
-| 사람과의 거리 | 움직임 계산 | 판단 간격 |
+| 사&NoBreak;람&NoBreak;과&NoBreak;의&nbsp;거&NoBreak;리 | &numsp;&numsp;&numsp;&numsp;움&NoBreak;직&NoBreak;임&nbsp;계&NoBreak;산&numsp;&numsp;&numsp;&numsp; | &numsp;판&NoBreak;단&nbsp;간&NoBreak;격&numsp;&numsp; |
 |---|---|---|
 | 130 m 안 | 매 프레임 | 0.3~0.6초 |
 | 250 m 안 | 두 프레임에 한 번 | 0.3~0.6초 |
@@ -188,7 +188,7 @@
 
 한 발의 명중 확률은 오차의 폭 σ와 상대가 드러난 크기 s로 계산한다: `1 − exp(−s² / 2σ²)`, 최대 0.82.
 
-| 오차에 곱하는 것 | 값 |
+| 오&NoBreak;차&NoBreak;에&nbsp;곱&NoBreak;하&NoBreak;는&nbsp;것&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 총의 바탕 흔들림(rad) | 저격 0.0155, 산탄 0.033, 보조 총 0.036, 그 밖 0.03 |
 | 세기(사람 상대) | err ÷ 판 초반 정확도. 봇끼리는 1.1 |
@@ -210,7 +210,7 @@
 
 ### 점사와 제압 사격
 
-| 거리·총 | 한 점사(발) | 점사 사이 쉼(초, 세기의 rest를 곱함) |
+| 거&NoBreak;리&NoBreak;·&NoBreak;총&numsp; | 한&nbsp;점&NoBreak;사&NoBreak;(&NoBreak;발&NoBreak;) | 점&NoBreak;사&nbsp;사&NoBreak;이&nbsp;쉼&NoBreak;(&NoBreak;초&NoBreak;, &numsp;세&NoBreak;기&NoBreak;의&nbsp;rest&NoBreak;를&nbsp;곱&NoBreak;함&NoBreak;)&numsp; |
 |---|---|---|
 | 13 m 안 | 6~12 | 0.25~0.65 |
 | 중간 | 3~6 | 0.5~1.2 |
@@ -230,7 +230,7 @@
 
 ### 전술
 
-| 계획(plan) | 하는 일 |
+| 계&NoBreak;획&NoBreak;(plan) | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | cover | 엄폐로 뛰어가(6.2 m/s, 낮추면 4.2) 숨고 내다보기를 되풀이한다 |
 | flank | 분대가 묶어 두는 동안 한 명이 옆으로 돈다. 분대마다 10초에 한 명, 14~75 m, 체력 50 이상, 반지름 11~34 m |
@@ -265,7 +265,7 @@
 
 ### 회복
 
-| 물품 | 쓰는 때 | 효과 | 시간 |
+| &numsp;&numsp;물&NoBreak;품&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp; | 시&NoBreak;간&numsp; |
 |---|---|---|---|
 | 구급상자 | 체력 55 밑. 붕대가 없으면 70 밑 | 체력 100 | 4초 |
 | 붕대 | 체력 67 밑 | +15, 75까지 | 1.7초 |
@@ -277,7 +277,7 @@
 
 ## 물자와 장비
 
-| 물자 | 값어치 점수 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;물&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;값&NoBreak;어&NoBreak;치&nbsp;점&NoBreak;수&numsp;&numsp;&numsp; |
 |---|---|
 | 첫 긴 총 | 110 |
 | 저격 성격의 저격총 | 62 |
@@ -332,7 +332,7 @@
 
 ## 길 찾기
 
-| 갈래 | 칸 | 넓이 | 방법 | 쓰임 | 코드 |
+| &numsp;&numsp;갈&NoBreak;래&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;칸&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;넓&NoBreak;이&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;방&NoBreak;법&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;쓰&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 가까운 길 | 0.5 m | 섬 전체 4,800 × 4,800칸(2,304만). 창 하나는 320 × 320칸(160 m) | A* (여덟 방향, 곧장 10·비스듬히 14) | 물건과 벽 사이로 지나가기 | [nav.js](../../js/nav.js) |
 | 먼 길 | 10 m | 240 × 240칸 | A* (여덟 방향) | 물·벼랑을 돌아 섬을 가로지르기, 다리 건너기 | [nav.js](../../js/nav.js) |
@@ -381,7 +381,7 @@
 - 가리킨 것을 700 m까지 알아보고 종류를 정한다. 1.1초 안에 두 번 찍으면 위험 표시가 된다. 표식은 넷까지 보인다.
 - 돌림판의 짧은 말은 여덟 칸이다: 적이 있다, 저기를 공격, 따라와, 탄약이 필요해, 고마워, 치료가 필요해, 여기를 지켜, 위험하다.
 
-| 내 핑·말 | 분대원 봇이 하는 일 |
+| &numsp;&numsp;내&nbsp;핑&NoBreak;·&NoBreak;말&numsp;&numsp;&numsp; | 분&NoBreak;대&NoBreak;원&nbsp;봇&NoBreak;이&nbsp;하&NoBreak;는&numsp; 일 |
 |---|---|
 | 적 발견 | 그 적을 함께 노리고 'N m'라고 답한다 |
 | 저기를 공격 | 그 자리 45 m 안의 적을 노리고, 3.5 m씩 벌려 16초 머문다 |
@@ -413,7 +413,7 @@
 
 ## 경기 방식과 기록
 
-| 방식 | 인원 / 한 편 | 다른 점 |
+| &numsp;방&NoBreak;식&numsp; | &numsp;&numsp;인&NoBreak;원&nbsp;/&nbsp;한&nbsp;편&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;다&NoBreak;른&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 개인전 | 48 / 1 | 쓰러지면 거기서 끝난다 |
 | 2인조 | 48 / 2 | 서로 일으켜 세우고, 봉화로 한 번 불러온다 |
@@ -426,7 +426,7 @@
 
 번개전의 폭풍은 다섯 단계다:
 
-| 단계 | 기다림(초) | 줄어듦(초) | 줄어든 뒤의 반지름(m) | 초당 피해 |
+| 단&NoBreak;계 | 기&NoBreak;다&NoBreak;림&NoBreak;(&NoBreak;초&NoBreak;) | 줄&NoBreak;어&NoBreak;듦&NoBreak;(&NoBreak;초&NoBreak;) | &numsp;&numsp;&numsp;&numsp;줄&NoBreak;어&NoBreak;든&nbsp;뒤&NoBreak;의&numsp;&numsp;&numsp;&numsp; 반&NoBreak;지&NoBreak;름&NoBreak;(m) | 초&NoBreak;당&nbsp;피&NoBreak;해 |
 |---|---|---|---|---|
 | 1 | 70 | 48 | 230 | 1.2 |
 | 2 | 52 | 38 | 120 | 2.4 |
@@ -440,7 +440,7 @@
 
 - 레벨 L에서 다음 레벨까지 필요한 경험치는 `400 + (L − 1) × 150`이다. 최고는 99이고, 1에서 99까지 모두 752,150이다.
 
-| 경험치를 주는 것 | 값 |
+| 경&NoBreak;험&NoBreak;치&NoBreak;를&nbsp;주&NoBreak;는&nbsp;것&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 경기를 마침 | 50 |
 | 처치 | 1명마다 100 |
@@ -455,7 +455,7 @@
 
 레벨까지 필요한 경험치:
 
-| 레벨 | 한 단계 | 1레벨부터 모두 |
+| 레&NoBreak;벨 | 한&nbsp;단&NoBreak;계 | 1&NoBreak;레&NoBreak;벨&NoBreak;부&NoBreak;터&nbsp;모&NoBreak;두 |
 |---|---|---|
 | 2 | 400 | 400 |
 | 3 | 550 | 950 |
@@ -486,7 +486,7 @@
 
 이름표 무늬는 '내 기록'의 이름표 카드에, 이름판 무늬는 관전·결과 화면의 이름판에 쓰인다. 레벨 27, 29, 31~34, 36~39, 41~49, 51 이후에는 보상이 없다.
 
-| 레벨 | 열리는 것 |
+| 레&NoBreak;벨 | &numsp;&numsp;&numsp;열&NoBreak;리&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 2 | 이름표 무늬 ‘등고선’, 총 마감 ‘떠밀린 나무’, 몸짓 ‘멀리 살피기’, 벽 그림 ‘저쪽’ |
 | 3 | 칭호 ‘섬 손님’, 장식 고리 ‘부표’, 몸짓 ‘기지개’, 이름판 무늬 ‘그물’ |
@@ -529,7 +529,7 @@
 - 하루에 세 개다. 그날 날짜를 시드로 뽑아, 같은 날에는 누구나 같은 임무를 받는다. 세 개는 서로 다른 종류다. 자정에 바뀐다.
 - 경기 도중에 이루면 바로 '임무 완료 · … · 경험치 +N'이 뜬다. 대기실에는 진행 막대와 'N시간 M분 뒤 새로 바뀜'이 보인다.
 
-| 임무 | 목표와 경험치 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;임&NoBreak;무&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;목&NoBreak;표&NoBreak;와&nbsp;경&NoBreak;험&NoBreak;치&numsp;&numsp; |
 |---|---|
 | 상대 처치 | 3명 150 / 5명 250 / 8명 400 |
 | 5위 안에 들기 | 1번 200 / 2번 350 |
@@ -548,7 +548,7 @@
 - 받은 날짜가 남고, 이름은 칭호로 쓸 수 있다. 경험치를 모두 합하면 10,800이다.
 - 받는 순간 '훈장 · 이름 · 경험치 +N'이 뜬다. 아직 못 받은 것은 진행 막대로 보인다.
 
-| 갈래 | 이름 | 조건 | 경험치 |
+| 갈&NoBreak;래 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 경&NoBreak;험&NoBreak;치 |
 |---|---|---|---|
 | 생존 | 첫 발자국 | 경기 하나를 끝까지 치른다 | 100 |
 | 생존 | 열 번의 낙하 | 경기 열 판을 치른다 | 200 |
@@ -611,7 +611,7 @@
 - 큰 숫자 다섯: 처치, 준 피해, 명중률, 버틴 시간, 움직인 거리. 같은 방식의 최근 20판 평균과 견줘 ▲ ▽ =를 붙인다. 세 판 이상일 때부터이고, 차이가 5% 안이면 =다.
 - 이 판의 순간: 짧은 시간의 연속 처치, 먼 처치, 머리 처치, 마지막 상대, 다시 일어섬, 일으켜 세움, 보급 상자, 첫 처치 가운데 점수가 높은 것을 고른다. 누르면 지도가 그 시각으로 간다.
 
-| 순간 | 점수 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;순&NoBreak;간&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;점&NoBreak;수&numsp;&numsp;&numsp; |
 |---|---|
 | 15초 안에 n명을 이어서 처치 | 20 + 22n |
 | d m 밖의 처치(60 m부터) | 20 + 0.32d |
@@ -636,7 +636,7 @@
 
 ### 판 중에 적는 것(기록원)
 
-| 무엇 | 한도 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 자리·체력·폭풍 원·이동 방식의 표본 | 2초마다, 900칸. 차면 하나 걸러 버리고 간격을 두 배로 |
 | 사건(처치, 기절, 일어섬, 분대원 소식, 보급 상자, 착지 등) | 160개 |
@@ -655,7 +655,7 @@
 - 모두 경기로 얻는다. 사고파는 것도, 뽑기도 없다.
 - 등급은 넷이다: 손때, 공방, 명장, 섬의 보물. 화면에는 등급 이름과 네 칸 눈금을 함께 보여 준다.
 
-| 갈래 | 손때 | 공방 | 명장 | 섬의 보물 | 합 |
+| &numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp; | 손&NoBreak;때 | 공&NoBreak;방 | 명&NoBreak;장 | 섬&NoBreak;의&nbsp;보&NoBreak;물 | &numsp;합&numsp; |
 |---|---|---|---|---|---|
 | 총 마감 | 9 | 10 | 9 | 8 | 36 |
 | 장식 고리 | 4 | 4 | 3 | 1 | 12 |
@@ -671,7 +671,7 @@
 
 ### 총 마감 36가지
 
-| 이름 | 등급 | 얻는 조건 | 무늬 | 덧붙는 빛 |
+| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;무&NoBreak;늬&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;덧&NoBreak;붙&NoBreak;는&nbsp;빛&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 그물코 | 손때 | 처음부터 가지고 있음 | 그물 | |
 | 돌담길 | 손때 | 처음부터 가지고 있음 | 돌담 | |
@@ -712,7 +712,7 @@
 
 ### 장식 고리 12가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 매듭 | 손때 | 처음부터 가지고 있음 |
 | 부표 | 손때 | 레벨 3 달성 |
@@ -729,7 +729,7 @@
 
 ### 몸짓 23가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 손 흔들기 | 손때 | 처음부터 가지고 있음 |
 | 고마워요 | 손때 | 처음부터 가지고 있음 |
@@ -757,7 +757,7 @@
 
 ### 벽 그림 24가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 고리 | 손때 | 처음부터 가지고 있음 |
 | 여기 | 손때 | 처음부터 가지고 있음 |
@@ -786,7 +786,7 @@
 
 ### 이름판 무늬 14가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 등고선 | 손때 | 처음부터 가지고 있음 |
 | 물결 | 손때 | 처음부터 가지고 있음 |
@@ -805,7 +805,7 @@
 
 ### 이름판 테두리 7가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;이&NoBreak;름&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 민테 | 손때 | 처음부터 가지고 있음 |
 | 홑줄 | 손때 | 처음부터 가지고 있음 |
@@ -817,7 +817,7 @@
 
 ### 이름판 색 10가지
 
-| 이름 | 등급 | 얻는 조건 |
+| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;등&NoBreak;급&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;얻&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 먹빛과 종이 | 손때 | 처음부터 가지고 있음 |
 | 종이와 먹 | 손때 | 처음부터 가지고 있음 |
@@ -852,7 +852,7 @@
 
 ## 몸짓
 
-| 몸짓 | 길이 | 동작 |
+| &numsp;&numsp;&numsp;몸&NoBreak;짓&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;길&NoBreak;이&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 손 흔들기 | 2.7초 | 왼 다리에 무게를 싣고 팔꿈치에서 손목까지 차례로 흔든다 |
 | 고마워요 | 2.8초 | 가슴에 손을 얹고 가볍게 숙인다 |
@@ -913,7 +913,7 @@
 
 ## 다른 사람에게 보내는 것
 
-| 꾸러미 | 내용 | 간격 | 받는 쪽이 확인하는 것 |
+| &numsp;&numsp;&numsp;&numsp;꾸&NoBreak;러&NoBreak;미&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;간&NoBreak;격&numsp; | &numsp;받&NoBreak;는&nbsp;쪽&NoBreak;이&nbsp;확&NoBreak;인&NoBreak;하&NoBreak;는&numsp; 것 |
 |---|---|---|---|
 | `cos` 꾸밈 | k 총 마감, c 장식 고리, b 이름판, v 우승 몸짓, h 칭호, l 레벨 | 0.5초 | 길이 260·12·40·12·12자까지, 총 14개까지, 목록에 있는 id만, 레벨 0~99의 정수 |
 | `emote` 몸짓 | i 몸짓 id, y 방향 | 0.25초 | 8자까지, −20~20의 수, 목록에 있는 id만. 빈 id는 그침 |
@@ -941,7 +941,7 @@
 
 ### 메뉴
 
-| 메뉴 | 내용 |
+| &numsp;메&NoBreak;뉴&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 출격 | 방식 다섯 가지(번개전은 크기 단추), 출격 단추(Enter), 훈련장(쏘기 연습), 출격 대기실(여럿이 함께), VR로 시작, 서버 상태와 접속자, 오늘의 임무 세 줄, 다음 보상 |
 | 꾸미기 | 얼굴과 몸, 옷, 장비 색의 세 갈래. 이름 16자, 무작위로 차려입기 |
@@ -959,7 +959,7 @@
 
 ### 꾸미기: 14부위 266가지
 
-| 부위 | 수 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;수&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 겉옷 색 | 27 |
 | 헬멧·모자 색 | 16 |
@@ -978,7 +978,7 @@
 
 <details><summary><b>펼치기: 266가지의 이름</b></summary>
 
-| 부위 | 수 | 이름 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 수&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 겉옷 색 | 27 | 벽돌색, 청록, 겨자색, 남보라, 자주, 풀색, 황토색, 청회색, 파랑, 밝은 회색, 이끼색, 모래색, 남색, 먹색, 크림색, 귤색, 바다색, 팥색, 솔잎색, 연보라, 살구 분홍, 하늘색, 짙은 올리브색, 흙빛 갈색, 나무껍질색, 강철색, 돌색 |
 | 헬멧·모자 색 | 16 | 국방색, 검정, 모래색, 벽돌색, 파랑, 흰색, 귤색, 남색, 팥색, 크림색, 이끼색, 바다색, 겨자색, 밤색, 연분홍, 녹슨 쇠색 |
@@ -1006,7 +1006,7 @@
 
 ## 브라우저에 저장하는 것
 
-| 자리 | 열쇠 | 내용 | 코드 |
+| &numsp;&numsp;&numsp;&numsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;열&NoBreak;쇠&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | localStorage | `ash-ring-profile` | 이름, 차림, 전적, 지난 30판, 총마다의 기록, 훈장, 가 본 곳, 본 안내, 칭호, 이름표 무늬, 모음에서 고른 것, 임무 | [profile.js](../../js/profile.js) |
 | localStorage | `ash-ring-name` | 옛 이름(이어받기) | [profile.js](../../js/profile.js) |
@@ -1030,7 +1030,7 @@
 
 - 봇의 두뇌는 여덟 파일로 나뉜다. `G.BA`라는 한 객체에 함수를 붙이고, 뒤 파일이 앞 파일의 함수를 감싸 넓힌다(예: `BA.fresh`를 bottact.js가 감싸 성격을 더한다).
 
-| 파일 | 맡은 일 |
+| &numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;맡&NoBreak;은&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | bots.js | 이름, 모습, 자리 고르기, 시작 값 |
 | botai.js | 단계(tier), 할 일의 차례, 목표, 따라가기, 일으키기, 매 프레임의 예산 |
@@ -1132,7 +1132,7 @@
 
 ## 어려웠던 점과 해결
 
-| 번호 | 문제 | 원인 | 해결 | 코드 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;원&NoBreak;인&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 1 | 봇이 숨은 뒤의 사람을 맞히거나 벽에 대고 계속 쏘았다 | 상대가 보이는지는 0.3~0.6초마다 판단하는데 쏘기는 그 사이에도 이어진다 | 방아쇠를 당기는 순간마다 보이는지 다시 본다. 사람을 쏘거나 내 눈 가까이를 지나는 탄은 광선을 쏘아 몸과 엄폐물에 부딪혀 본다 | [botfight.js](../../js/botfight.js) · [pierce.js](../../js/pierce.js) |
 | 2 | 봇이 사람을 보자마자 알아채거나, 뻔히 보이는데 오래 모르는 일 | 살필 때마다 확률을 한 번 뽑는 것만으로는 둘 다 생긴다 | 사람마다 눈에 들어온 시간을 쌓고 1이 되어야 알아챈다. 절반쯤이면 먼저 돌아본다 | [botsense.js](../../js/botsense.js) |

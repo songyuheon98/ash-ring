@@ -11,7 +11,7 @@
 
 **열 단계**
 
-| 단계 | 판 | 무엇을 만들었나 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;판&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;무&NoBreak;엇&NoBreak;을&nbsp;만&NoBreak;들&NoBreak;었&NoBreak;나&numsp;&numsp; |
 |---|---|---|
 | [1. 뼈대](#1단계-뼈대-v1v19) | v1~v19 | 강하, 사격, 탈것, 집 안, 대기실, 중계 서버까지 한 판의 뼈대 |
 | [2. 분대와 여러 사람](#2단계-분대와-여러-사람-v20v35) | v20~v35 | 분대, 기절과 일으키기, 봇 동료, 판을 이끄는 사람의 교대 |
@@ -1106,7 +1106,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 바꾼 것: 사람
 
-| 무엇 | 전 | 뒤 | 까닭이나 달라진 점 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&NoBreak;이&NoBreak;나&nbsp;달&NoBreak;라&NoBreak;진&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 몸 | 상자를 이어 붙인 군인 | 단면을 이어 만든 몸(v100) | 몸통, 팔다리, 군화가 매끄러운 덩어리가 됐다. 20 cm로 넓던 머리가 15.2 cm가 됐다 |
 | 몸 | 단면을 이은 몸(v100~v159) | 뼈 40개의 뼈대 하나에 이어진 살과 옷(v160) | 팔다리가 따로 선 관이고 한 점이 뼈 하나만 따라서 관절에서 끊겼다. 키가 머리의 5.7배였다. 숫자를 고쳐서는 나아지지 않아 뼈대부터 다시 지었다 |
@@ -1127,7 +1127,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 바꾼 것: 섬, 물건, 규칙
 
-| 무엇 | 전 | 뒤 | 까닭이나 달라진 점 |
+| &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;까&NoBreak;닭&NoBreak;이&NoBreak;나&nbsp;달&NoBreak;라&NoBreak;진&nbsp;점&numsp;&numsp; |
 |---|---|---|---|
 | 장소 18곳 | 방 한 칸짜리 작은 집이 드문드문 선 모습 | 층과 방과 문이 있는 건물로 모두 다시 지음(v156) | 이름만 남겼다. 새로 더한 26곳과 같은 도구와 같은 한도로 지었다 |
 | 판의 시작 | 하늘에 뜬 철판이 사라짐 | 섬을 가로지르는 비행선(v156) | 전에는 섬 위 한 자리에서 떨어졌다. 이제 항로의 어디에서나 난간을 넘어 뛴다 |
@@ -1141,7 +1141,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 바꾼 것: 그리기와 셈
 
-| 무엇 | 전 | 뒤 | 까닭이나 달라진 점 |
+| &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;까&NoBreak;닭&NoBreak;이&NoBreak;나&nbsp;달&NoBreak;라&NoBreak;진&nbsp;점&numsp;&numsp; |
 |---|---|---|---|
 | 광선 검사 | 상자 목록에서 찾기 | 12 m 칸에 담아 지나는 칸만(v101) | 11배 빠르다. 무작위 광선 3만 개에서 답이 같다 |
 | 섬을 그리는 법 | 조각마다 따로 그리기 | 재질별로 묶고 보이는 조각만 골라 그리기(v159) | 장소 44곳 가운데 41곳이 헤드셋 한 눈의 한도(그리기 호출 130번)를 넘고 있었다. 두 눈을 그리면 준비가 두 배로 든다 |
@@ -1259,7 +1259,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 규모
 
-| 무엇 | 바뀐 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;바&NoBreak;뀐&nbsp;값&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 한 판의 사람 수 | 16~18명(v20) → 최대 27명(v101) → 48명(v156). 규모 시험은 57명(v20 무렵) |
 | 이름 붙은 장소 | 9곳 → 18곳(v101) → 44곳(v156) |
@@ -1282,7 +1282,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 그리기 호출과 삼각형
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v78 | 바닥 물자 메시가 그리는 칸 | 늘 40칸 | 놓인 수만큼 |
 | v79 | 소나무를 여섯 층 가지로 바꿈 | | +2만 6천 삼각형, PC 장면 약 32만 |
@@ -1318,7 +1318,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 프레임 시간, 불러오기, 메모리
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v33 | 실제 헤드셋에서 셰이더 29개를 한꺼번에 만들기 | | 0.3초 |
 | v101 | 광선 검사(무작위 광선 3만 개) | 1배 | 11배 빠름, 결과 같음 |
@@ -1362,7 +1362,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 통신
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;&numsp;판&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v20 무렵 | 57명 판에서 중계 서버의 부담 | | 코어 하나의 1~2% |
 | v158 | 멈칫했을 뿐인데 판이 넘어감(0.95초 멈춤) | 7번 중 5번 | 6번 중 0번 |
@@ -1377,7 +1377,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 받는 양(v158, 한 사람이 1초에 받는 KB):
 
-| 이어진 사람 | 평균 | 가장 바쁜 1초 |
+| &numsp;&numsp;이&NoBreak;어&NoBreak;진&nbsp;사&NoBreak;람&numsp;&numsp;&numsp; | 평&NoBreak;균 | 가&NoBreak;장&nbsp;바&NoBreak;쁜&nbsp;1&NoBreak;초 |
 |---|---|---|
 | 2명 | 2.9 | 5.6 |
 | 8명 | 6.3 | 6.9 |
@@ -1389,7 +1389,7 @@ v156을 열 갈래로 나눠 직접 해 본 점검에서 130가지 문제가 나
 
 ### 섬과 충돌
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v156 | 층이 있는 집에서 제자리 점프가 벽 밖으로 밀려남 | 382번 중 323번 | 0번 |
 | v156 | 넓은 방의 가구가 가리는 비율(60~100 / 100~200 / 200 m² 넘음) | 0.082 / 0.080 / 0.033 | 0.130 / 0.132 / 0.085 |
@@ -1414,7 +1414,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 ### 봇
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v156 | 차를 모는 시간(한 판) | 2.5초 | 220~750초 |
 | v156 | 분대장을 따라 계단을 오르내림 | 12번 중 3번 | 12번 |
@@ -1448,7 +1448,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 엄폐는 v160에서 나빠졌다가 v161에서 되돌렸다. 봇 한 명의 1분을 기준으로 한 값이다.
 
-| 무엇 | 관성을 넣기 전 | v160(두 번) | v161 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 관&NoBreak;성&NoBreak;을&nbsp;넣&NoBreak;기&nbsp;전 | v160&NoBreak;(&NoBreak;두&nbsp;번&NoBreak;) | v161&numsp; |
 |---|---|---|---|
 | 닿은 엄폐 | 6.9번 | 5.7 / 5.4번 | 7.4번 |
 | 그만둔 달리기 | 38% | 49 / 49% | 23% |
@@ -1459,7 +1459,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 ### 사람의 움직임과 겉모습
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v82 | 발끝이 땅에 박힘 | 6 cm | 1 mm 안 |
 | v100 | 머리의 폭 | 20 cm | 15.2 cm |
@@ -1487,7 +1487,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 어두운 곳의 얼굴 밝기(v161, 밝은 / 중간 / 어두운 살빛):
 
-| 자리 | 전 | 뒤 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 용암굴 | 0.174 / 0.187 / 0.034 | 0.100 / 0.106 / 0.023 |
 | 낮의 집 안 | 0.434 / 0.402 / 0.072 | 0.281 / 0.256 / 0.043 |
@@ -1499,7 +1499,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 ### 화면, 소리, 전투
 
-| 판 | 무엇 | 전 | 뒤 |
+| &numsp;판&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | v96 | 조준경 반짝임의 가장 밝은 점(빨강·초록·파랑의 합) | 660 | 741 |
 | v98 | 구름 그늘이 덮는 땅 | 7% | 약 27% |
@@ -1520,7 +1520,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 가림막을 지난 뒤 남는 피해(v158, 권총 / 소총 / 저격총):
 
-| 가림막 | 남는 피해 |
+| &numsp;&numsp;&numsp;&numsp;가&NoBreak;림&NoBreak;막&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;남&NoBreak;는&nbsp;피&NoBreak;해&numsp;&numsp; |
 |---|---|
 | 4 cm 문 | 60 / 84 / 91% |
 | 문 두 장 | 20 / 68 / 82% |
@@ -1532,7 +1532,7 @@ v156의 방식별 한 판은 번개전 2인 333초, 재기전 855초, 2인조 82
 
 VR 입력이 프레임마다 만드는 쓰레기와 계산(v156):
 
-| 움직임 | 쓰레기(바이트) | 계산(µs, 두 번 잰 값) |
+| &numsp;&numsp;&numsp;움&NoBreak;직&NoBreak;임&numsp;&numsp;&numsp; | &numsp;&numsp;쓰&NoBreak;레&NoBreak;기&NoBreak;(&NoBreak;바&NoBreak;이&NoBreak;트&NoBreak;)&numsp;&numsp;&numsp; | 계&NoBreak;산&NoBreak;(µs,&nbsp;두&nbsp;번&nbsp;잰&nbsp;값&NoBreak;)&numsp; |
 |---|---|---|
 | 서 있기 | 166 → 58 | 4.5 / 3.3 → 5.0 / 6.9 |
 | 걷기 | 234 → 129 | 3.2 / 2.8 → 5.3 / 7.4 |
@@ -1544,7 +1544,7 @@ VR 입력이 프레임마다 만드는 쓰레기와 계산(v156):
 
 1600×900에서 잰 값이다. 숲은 나무를 세 모습으로 나눠 그리면서 줄었고, 물과 땅은 물결과 거품을 더하면서 늘었다.
 
-| 자리 | GPU ms | 삼각형 / 그리기 호출 |
+| &numsp;&numsp;&numsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp; | &numsp;GPU&nbsp;ms&numsp;&numsp; | 삼&NoBreak;각&NoBreak;형&nbsp;/&nbsp;그&NoBreak;리&NoBreak;기&nbsp;호&NoBreak;출&numsp; |
 |---|---|---|
 | 솔숲 | 4.62 → 1.38 | 79만 4천 / 88 → 31만 7천~33만 4천 / 88~119 |
 | 깊은 숲 | 4.07 → 1.22 | 81만 7천 / 191 → 47만 9천~49만 8천 / 230~238 |
@@ -1566,7 +1566,7 @@ VR 입력이 프레임마다 만드는 쓰레기와 계산(v156):
 
 네 방향을 보고 가장 무거운 값이다. 봇은 숨기고 맑은 날에 쟀다. 헤드셋은 에뮬레이터의 가장 낮은 화질에서 한 눈, PC는 1280×720에서 그림자와 화면 마무리까지 넣은 값이다. 차례는 그리기 호출 / 천 삼각형이다.
 
-| 장소 | 헤드셋 전 | 헤드셋 뒤 | PC 전 | PC 뒤 |
+| &numsp;&numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;전&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;뒤 | &numsp;&numsp;PC&nbsp;전&numsp;&numsp; | &numsp;&numsp;PC&nbsp;뒤&numsp;&numsp; |
 |---|---|---|---|---|
 | 비행선 갑판 | 166 / 110 | 34 / 76 | 277 / 297 | 101 / 290 |
 | 하늘 330 m | 135 / 103 | 38 / 77 | 247 / 260 | 97 / 224 |

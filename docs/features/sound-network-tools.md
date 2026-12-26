@@ -16,7 +16,7 @@
 - 16비트 정수로 두면 PC에서 38.30 MB, 헤드셋에서 31.17 MB다.
 - 그 가운데 이음매 없이 반복되는 소리(루프)가 43개, 방의 울림 자료가 3개, 스테레오가 50개다.
 
-| 파일 | 이름 수 | 변주 PC / 헤드셋 | 길이 PC / 헤드셋(초) | 16비트 크기 PC / 헤드셋(MB) | 담은 것 |
+| &numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp; | 이&NoBreak;름 수 | 변&NoBreak;주&nbsp;PC&nbsp;/&numsp; 헤&NoBreak;드&NoBreak;셋 | 길&NoBreak;이&nbsp;PC&nbsp;/ &numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(&NoBreak;초&NoBreak;)&numsp;&numsp; | 16&NoBreak;비&NoBreak;트&nbsp;크&NoBreak;기 PC&nbsp;/ &numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(MB)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;담&NoBreak;은&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- | --- | --- |
 | foley.js | 74 | 240 / 220 | 131.8 / 109.7 | 9.83 / 7.37 | 총성, 메아리, 탄 스침, 폭발, 귀울림, 방 울림 자료 |
 | foley2.js | 121 | 370 / 315 | 194.6 / 176.6 | 13.12 / 10.46 | 발소리, 탄착, 탄피, 장전, 물건, 회복, 메뉴, 천둥, 새 |
@@ -36,7 +36,7 @@
 
 소리 하나는 함수 하나다. `F.def(이름, { n 변주 수, ch 채널 수, dur 길이, sr 샘플레이트, loop 루프 }, 만드는 함수)`로 등록하고, 미리 계산하거나 처음 쓸 때 계산한다. 함수는 아래 아홉 가지 도구를 섞어 쓴다.
 
-| 함수 | 하는 일 |
+| 함&NoBreak;수 | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | nz | 잡음을 상태 변수 필터(SVF)로 거른다. 저역·대역·고역. 필터의 주파수를 시간에 따라 옮길 수 있고, 계수는 16샘플마다 새로 셈한다 |
 | tn | 사인·삼각·톱니 파형. 높낮이를 시간에 따라 옮긴다 |
@@ -84,7 +84,7 @@
 
 ## 소리 설정
 
-| 설정 | 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;처&NoBreak;음&nbsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 전체 소리 크기 | 0~1 | 0.8(출구에서 0.62를 곱한다) |
 | 효과음(총성, 발소리, 폭발, 탈것) | 0~100%, 5%씩 | 100% |
@@ -109,7 +109,7 @@
 - 길: 보이스 → 버스 → 갈래마다의 크기 → 귀 먹먹함 → 전체 크기 → 리미터 → 스피커
 - 버스 10개: `gun` 총성, `tail` 메아리, `blast` 폭발, `sfx` 짧은 소리, `step` 발소리와 몸소리, `eng` 탈것, `amb` 주변, `ui` 메뉴, `game` 알림, `music` 음악
 
-| 항목 | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp; | &numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp; |
 | --- | --- | --- |
 | 동시에 나는 소리(이어지는 소리 포함) | 40 | 24 |
 | 자리가 있는 보이스 / 자리가 없는 보이스 | 28 / 28 | 16 / 16 |
@@ -143,7 +143,7 @@
 
 총마다 재료를 다섯 겹 둔다: 몸통(변주 4), 기계(4), 좌우로 넓은 겹(2), 먼 소리(4, 헤드셋 3), 소음기(4).
 
-| 총 | 메아리 크기 | 기계 갈래 | 크기 | 몸통 길이(초) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 메&NoBreak;아&NoBreak;리&nbsp;크&NoBreak;기 | 기&NoBreak;계&nbsp;갈&NoBreak;래 | 크&NoBreak;기 | 몸&NoBreak;통&nbsp;길&NoBreak;이&NoBreak;(&NoBreak;초&NoBreak;) |
 | --- | --- | --- | --- | --- |
 | pistol 권총 | 작게 | 슬라이드 | 0.74 | 0.34 |
 | revolver 리볼버 | 가운데 | 돌림통 | 0.92 | 0.50 |
@@ -173,7 +173,7 @@
 
 아래 표들의 '절반 / 끝'은 크기가 절반이 되는 거리와 더는 들리지 않는 거리다.
 
-| 소리 | 절반이 되는 거리 / 끝(m) | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;절&NoBreak;반&NoBreak;이&nbsp;되&NoBreak;는&nbsp;거&NoBreak;리&nbsp;/&numsp;&numsp; 끝&NoBreak;(m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 탄이 박힘 | 7 / 70 | 바닥 재질 9가지(풀, 흙, 모래, 돌, 나무, 쇠, 유리, 물, 천)마다 다르다 |
 | 도탄 | 9 / 40 | 돌과 쇠에서 40 m 안일 때 16% |
@@ -200,7 +200,7 @@
 - 바닥 9가지(풀, 흙, 모래, 돌, 나무, 쇠, 물, 유리, 천)마다 뛰는 소리와 걷는 소리가 따로 있다. 걷기는 뒤꿈치와 앞꿈치가 85~115 ms 간격으로 닿는다.
 - 보폭은 0.72 + 0.19 × 속력(m)이다. 빨리 갈수록 길어진다.
 
-| 소리 | 절반 / 끝(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;절&NoBreak;반&nbsp;/&nbsp;끝&NoBreak;(m)&numsp;&numsp; |
 | --- | --- |
 | 뛰는 발소리 | 6 / 42 |
 | 걷는 발소리 | 4 / 20 |
@@ -242,7 +242,7 @@
 
 문 소리는 11가지다. 방 안쪽 문은 0.8배로 작다(차는 소리는 그대로다).
 
-| 소리 | 언제 | 절반 / 끝(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;절&NoBreak;반&nbsp;/&nbsp;끝&NoBreak;(m)&numsp;&numsp; |
 | --- | --- | --- |
 | 나무문 열기 · 닫기 | 보통으로 여닫을 때 | 5 / 42 · 6 / 50 |
 | 쇠문 열기 · 닫기 | 쇠로 된 문 | 6 / 48 · 7 / 60 |
@@ -255,7 +255,7 @@
 
 부서지는 것의 소리는 13가지다.
 
-| 소리 | 언제 | 절반 / 끝(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 절&NoBreak;반&nbsp;/&nbsp;끝&NoBreak;(m) |
 | --- | --- | --- |
 | 유리 금 | 유리가 깨지기 전에 금이 갈 때 | 6 / 70 |
 | 나무 상자 · 오지그릇 · 병 · 양철 · 드럼통 · 플라스틱 | 부서질 때 | 10 / 120 |
@@ -277,7 +277,7 @@
 - 다가오고 멀어질 때 높낮이가 바뀐다(도플러, 최대 ±10%).
 - 차에 타면 시동 소리가 나고, 속력을 따라 도로 소리와 변속기 울음(30 m 안)이 높아진다.
 
-| 탈것의 짧은 소리 | 부딪힘 | 착지 | 문 | 미끄러짐 | 바퀴 터짐 | 경적 | 총알 맞음 | 불 |
+| &numsp;&numsp;탈&NoBreak;것&NoBreak;의&nbsp;짧&NoBreak;은&nbsp;소&NoBreak;리&numsp;&numsp; | 부&NoBreak;딪&NoBreak;힘 | 착&NoBreak;지 | 문 | 미&NoBreak;끄&NoBreak;러&NoBreak;짐 | 바&NoBreak;퀴&nbsp;터&NoBreak;짐 | 경&NoBreak;적 | 총&NoBreak;알&nbsp;맞&NoBreak;음 | 불&numsp; |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 절반이 되는 거리(m). 끝은 모두 260 | 16 | 10 | 7 | 12 | 15 | 34 | 10 | 10 |
 
@@ -325,7 +325,7 @@
 - 바다의 부표에도 종이 달려 있다.
 - 짐승 소리: 물고기가 튀는 소리 7 / 60 m, 짐승 110 m, 꿩과 작은 새가 날아오르는 소리
 
-| 장소 | 놓인 소리 |
+| &numsp;&numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;놓&NoBreak;인&nbsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | 돌담 마을 | 천, 풍경, 작은 종 |
 | 한가운데 장터 | 시계, 천, 전기 울림(그리고 시계탑의 종) |
@@ -379,7 +379,7 @@
 - 방의 울림은 셋이다: 방(0.35초), 좁은 콘크리트 방(0.9초), 큰 홀(1.7초). 60 dB 잦아드는 시간이다.
 - 벽 너머의 소리는 재질마다 다르게 깎인다.
 
-| 재질 | 깎는 크기(dB) | 남는 높은 소리의 끝(Hz) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;재&NoBreak;질&numsp;&numsp;&numsp;&numsp;&numsp; | 깎&NoBreak;는&nbsp;크&NoBreak;기&NoBreak;(dB) | &numsp;&numsp;남&NoBreak;는&nbsp;높&NoBreak;은&nbsp;소&NoBreak;리&NoBreak;의&numsp;&numsp; 끝&NoBreak;(Hz) |
 | --- | --- | --- |
 | 나무 | 9 | 1,700 |
 | 유리 | 5 | 4,200 |
@@ -419,7 +419,7 @@
 
 ## 음악
 
-| 곡 | 언제 | 빠르기(한 박) | 내용 |
+| &numsp;&numsp;&numsp;곡&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 빠&NoBreak;르&NoBreak;기&NoBreak;(&NoBreak;한&nbsp;박&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- |
 | 대기실 | 개인 대기실 | 0.93초 | 레 도리안의 느린 가락 네 토막(여덟 마디씩). 차례, 가락을 맡는 악기(건반 55%, 뜯는 줄 45%), 뜯는 무늬 셋, 성긴 편성(30%)을 매번 새로 고른다. 두 토막마다 9~20초 쉰다 |
 | 비행선 | 비행선을 타고 있을 때 | 0.64초 | 낮은 줄과 북. 마디가 지날수록 겹이 는다. 뛰어내리면 2.2초에 걷힌다 |
@@ -456,7 +456,7 @@
 - 귀로 들을 수 없는 소리는 나오지 않는다. 벽, 거리, 날씨까지 셈한 크기가 −40 dB를 넘어야 한다. 소리를 낼 때 셈한 크기와 방향을 그대로 받아 그린다.
 - 갈래는 모양으로 나눈다. 색은 거들 뿐이다.
 
-| 갈래 | 발소리 | 총소리 | 탈것 | 폭발 | 장전·회복 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 발&NoBreak;소&NoBreak;리 | &numsp;총&NoBreak;소&NoBreak;리&numsp; | 탈&NoBreak;것 | 폭&NoBreak;발 | 장&NoBreak;전&NoBreak;·&NoBreak;회&NoBreak;복 |
 | --- | --- | --- | --- | --- | --- |
 | 모양 | 발자국 | 겨눔 표시 | 바퀴 | 불꽃 | 편 손 |
 | 남아 있는 시간(초) | 1.2 | 1.5 | 0.7 | 2.2 | 1.2 |
@@ -476,7 +476,7 @@
 
 '변주 × 길이'이고 Q는 헤드셋에서 다른 값이다. 샘플레이트는 PC 값이며 헤드셋은 32,000 Hz를 넘지 않는다.
 
-| 갈래(코드의 이름) | 변주 × 길이(초) | 샘플레이트(Hz) | 비고 |
+| &numsp;갈&NoBreak;래&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;의&nbsp;이&NoBreak;름&NoBreak;)&numsp;&numsp; | &numsp;&numsp;변&NoBreak;주&nbsp;×&nbsp;길&NoBreak;이&NoBreak;(&NoBreak;초&NoBreak;)&numsp;&numsp;&numsp; | &numsp;&numsp;샘&NoBreak;플&NoBreak;레&NoBreak;이&NoBreak;트&NoBreak;(Hz)&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;비&NoBreak;고&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- |
 | 총성 몸통 g.(총 11) | 4 × 0.22~0.85 | 44,100 | 총마다 길이가 다르다([총성](#총성)의 표) |
 | 총 기계 m.(총 11) | 4 × 0.17~0.22 | 44,100 | |
@@ -550,7 +550,7 @@
 - 머리 위에 이름표가 있다. 끊긴 사람은 '· 끊김'이라고 적힌다. 나를 지켜보는 사람의 수도 보인다.
 - **연결 품질**: 막대 네 개와 왕복 시간, 손실, 받는 양이 보인다.
 
-| 막대 | 왕복 시간 | 늦은 비율 |
+| 막&NoBreak;대 | &numsp;&numsp;&numsp;&numsp;왕&NoBreak;복&nbsp;시&NoBreak;간&numsp;&numsp;&numsp;&numsp;&numsp; | 늦&NoBreak;은&nbsp;비&NoBreak;율 |
 | --- | --- | --- |
 | 4 | 90 ms까지 | 2%까지 |
 | 3 | 180 ms까지 | 6%까지 |
@@ -568,7 +568,7 @@
 
 중계 서버는 판정을 하지 않는다. 방장(그 판의 봇과 폭풍을 굴리는 사람)의 화면이 세계를 굴리고, 내가 맞은 피해는 내 화면이 정한다.
 
-| 맡은 쪽 | 맡은 일 |
+| &numsp;&numsp;&numsp;&numsp;맡&NoBreak;은&nbsp;쪽&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;맡&NoBreak;은&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | 저마다의 화면 | 내 몸의 자리와 동작, 내가 쏜 탄이 맞았는지, **내가 맞은 피해와 방탄 셈**, 내가 쓰러졌는지 |
 | 방장(판을 시작한 사람) | 봇 전부, 재 폭풍, 보급, 물자의 주인, 봇이 맞은 피해, 끊긴 사람의 몸, 순위, 판 닫기, 빈 차 |
@@ -584,7 +584,7 @@
 
 ## 파일의 갈래
 
-| 파일 | 맡은 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;맡&NoBreak;은&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | net.js | 연결, 메시지 검사, 시계와 품질, 방장 넘기기, 총성 |
 | netcode.js | 자리와 상태를 짧은 글로 줄이고 푼다. 게임과 부하 시험이 같이 쓴다 |
@@ -601,7 +601,7 @@
 
 ### 서버와 주고받는 것
 
-| 종류 | 보내는 쪽 → 받는 쪽 | 뜻 | 빈도와 한도 |
+| &numsp;&numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp;&numsp; | 보&NoBreak;내&NoBreak;는&nbsp;쪽&nbsp;→&nbsp;받&NoBreak;는&nbsp;쪽&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;빈&NoBreak;도&NoBreak;와&nbsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- |
 | rv | 서버 → 새 접속 | 서버의 버전 번호. 첫 메시지 | 접속할 때 |
 | hi | 나 → 서버 | 버전 번호, 재접속 열쇠(12~40자), 방 코드 | 접속할 때. 1초 안에 없으면 열린 방 |
@@ -621,7 +621,7 @@
 
 ### 자리
 
-| 종류 | 보내는 쪽 → 받는 쪽 | 뜻 | 빈도와 한도 |
+| 종&NoBreak;류&numsp; | 보&NoBreak;내&NoBreak;는&nbsp;쪽&nbsp;→&nbsp;받&NoBreak;는&nbsp;쪽&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;빈&NoBreak;도&NoBreak;와&nbsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- |
 | s | 저마다 → 모두 | 내 자리와 상태 | 0.064초마다. 갑판 0.095초, 가만히 있으면 0.45초, 화면이 멈췄으면 0.24초 |
 | B (H) | 방장 → 모두 | 봇 모두의 자리 | 0.098초마다 |
@@ -630,7 +630,7 @@
 
 ### 판의 흐름
 
-| 종류 | 뜻 | 모양과 빈도 |
+| &numsp;&numsp;종&NoBreak;류&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;모&NoBreak;양&NoBreak;과&nbsp;빈&NoBreak;도&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | start (H) | 판 시작, 또는 늦게 온 사람에게 주는 판 전체 | 봇 128줄, 물자 60,000칸, 사람 128 |
 | want | 진행 중인 판을 달라 | 2.5초마다 네 번까지 |
@@ -648,7 +648,7 @@
 
 ### 싸움
 
-| 종류 | 뜻 | 모양과 빈도 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;모&NoBreak;양&NoBreak;과&nbsp;빈&NoBreak;도&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | shot | 내 총성(자리, 방향, 총, 소음기) | 한 발에 하나. 서버가 900 m 안에만 전한다 |
 | bshot (H) | 봇의 총성 | |
@@ -669,7 +669,7 @@
 
 ### 물건과 세계
 
-| 종류 | 뜻 | 모양과 빈도 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;모&NoBreak;양&NoBreak;과&nbsp;빈&NoBreak;도&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | grab · gave (H) | 이 물자를 줘 · 답 | 1.2초 기다린다 |
 | pick · drop | 집었다 · 내려놓았다 | |
@@ -686,7 +686,7 @@
 
 ### 알리기와 꾸미기
 
-| 종류 | 뜻 | 빈도 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;빈&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | name | 이름(24자 안), 차림 번호 24개까지, 레벨 1~99 | 바뀔 때 |
 | ping · say · focus | 핑 · 짧은 말 · 집중할 상대 | focus는 1.2초에 한 번 |
@@ -703,7 +703,7 @@
 
 글자 하나에 여섯 비트를 담는다(64글자표). JSON 안에 그대로 실을 수 있다. 1.4초에 한 번은 모든 값을 적은 줄(키프레임)을 보내고, 그 사이에는 키프레임에서 벌어진 만큼만 적은 짧은 줄(델타)을 보낸다.
 
-| 값 | 글자 | 촘촘함 |
+| &numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp; | 글&NoBreak;자 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;촘&NoBreak;촘&NoBreak;함&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | x, z(키프레임) | 3씩 | 1/64 m, ±2,048 m |
 | y(키프레임) | 3 | 1/64 m, −64 m부터 |
@@ -741,7 +741,7 @@
 
 중계 서버가 받는 사람마다 거리를 재서 고른다.
 
-| 거리 | 보내는 비율 |
+| &numsp;&numsp;거&NoBreak;리&numsp;&numsp; | &numsp;&numsp;보&NoBreak;내&NoBreak;는&nbsp;비&NoBreak;율&numsp;&numsp;&numsp; |
 | --- | --- |
 | 150 m 안 | 모두 |
 | 300 m 안 | 둘에 하나 |
@@ -766,7 +766,7 @@
 5. 방탄을 한 번만 셈하고 실제 피해, 부서진 방탄구, 결과를 `hres`로 답한다.
 6. 쏜 쪽은 미리 셈한 값과의 차이만큼 기록을 고치고, 방탄구가 부서진 것을 몰랐으면 그때 알린다.
 
-| 그럴듯한지 보는 것 | 한도 |
+| &numsp;그&NoBreak;럴&NoBreak;듯&NoBreak;한&NoBreak;지&nbsp;보&NoBreak;는&numsp; 것 | &numsp;&numsp;&numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | 한 발의 피해 | 그 총의 피해 × 알 수 × 부위 배율 × 1.5 × 묶은 수(4까지) + 6 |
 | 거리 | 그 총의 사거리(없으면 900 m) + 60 m |
@@ -813,7 +813,7 @@
 
 ## 서버 켜기
 
-| 명령 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;명&NoBreak;령&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | `python -X utf8 dev/serve.py` | Wi-Fi 주소의 8443번에서 HTTPS로 게임과 중계를 함께 연다. 인증서가 필요하다 |
 | `python -X utf8 dev/serve.py 127.0.0.1 8777 --plain` | 인증서 없이 이 PC에서만 |
@@ -823,7 +823,7 @@
 - 서버는 파이썬 표준 라이브러리만 쓴다(asyncio). Wi-Fi 주소를 스스로 찾고, 끝이 .1인 주소(가상 어댑터)는 뒤로 미룬다.
 - 인증서는 RSA 2048, SHA-256, 825일이고 이 PC의 주소와 localhost를 담는다. 다른 인증서를 만들 수 없는 것(CA:FALSE)이다.
 
-| 주소 | 답 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;주&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;답&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | `/`, `/index.html`, `/dev-xr.html`, `/style.css`, `/hud.css`, `/js/이름.js`(소문자와 숫자만) | 파일 |
 | `/ws` | WebSocket 중계 |
@@ -837,7 +837,7 @@
 
 ## 서버가 막는 것
 
-| 막는 것 | 한도 |
+| &numsp;&numsp;&numsp;&numsp;막&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | 다른 사이트의 페이지에서 온 접속 | Origin과 Host가 다르면 403 |
 | 접속자 | 64명 |
@@ -902,7 +902,7 @@
 
 `node dev/test/all.mjs [fast] [--jobs=3]`가 서버(8778번)를 스스로 켜고 끄며 셋씩 나란히 돌린다. 시험 하나의 한도는 560초이고, 실패가 있으면 종료 코드가 1이다. `fast`는 match와 vr을 뺀다.
 
-| 시험 | 여는 방법 | 보는 것 | 통과 기준 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;시&NoBreak;험&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;여&NoBreak;는&nbsp;방&NoBreak;법&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;보&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;통&NoBreak;과&nbsp;기&NoBreak;준&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- |
 | match | PC 표 | 분대전 한 판을 화면 없이 처음부터 끝까지 | 오류 0. 게임 시간 960초(실제 480초) 안에 끝나고, 300초 전에 끝나지 않는다 |
 | vr | 헤드셋 에뮬레이터, 프레임을 손으로 | 메뉴 → 비행선 → 하늘 → 다섯 장소에서 두 눈 그림 | 페이지 오류 0, WebGL 오류 0. 이어서 차림을 여섯 번 바꾼다. 두 눈을 한 번에 그린 것과 따로 그린 것의 화소 차이, 그리기 횟수, 삼각형은 찍기만 하고 통과 여부에는 쓰지 않는다 |
@@ -924,7 +924,7 @@ node dev/run.mjs <스크립트.js> [--page=index.html] [--hash=mute] [--size=128
 
 개발용 PC에서 셋씩 나란히 돌린 결과다. 일곱 가지 모두 통과했고, 걸린 시간의 합은 326초다.
 
-| 시험 | 걸린 시간 | 결과 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;시&NoBreak;험&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 걸&NoBreak;린&nbsp;시&NoBreak;간 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;결&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | match | 113초 | 분대전 한 판을 끝까지. 게임 시각 922초, 55,440프레임을 84초에 돌렸다. 가장 느렸던 60프레임의 평균은 23 ms(판을 시작한 순간) |
 | vr | 55초 | 대기실 장면에서 두 눈을 한 번에 그린 것과 따로 그린 것의 화소 차이는 최대 1(255 가운데), 눈에 띄는 차이(8 초과)는 0화소. WebGL 오류 0 |
@@ -944,7 +944,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 그림 없는 게임을 한 프로그램 안에 여럿 띄워 진짜 중계 서버에 붙이고, 모두의 세계가 같은지 견준다. `all`은 soak를 뺀 27가지다. 막 일어난 일은 전송만큼 늦게 닿으므로, 다른 점은 0.7초 뒤에도 남아 있어야 잘못으로 친다.
 
-| 이름 | 보는 것 | 기준 |
+| &numsp;이&NoBreak;름&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;보&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;준&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | join | 모이기, 출격, 두 세계 비교 | 48명 이하, 받는 양 1초에 25 kB 미만 |
 | dmg | 방탄은 한 번만, 준 피해 = 받은 피해, 산탄 묶기, 말이 안 되는 피해 버리기, 처치, 도움, 봇 | 차이 0.2 이내 |
@@ -979,7 +979,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 ## 그 밖의 개발 도구
 
-| 도구 | 명령 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;도&NoBreak;구&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;명&NoBreak;령&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 그림 없는 실행 | `node dev/headless.js` | 게임을 브라우저 없이 Node에서 켜고 여는 시간과 한 프레임 시간을 찍는다 |
 | 손님 | `node dev/guests.js [주소] [사람 수=2] [초=240] [r=방 코드] [still] [boss]` | 그림 없는 손님이 브라우저의 사람 둘레를 뛴다. 콘솔에서 `await netCompare()`로 세계를 견준다 |
@@ -1063,7 +1063,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 ### 소리에서 더 풀린 문제
 
-| 문제 | 까닭 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 출격 단추를 누르면 1초쯤 멈춤 | 브라우저가 소리 장치를 처음 여는 데 1초까지 걸린다 | 불러오는 화면에서 잠든 채로 미리 연다 |
 | 창을 다시 열면 밀린 소리가 한꺼번에 터짐 | 잠든 오디오 컨텍스트에 소리가 쌓였다 | 멈춰 있는 동안의 소리는 버린다 |
@@ -1085,7 +1085,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 ### 여럿이 하기에서 더 풀린 문제
 
-| 문제 | 까닭 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 남이 8초를 건너뛰어 보임 | 시각이 8.19초마다 되풀이된다. 판을 다시 받을 때 온 앞선 때의 줄을 '한 바퀴 돈 것'으로 읽었다 | 차이가 2,300/4,096을 넘으면 앞선 때의 줄로 보고 버린다 |
 | 서 있던 사람이 움직이기 시작할 때 미끄러짐 | 서 있는 동안에는 소식을 아낀다. 0.45초 전 자리에서 지금 자리로 이으면 천천히 미끄러진다 | 직전까지 그 자리에 서 있었던 것으로 줄 하나를 채워 넣는다 |
@@ -1106,7 +1106,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 ### 서버에서 더 풀린 문제
 
-| 문제 | 까닭 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 적은 사람끼리 할 때 움직임이 늦고 들쭉날쭉함 | 묶으려고 기다린 만큼 늦어진다 | 사람 수에 따라 4·16·30 ms로 나누고, 앞서 보낸 지 충분히 지났으면 기다리지 않는다 |
 | 막 출격한 사람을 쓰러진 사람으로 침 | 갑판을 떠나며 보낸 빈 줄이 출격 알림과 엇갈렸다 | 출격 뒤 2초 동안은 그 줄을 믿지 않는다. 이때 끊겨도 자리를 지킨다 |
@@ -1120,7 +1120,7 @@ node dev/nettest.js [주소=http://127.0.0.1:8779/index.html] [시험 이름,…
 
 ### 도구와 시험에서 더 풀린 문제
 
-| 문제 | 까닭 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 오류 하나로 VR 화면이 영영 멈춤 | three.js r149는 콜백이 끝난 뒤에야 다음 프레임을 예약한다 | 프레임을 감싸개로 부르고, 오류가 나도 장면은 그린다. 같은 오류는 한 번만 적는다 |
 | 처음 보는 물건 앞에서 멈칫 | 셰이더를 그때 만든다 | 불러오는 화면에서 나란히 미리 만든다 |

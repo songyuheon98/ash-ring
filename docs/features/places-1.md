@@ -28,7 +28,7 @@
 - 물자가 놓일 자리는 저마다 보통, 좋음, 아주 좋음의 값을 따로 가진다. 좋은 자리일수록 높은 데 많다. 땅에서 2.4 m 이상 올라간 자리(위층, 지붕, 발판)가 아주 좋은 자리는 66곳 가운데 35곳, 보통 자리는 408곳 가운데 84곳이다.
 - 섬은 정해진 시드에서 자라므로 누구의 기기에서나 같다. 그 자리에 무엇이 나오는지는 판마다 달라진다.
 
-| 장소 | 아이디 | 지도 칸 | 섬 한가운데에서 | 땅 높이 | 다진 반경 | 물자 등급 | 큰길 |
+| &numsp;&numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp;&numsp; | &numsp;아&NoBreak;이&NoBreak;디&numsp; | 지&NoBreak;도&numsp; 칸 | 섬&nbsp;한&NoBreak;가&NoBreak;운&NoBreak;데&NoBreak;에&NoBreak;서 | &numsp;&numsp;땅&nbsp;높&NoBreak;이&numsp;&numsp; | &numsp;다&NoBreak;진&nbsp;반&NoBreak;경&numsp; | &numsp;물&NoBreak;자&numsp;&numsp; 등&NoBreak;급 | 큰&NoBreak;길&numsp; |
 |---|---|---|---|---|---|---|---|
 | 돌담 마을 | `village` | E7 | 서쪽 350 m | 15.2 m | 38 m | 1 적음 | 지난다 |
 | 폐창고 | `depot` | I7 | 동쪽 522 m | 16.4 m | 30 m | 2 보통 | 지난다 |
@@ -63,7 +63,7 @@
 
 ## 숫자로 보기
 
-| 장소 | 건물 | 옛집 | 방 | 집 안 계단 | 물자 자리 | 보통 / 좋음 / 아주 좋음 | 차 자리 | 가장 높은 물자 자리 | 충돌 상자 |
+| &numsp;&numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp; | 건&NoBreak;물 | 옛&NoBreak;집 | &numsp;방&numsp; | 집 안 계&NoBreak;단 | 물&NoBreak;자 자&NoBreak;리 | &numsp;보&NoBreak;통&nbsp;/&nbsp;좋&NoBreak;음&nbsp;/&numsp; 아&NoBreak;주&nbsp;좋&NoBreak;음 | 차 자&NoBreak;리 | &numsp;가&NoBreak;장&numsp; 높&NoBreak;은 물&NoBreak;자 자&NoBreak;리 | &numsp;충&NoBreak;돌&numsp; 상&NoBreak;자 |
 |---|---|---|---|---|---|---|---|---|---|
 | 돌담 마을 | 19 | 3 | 28 | 13 | 33 | 28 / 5 / 0 | 3 | 6.2 m | 1,118 |
 | 폐창고 | 1 | 1 | 2 | 2 | 29 | 18 / 7 / 4 | 3 | 10.4 m | 660 |
@@ -103,7 +103,7 @@
 
 섬에서 가장 오래된 마을이다. 검은 돌담이 이어지는 고샅길을 따라 돌집과 회벽집이 붙어 서 있고, 한가운데에 팽나무와 우물이 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | 물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | E7 | 서쪽 350 m | 15.2 m | 1 적음 | 19채(1층 10, 2층 9), 옛집 3채 | 28칸 | 13곳 | 33곳(보통 28, 좋음 5) | 6.2 m, 좋음 | 3곳 |
 
@@ -129,7 +129,7 @@
 
 새벽물류의 버려진 창고 단지다. 큰 창고 두 동과 사무동, 물탱크 탑, 컨테이너 골목이 담과 철망으로 둘러싸여 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&numsp;&ZeroWidthSpace;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | I7 | 동쪽 522 m | 16.4 m | 2 보통 | 1채(2층 1), 옛집 1채, 큰 창고 2동 | 2칸 | 2곳 | 29곳(보통 18, 좋음 7, 아주 좋음 4) | 10.4 m, 아주 좋음 | 3곳 |
 
@@ -152,7 +152,7 @@
 
 작은 어항이다. 돌로 쌓은 안벽과 바다로 뻗은 48 m 잔교에 고깃배가 매여 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&numsp;&ZeroWidthSpace;데&NoBreak;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | G10 | 남쪽 729 m | 1.7 m | 2 보통 | 5채(1층 1, 2층 3, 3층 1), 옛집 3채, 위판장 | 10칸 | 8곳 | 30곳(보통 21, 좋음 7, 아주 좋음 2) | 9.8 m, 좋음 | 3곳 |
 
@@ -177,7 +177,7 @@
 
 북동쪽 끝의 곶이다. 안쪽 나선 층계로 걸어 오르는 등대가 바다와 섬을 함께 내려다본다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&numsp;&ZeroWidthSpace;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | I3 | 북동쪽 845 m | 3.3 m | 1 적음 | 3채(1층 2, 2층 1), 옛집 1채, 등대 | 4칸 | 1곳 | 13곳(보통 10, 좋음 2, 아주 좋음 1) | 16.1 m, 아주 좋음 | 2곳 |
 
@@ -197,7 +197,7 @@
 
 섬 남서쪽의 높은 언덕이다. 땅 높이가 64.4 m이고 풍력 발전기 4기가 서 있어 멀리서도 자리를 알 수 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이&numsp; | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방 | 집&nbsp;안&numsp; 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | D8 | 남서쪽 558 m | 64.4 m | 1 적음 | 1채(2층 1), 정비동 | 2칸 | 2곳 | 16곳(보통 12, 좋음 4) | 6.0 m, 보통 | 2곳 |
 
@@ -217,7 +217,7 @@
 
 화산을 지켜보던 관측소다. 지붕 위의 흰 전파 돔과 마당의 큰 접시가 눈에 띈다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&numsp;&ZeroWidthSpace;데&NoBreak;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | 가&NoBreak;장&nbsp;높&numsp;&ZeroWidthSpace;은 물&NoBreak;자&nbsp;자&ZeroWidthSpace;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | G8 | 남남동쪽 323 m | 20.4 m | 1 적음 | 3채(1층 1, 2층 1, 3층 1), 옛집 1채, 코어 보관소 | 6칸 | 5곳 | 20곳(보통 14, 좋음 5, 아주 좋음 1) | 9.3 m, 아주 좋음 | 3곳 |
 
@@ -239,7 +239,7 @@
 
 소나무 숲속의 통나무 산장과 산불 감시탑이다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | H5 | 동북동쪽 394 m | 15.7 m | 1 적음 | 2채(1층 1, 2층 1), 장작 창고 | 3칸 | 1곳 | 14곳(보통 11, 좋음 2, 아주 좋음 1) | 11.7 m, 아주 좋음 | 2곳 |
 
@@ -257,7 +257,7 @@
 
 서쪽 바닷가의 군 초소다. 띠를 두른 감시탑과 흙을 돋운 교통호가 바다를 향한다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | C5 | 서북서쪽 810 m | 2.3 m | 2 보통 | 3채(1층 2, 2층 1), 보트 창고 | 4칸 | 3곳 | 27곳(보통 16, 좋음 10, 아주 좋음 1) | 8.9 m, 아주 좋음 | 3곳 |
 
@@ -279,7 +279,7 @@
 
 화산 꼭대기의 분화구다. 물자는 좋지만 숨을 곳이 거의 없다. 바닥 높이는 72.9 m이고 둘레 능선은 87.6~108.2 m다. 능선의 가장 높은 곳이 섬에서 가장 높은 땅이다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&numsp;&ZeroWidthSpace;도 칸 | 섬 한&NoBreak;가&NoBreak;운&numsp;&ZeroWidthSpace;데&NoBreak;에&NoBreak;서 | 땅&nbsp;높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | F4 | 북북서쪽 479 m | 72.9 m (바닥) | 3 많음 | 3채(1층 2, 3층 1), 케이블카 정거장 | 5칸 | 3곳 | 35곳(보통 14, 좋음 14, 아주 좋음 7) | 44.0 m, 아주 좋음 | 3곳 |
 
@@ -301,7 +301,7 @@
 
 섬의 읍내다. 다섯 갈래 길이 만나는 곳에 시계탑 광장이 있고, 그 둘레를 가게와 집이 벽을 맞대고 둘러싼다. 방이 54칸으로 섬에서 가장 많다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&numsp;&ZeroWidthSpace;도 칸 | 섬 한&NoBreak;가&NoBreak;운데&NoBreak;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | F6 | 북북서쪽 63 m | 15.3 m | 2 보통 | 21채(1층 2, 2층 12, 3층 5, 4층 2), 옛집 1채 | 54칸 | 41곳 | 44곳(보통 15, 좋음 28, 아주 좋음 1) | 8.7 m, 좋음 | 3곳 |
 
@@ -327,7 +327,7 @@
 
 고구마 밭 사이의 농가다. 이층 살림집과 큰 헛간, 사일로, 비닐 온실이 마당을 둘러싼다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | F8 | 남남서쪽 295 m | 18.2 m | 1 적음 | 4채(1층 2, 2층 2), 옛집 1채 | 8칸 | 2곳 | 17곳(보통 16, 좋음 1) | 3.7 m, 보통 | 3곳 |
 
@@ -351,7 +351,7 @@
 
 섬의 동쪽 끝 고깃배 항구다. 부두와 방파제가 바다를 안고 있고, 등 뒤의 비탈에 집들이 층층이 서 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방&numsp; | 집&nbsp;안&numsp; 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | K6 | 동쪽 980 m | 1.6 m | 1 적음 | 9채(1층 3, 2층 5, 3층 1) | 18칸 | 11곳 | 24곳(보통 16, 좋음 8) | 9.0 m, 좋음 | 3곳 |
 
@@ -374,7 +374,7 @@
 
 북쪽 언덕의 군 레이더 기지다. 물자 자리 35곳 가운데 31곳이 좋음 이상이고, 두 겹 울타리가 길목을 좁힌다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | G3 | 북북동쪽 758 m | 21.5 m | 3 많음 | 5채(1층 2, 2층 2, 3층 1) | 14칸 | 6곳 | 35곳(보통 4, 좋음 16, 아주 좋음 15) | 9.6 m, 좋음 | 3곳 |
 
@@ -396,7 +396,7 @@
 
 계단처럼 깎인 돌벽 아래의 채석장이다. 잘라 놓은 돌덩이가 미로를 이룬다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | D5 | 서북서쪽 502 m | 18.9 m | 1 적음 | 4채(1층 2, 2층 1, 3층 1) | 7칸 | 5곳 | 21곳(보통 11, 좋음 8, 아주 좋음 2) | 10.1 m, 좋음 | 3곳 |
 
@@ -420,7 +420,7 @@
 
 남동쪽 숲가의 야영지다. 큰 원뿔 천막이 멀리서도 보인다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이&numsp; | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안&numsp; 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | &numsp;가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | J9 | 남동쪽 752 m | 12.7 m | 1 적음 | 5채(1층 4, 2층 1) | 6칸 | 1곳 | 14곳(보통 12, 좋음 2) | 3.7 m, 보통 | 2곳 |
 
@@ -442,7 +442,7 @@
 
 바다를 굽어보는 옛 성 "바람재 옛성"의 터다. 성벽 위의 길을 따라 망루와 문루 사이를 옮겨 다닌다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&numsp;&ZeroWidthSpace;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | B9 | 서남서쪽 933 m | 9.9 m | 2 보통 | 6채(1층 3, 2층 3) | 9칸 | 6곳 | 29곳(보통 11, 좋음 15, 아주 좋음 3) | 3.6 m, 좋음 | 2곳 |
 
@@ -467,7 +467,7 @@
 
 섬의 작은 학교다. 삼층 본관과 체육관이 운동장을 둘러싸고 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방&numsp; | 집&nbsp;안 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | G9 | 남쪽 508 m | 18.1 m | 1 적음 | 5채(1층 2, 2층 2, 3층 1) | 15칸 | 6곳 | 19곳(보통 16, 좋음 3) | 9.8 m, 좋음 | 3곳 |
 
@@ -491,7 +491,7 @@
 
 큰 기름 탱크 다섯이 구름다리로 이어진 저유소다. 탱크 지붕 위로 옮겨 다닐 수 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&numsp;&ZeroWidthSpace;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | I5 | 동북동쪽 588 m | 13.9 m | 2 보통 | 3채(1층 2, 2층 1) | 6칸 | 2곳 | 23곳(보통 9, 좋음 13, 아주 좋음 1) | 7.4 m, 좋음 | 3곳 |
 
@@ -515,7 +515,7 @@
 
 섬의 일터이자 마지막 대피선이 뜨던 항구다. 컨테이너와 창고, 떠나지 못한 사람들의 자리가 72 m 부두에 이어진다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | D10 | 남서쪽 825 m | 3.2 m | 2 보통 | 13채(1층 7, 2층 3, 3층 3) | 23칸 | 16곳 | 39곳(보통 21, 좋음 11, 아주 좋음 7) | 11.1 m, 아주 좋음 | 4곳 |
 
@@ -550,7 +550,7 @@
 
 재가 내린 뒤 버려진 비행장이다. 동서로 뻗은 활주로 한가운데를 두 동강 난 수송기가 가로막고 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&numsp;&ZeroWidthSpace;도 칸 | 섬 한&NoBreak;가&NoBreak;운데&NoBreak;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | &numsp;가&NoBreak;장&numsp;&numsp; 높&NoBreak;은 물&NoBreak;자 자&NoBreak;리 | 차 서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | J6 | 동쪽 744 m | 12.4 m | 3 많음 | 7채(1층 3, 2층 3, 4층 1), 옛집 1채, 격납고 2동, 반원 막사 3동, 탄약고 | 15칸 | 13곳 | 44곳(보통 23, 좋음 14, 아주 좋음 7) | 12.8 m, 아주 좋음 | 3곳 |
 
@@ -587,7 +587,7 @@
 
 재가 내리던 밤 모래톱에 올라앉은 길이 70 m 여객선 '섬이음호'다. 건물은 없고 배 한 척이 통째로 장소다. 좋은 물자는 안쪽 깊은 곳에 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;건&NoBreak;물&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | I10 | 남동쪽 868 m | 0.5 m | 3 많음 | 여객선 한 척 | 없음 | 없음 | 34곳(보통 25, 좋음 3, 아주 좋음 6) | 9.1 m, 아주 좋음 | 2곳 |
 
@@ -613,7 +613,7 @@
 
 하늘이 비치는 얕은 소금판과 흙둑이 펼쳐진 넓은 들이다. 숨을 곳이 드물어 소금 더미와 둑이 엄폐가 된다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안&numsp; 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | &numsp;가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | C6 | 서쪽 740 m | 1.9 m | 1 적음 | 6채(1층 5, 2층 1) | 2칸 | 1곳 | 18곳(보통 16, 좋음 2) | 4.1 m, 보통 | 3곳 |
 
@@ -636,7 +636,7 @@
 
 물질하는 사람들의 작은 마을이다. 낮은 돌집과 돌담이 포구를 안고 있다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&numsp;&ZeroWidthSpace;에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자&numsp; 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안&numsp; 계&NoBreak;단 | &numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp; | &numsp;가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&NoBreak;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | C7 | 서남서쪽 755 m | 1.7 m | 1 적음 | 7채(1층 6, 2층 1) | 8칸 | 2곳 | 15곳(보통 13, 좋음 2) | 4.2 m, 보통 | 2곳 |
 
@@ -660,7 +660,7 @@
 
 언덕 위의 천문대다. 폭풍에 철판 몇 장이 뜯긴 관측 돔이 야적장과 활주로 쪽을 내려다본다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;&numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | J5 | 동북동쪽 750 m | 35.4 m | 2 보통 | 2채(2층 2), 옛집 1채 | 6칸 | 3곳 | 25곳(보통 18, 좋음 6, 아주 좋음 1) | 7.3 m, 좋음 | 1곳 |
 
@@ -684,7 +684,7 @@
 
 문형 크레인 아래의 컨테이너 미로다. 큰길이 가운데를 비스듬히 지난다. 높이 14 m 크레인 위에서 야적장 전체가 내려다보인다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데에&NoBreak;서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차&nbsp;서&numsp;&ZeroWidthSpace;는 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | K5 | 동북동쪽 842 m | 3.4 m | 2 보통 | 2채(1층 1, 2층 1) | 3칸 | 3곳 | 28곳(보통 17, 좋음 8, 아주 좋음 3) | 14.0 m, 아주 좋음 | 3곳 |
 
@@ -709,7 +709,7 @@
 
 북동쪽 바다의 작은 섬이다. 얕은 모래톱을 걸어 건너간다. 물새와 오래된 신호소만 남아 있고 차가 서는 자리는 없다.
 
-| 지도 칸 | 섬 한가운데에서 | 땅 높이 | 물자 등급 | 건물 | 방 | 집 안 계단 | 물자 자리 | 가장 높은 물자 자리 | 차 서는 자리 |
+| 지&NoBreak;도 칸 | 섬 한&NoBreak;가&NoBreak;운&NoBreak;데&NoBreak;에서 | 땅 높&NoBreak;이 | 물&NoBreak;자 등&NoBreak;급 | &numsp;건&NoBreak;물&numsp;&numsp; | 방 | 집&nbsp;안 계&NoBreak;단 | &numsp;&numsp;&numsp;물&NoBreak;자&nbsp;자&NoBreak;리&numsp;&numsp;&numsp; | 가&NoBreak;장&nbsp;높&NoBreak;은&numsp; 물&NoBreak;자&nbsp;자&NoBreak;리 | 차 서&NoBreak;는&numsp; 자&NoBreak;리 |
 |---|---|---|---|---|---|---|---|---|---|
 | K4 | 동북동쪽 1,069 m | 15.8 m | 2 보통 | 2채(1층 1, 2층 1) | 3칸 | 1곳 | 29곳(보통 21, 좋음 5, 아주 좋음 3) | 5.7 m, 아주 좋음 | 없음 |
 
@@ -733,7 +733,7 @@
 
 비행선은 높이 260 m에 뜬 대기실이다. 대기실과 훈련장에서는 섬 한가운데 위에 머물고, 판이 시작되면 모두를 태우고 섬을 가로지른다. 아래 갑판은 모두 모이는 출격 대기실이고, 북쪽 상갑판은 개인 대기실이다.
 
-| 층 | 크기 | 바닥 높이 | 쓰임 |
+| &numsp;&numsp;&numsp;층&numsp;&numsp;&numsp; | &numsp;&numsp;크&NoBreak;기&numsp;&numsp;&numsp; | 바&NoBreak;닥&nbsp;높&NoBreak;이 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 아래 갑판 | 16×30 m | 260 m | 출격 대기실, 훈련 자리, 격납 구역 |
 | 상갑판 | 16×6.5 m | 263.4 m | 개인 대기실 |
@@ -757,7 +757,7 @@
 
 샛강을 건너는 다리가 넷 있다. 큰길 다리 둘로는 큰길이 지난다. 다리 자료 하나를 건물, 봇의 길 찾기, 지도, 핀의 길 재기가 함께 읽는다.
 
-| 다리 | 지도 칸 | 길이 | 폭 | 상판 높이 | 짜임 |
+| &numsp;&numsp;&numsp;다&NoBreak;리&numsp;&numsp;&numsp; | 지&NoBreak;도&nbsp;칸 | &numsp;길&NoBreak;이&numsp; | &numsp;폭&numsp;&numsp; | 상&NoBreak;판&nbsp;높&NoBreak;이 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;짜&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 큰길 다리 1 | I10 | 58 m | 7 m | 3.6 m | 콘크리트 상판과 연석, 돌기둥 3개 |
 | 큰길 다리 2 | H9 | 52 m | 7 m | 3.6 m | 콘크리트 상판과 연석, 돌기둥 3개 |
@@ -794,7 +794,7 @@
 
 소품을 장소마다 따로 만들지 않고, 장소 몇 곳이 연장 묶음 하나를 함께 쓴다. 묶음은 그 장소의 한가운데를 (0, 0)으로 하는 좌표로 부른다.
 
-| 묶음 | 쓰는 곳 | 파일 |
+| &numsp;&numsp;&numsp;묶&NoBreak;음&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 바탕 | 모든 장소 | places1.js |
 | 첫째 묶음 | 마을, 폐창고, 선착장, 등대 곶, 바람 언덕, 관측소, 산장, 초소, 분화구 | places1t.js |
@@ -940,7 +940,7 @@
 
 글씨는 하나하나 텍스처로 만들지 않는다. 묶음마다 그림 한 장에 모아 그리고, 장소마다 메시 하나로 붙인다. 판 1,077개가 그림 508개, 그림 4장, 메시 26개로 줄어든다.
 
-| 묶음 | 판 | 서로 다른 그림 | 그림 크기(PC) | 그림 크기(헤드셋) | 크기 맞추기 |
+| &numsp;묶&NoBreak;음&numsp; | &numsp;판&numsp; | 서&NoBreak;로&nbsp;다&NoBreak;른&nbsp;그&NoBreak;림 | 그&NoBreak;림&nbsp;크&NoBreak;기&NoBreak;(PC) | 그&NoBreak;림&nbsp;크&NoBreak;기&NoBreak;(&NoBreak;헤&NoBreak;드&NoBreak;셋&NoBreak;) | &numsp;&numsp;&numsp;&numsp;크&NoBreak;기&nbsp;맞&NoBreak;추&NoBreak;기&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 첫째 | 100 | 92 | 2048×2048 | 1024×1024 | 판의 높이에 비례한 글자 |
 | 둘째 | 519 | 213 | 2048×4096 | 1024×2048 | 높은 것부터 줄을 채우고, 그림의 높이를 2의 거듭제곱으로 늘린다 |

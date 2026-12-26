@@ -34,7 +34,7 @@
 
 ## 시작하고 멈추고 끝내기
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 헤드셋 확인 | 네 가지로 가른다: 쓸 수 있음(`ok`), 헤드셋 없음(`none`), 페이지를 감싼 틀이 막음(`blocked`), https가 아님(`insecure`). 첫 화면에 그에 맞는 안내가 나온다. 쓸 수 있으면 "헤드셋을 찾았습니다. 서서 하고, 둘레 1 m는 비워 두세요." |
 | 세션 | `immersive-vr`를 연다. `local-floor`는 꼭 필요하고 `bounded-floor`는 있으면 쓴다 |
@@ -60,7 +60,7 @@
 
 두 배치 모두 손의 구실로 적혀 있고, 왼손잡이로 바꾸면 거울처럼 바뀐다. 안내 글·조작표·알림의 단추 이름도 지금 배치에 맞춰 바뀐다.
 
-| 표의 이름 | 오른손잡이(기본) | 왼손잡이 |
+| &numsp;&numsp;&numsp;&numsp;표&NoBreak;의&nbsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;오&NoBreak;른&NoBreak;손&NoBreak;잡&NoBreak;이&NoBreak;(&NoBreak;기&NoBreak;본&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;왼&NoBreak;손&NoBreak;잡&NoBreak;이&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 총 든 손 방아쇠 / 그립 / 스틱 누르기 | 오른손 | 왼손 |
 | 총 든 손 아래 단추 | 오른손 A | 왼손 X |
@@ -82,7 +82,7 @@
 
 ### 걷는 동안
 
-| 동작 | 배치 0 '기본' (스틱을 눌러 점프) | 배치 1 '점프 단추' (아래 단추로 점프) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 배&NoBreak;치&nbsp;0&nbsp;'&NoBreak;기&NoBreak;본&NoBreak;'&nbsp;(&NoBreak;스&NoBreak;틱&NoBreak;을&numsp; 눌&NoBreak;러&nbsp;점&NoBreak;프&NoBreak;) | 배&NoBreak;치&nbsp;1&nbsp;'&NoBreak;점&NoBreak;프&nbsp;단&NoBreak;추&NoBreak;' &numsp;(&NoBreak;아&NoBreak;래&nbsp;단&NoBreak;추&NoBreak;로&nbsp;점&NoBreak;프&NoBreak;)&numsp;&numsp; |
 |---|---|---|
 | 걷기 | 왼손 스틱 | 같다 |
 | 돌기 | 오른손 스틱 좌우 | 같다 |
@@ -111,7 +111,7 @@
 
 ### 차에서
 
-| 동작 | 모는 사람 | 얻어 탄 사람(배치 0 / 배치 1) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;는&nbsp;사&NoBreak;람&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 얻&NoBreak;어&nbsp;탄&nbsp;사&NoBreak;람&NoBreak;(&NoBreak;배&NoBreak;치&nbsp;0&nbsp;/&numsp; 배&NoBreak;치&nbsp;1) |
 |---|---|---|
 | 핸들 | 두 손 그립으로 핸들을 쥐고 돌린다. 왼손 스틱 좌우로도 꺾는다 | – |
 | 가속 | 오른손 방아쇠(당긴 만큼, 최소 15%). 왼손 스틱 앞으로도 된다 | – |
@@ -131,7 +131,7 @@
 
 ### 그 밖의 상황
 
-| 상황 | 조작 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;상&NoBreak;황&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 비행선 갑판(강하 전) | 스틱으로 걷거나 방 안에서 실제로 걷는다. 뛰어내리는 법 셋: 난간을 몸으로 넘기, 난간에 붙어 스틱을 바깥으로 0.45초 밀기, 점프나 재장전 단추. 문이 닫혀 있으면 "강하문이 아직 닫혀 있습니다"가 뜨고 난간 안으로 초속 0.9 m로 되돌린다 |
 | 자유 낙하 | 벌린 두 팔을 기울이면 그쪽으로 미끄러지고, 두 손을 내리면 앞으로, 들면 뒤로 간다. 점프나 재장전 단추, 또는 팔을 활짝 벌리면 날개가 펴진다. 스틱으로도 움직인다 |
@@ -155,7 +155,7 @@
 
 ### 걷고 돌고 뛰기
 
-| 기능 | 수치 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;수&NoBreak;치&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 걷기 스틱 | 가운데 14%는 쉬는 자리. 그 밖은 1.35제곱으로 완만하게 커진다(살살 밀면 천천히 걷는다) |
 | 빠르기 | 걷기 초속 3.6 m, 달리기 6.2 m(PC와 같다). 뒷걸음 78%, 옆걸음 92%, 엎드리면 44%, 물속 45% |
@@ -176,7 +176,7 @@
 
 ### 키와 자세
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 저절로 키 재기 | 시작할 때 머리가 가만히 있는 1초의 평균으로 선 눈높이를 잰다. 나중에 더 곧게 0.6초 서 있으면 그만큼 올린다 |
 | 앉아서 하기 자동 | 처음 잰 눈높이가 1.15 m보다 낮으면 "앉은 자세로 맞췄습니다"가 뜨고 선 눈높이(1.62 m)로 올려 준다. 그 뒤 1.35 m보다 높게 0.8초 있으면 "선 자세로 맞췄습니다"로 바뀐다 |
@@ -196,7 +196,7 @@
 
 ### 몸으로 다니기
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 벽 타기 | 손이 벽이나 상자에 닿으면(또는 갑판 끝 22 cm 안) 그립으로 잡는다. 잡은 점은 박혀 있고 몸이 반대로 움직인다. 두 손이면 가운데를 쓴다 |
 | 던져 올리기 | 놓는 순간 지난 0.12초에 가장 세게 당긴 빠르기가 몸에 남는다: 옆으로 초속 4.5 m까지, 위로 5.6 m까지 |
@@ -219,7 +219,7 @@
 
 ### 손과 손가락
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 보이는 손과 팔 | 손, 아래팔, 위팔이 어깨까지 이어져 보인다. 장갑과 소매는 지금 입은 옷을 따른다 |
 | 손가락이 컨트롤러를 따른다 | 그립을 쥐면 네 손가락이 굽고, 방아쇠를 당기면 검지가 굽는다. 그립만 쥐면 가리키는 손, 단추에서 손을 떼면 펴진 손이 된다 |
@@ -240,7 +240,7 @@
 
 ### 총 다루기
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 총은 손에 붙어 있다 | 그립을 계속 쥐지 않아도 총을 들고 있다. 그립은 몸에서 꺼내고 넣을 때만 쓴다 |
 | 두 손으로 겨누기 | 앞손잡이 18 cm 안에서 지도 든 손 그립을 쥐면 받친다. 두 손바닥을 잇는 줄이 총구의 방향이 된다. 그립을 놓거나 40 cm 넘게 멀어지면 풀린다 |
@@ -259,7 +259,7 @@
 
 **총마다의 무게**
 
-| 갈래 | 한 손일 때 늦음(초) | 두 손일 때 늦음(초) | 한 손일 때 처짐(도) | 한 손일 때 흔들림(도) | 반동 배수 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 한&nbsp;손&NoBreak;일 때 늦&NoBreak;음&NoBreak;(&NoBreak;초&NoBreak;) | 두&nbsp;손&NoBreak;일 때 늦&NoBreak;음&NoBreak;(&NoBreak;초&NoBreak;) | 한&nbsp;손&NoBreak;일 때 처&NoBreak;짐&NoBreak;(&NoBreak;도&NoBreak;) | 한&nbsp;손&NoBreak;일&nbsp;때 흔&NoBreak;들&NoBreak;림&NoBreak;(&NoBreak;도&NoBreak;) | 반&NoBreak;동 배&NoBreak;수 |
 |---|---:|---:|---:|---:|---:|
 | 권총 | 0.012 | 0.03 | 0 | 0.12 | 1.0 |
 | 리볼버 | 0.016 | 0.035 | 0.3 | 0.16 | 1.05 |
@@ -276,7 +276,7 @@
 
 눈의 가운데를 기준으로 한 자리다. '안쪽'은 총 든 손 쪽이 +이고, 왼손잡이는 거울처럼 바뀐다.
 
-| 자리 | 쥐는 손 | 옆(m) | 눈에서 아래로(m) | 앞(−)·뒤(+)(m) | 닿는 거리(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;쥐&NoBreak;는&nbsp;손&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;옆&NoBreak;(m)&numsp;&numsp;&numsp;&numsp;&numsp; | 눈&NoBreak;에&NoBreak;서 아&NoBreak;래&NoBreak;로&NoBreak;(m) | 앞&NoBreak;(−)&NoBreak;·&NoBreak;뒤&NoBreak;(+)&NoBreak;(m) | &numsp;&numsp;닿&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m)&numsp;&numsp;&numsp; |
 |---|---|---:|---:|---:|---:|
 | 긴 총 1 (총 든 손 쪽 어깨 뒤) | 총 든 손 | +0.20 | 0.10 | +0.10 | 0.17 |
 | 긴 총 2 (반대쪽 어깨 뒤) | 총 든 손 | −0.20 | 0.10 | +0.08 | 0.17 |
@@ -299,7 +299,7 @@
 
 탈것에 타고 있거나 헤엄치는 동안, 또는 '단추로'를 고르면 단추 한 번으로 끝난다.
 
-| 단계 | 탄창을 쓰는 총 | 권총 | 산탄총(한 발씩) | 리볼버 | 저격총 |
+| &numsp;단&NoBreak;계&numsp;&numsp; | &numsp;&numsp;&numsp;탄&NoBreak;창&NoBreak;을&nbsp;쓰&NoBreak;는&nbsp;총&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;권&NoBreak;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;산&NoBreak;탄&NoBreak;총&NoBreak;(&NoBreak;한&nbsp;발&NoBreak;씩&NoBreak;)&numsp;&numsp; | 리&NoBreak;볼버 | &numsp;&numsp;저&NoBreak;격&NoBreak;총&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 1. 장전 단추 | 탄창이 빠져 바닥에 떨어진다 | 같다 | '산탄 꺼내기' 차례가 된다 | 빈 탄피가 빠진다 | 탄창이 빠진다 |
 | 2. 지도 든 손으로 허리의 탄창집에서 그립 | 새 탄창 | 새 탄창 | 산탄 두 발을 쥔 손 | 탄 묶음(6발) | 새 탄창 |
@@ -325,7 +325,7 @@
 
 **투척물**
 
-| 단계 | 내용 |
+| &numsp;&numsp;단&NoBreak;계&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 쥐기 | 가슴의 투척물 자리에서 지도 든 손 그립 |
 | 핀 뽑기 | 그 손의 방아쇠, 또는 총 든 손을 13 cm 안에 가져가 그립 |
@@ -338,7 +338,7 @@
 
 **회복 물품**
 
-| 물품 | 어디에 대나 | 닿는 거리 |
+| &numsp;&numsp;물&NoBreak;품&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&nbsp;대&NoBreak;나&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;닿&NoBreak;는&nbsp;거&NoBreak;리&numsp;&numsp;&numsp; |
 |---|---|---:|
 | 붕대 | 총 든 팔의 아래팔에 감는다 | 13.5 cm |
 | 구급 주사 | 허벅지 또는 총 든 팔뚝 | 21 cm / 11 cm |
@@ -360,7 +360,7 @@
 
 **때리기**
 
-| 무엇으로 | 필요한 빠르기 | 피해 |
+| &numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;으&NoBreak;로&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;필&NoBreak;요&NoBreak;한&nbsp;빠&NoBreak;르&NoBreak;기&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;피&NoBreak;해&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 총 끝 | 초속 2.7 m 넘게 | 24 |
 | 주먹(그립을 쥔 채) | 초속 2.5 m 넘게 | 15 |
@@ -372,7 +372,7 @@
 
 ### 문과 물건과 유리
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 문 손잡이 잡기 | 손잡이 20 cm 안에서 그립을 쥐면 문이 손을 따라 움직인다. 셔터는 들어 올린다. 손은 손잡이에 붙어 그려진다 |
 | 짧게 쥐기 | 0.45초 안에 0.14라디안보다 적게 움직이고 놓으면 문이 저절로 열리거나 닫힌다 |
@@ -393,7 +393,7 @@
 
 VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총, 물자, 동료, 차)에 붙어 있거나, 고개를 천천히 뒤따라오는 자리에 뜬다. 조준하는 가운데는 비워 둔다. 글자 크기는 각도로 정한다(1.0 = 1도, 글자 크기 설정을 곱한다).
 
-| 표시 | 언제, 어디에, 무엇이 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;표&NoBreak;시&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;언&NoBreak;제&NoBreak;,&nbsp;어&NoBreak;디&NoBreak;에&NoBreak;,&numsp;&numsp; 무&NoBreak;엇&NoBreak;이 |
 |---|---|
 | 탄약 패널 | 총몸 옆 92×40 mm. 남은 탄(25% 아래면 '!'), 예비 탄, 발사 방식(탄 모양 1개·3개·5개와 글자). 총을 눈에 가까이 대면 크기를 줄여 앞을 가리지 않고, 겨누는 동안에는 남은 탄 숫자만 아래에 남았다가 0.3초 뒤 돌아온다 |
 | 빈 탄창 | '빈 탄창'과 깜빡이는 그림, 남은 예비 탄 |
@@ -427,7 +427,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 - **손 위의 컨트롤러 그림**: 누를 단추를 알려 줄 때 그 손 위 13 cm에 작은 컨트롤러 그림이 떠서 누를 단추가 밝아지고 깜빡인다. 손목판과 총을 가리지 않게 바깥쪽으로 비켜 선다.
 - **짧은 도움말**: 상황에 맞춰 손 가까이에 몇 초 뜬다. 같은 도움말은 세 번까지만, 기다리는 줄은 셋까지다. 배낭·바퀴·메뉴를 보거나 겨누는 동안에는 기다린다. 0.5초마다 살핀다.
 
-| 도움말 | 언제 |
+| &numsp;&numsp;&numsp;&numsp;도&NoBreak;움&NoBreak;말&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 추진 배낭으로 날기 | 공중에서 떨어지는 동안 |
 | 재장전 | 탄창이 비고 예비 탄이 있을 때 |
@@ -438,7 +438,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 - **처음 배우기 10걸음**: 훈련 갑판에서 한다. 걸음마다 할 일, 채운 정도 막대, 밝힐 단추가 나온다. 끝난 데까지 기억하고, 이전·건너뛰기·그만두기가 있다. 한 걸음을 마치면 두 손에 진동(0.6, 60 ms)과 소리가 나고 1.1초 뒤 다음으로 넘어간다. 멀어지거나(2.3 m) 등지면 0.9초 뒤 옆에 다시 선다. 끝나면 '다 익혔습니다'가 뜨고 '더 연습하기'와 '개인 대기실' 단추가 나온다.
 
-| 걸음 | 할 일 | 채울 것 |
+| 걸&NoBreak;음 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;할&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 채&NoBreak;울&nbsp;것 |
 |---:|---|---|
 | 1 | 가리키고 누르기: 아무 손이나 단추를 가리키고 방아쇠, 가까우면 손끝으로 | 1번 |
 | 2 | 걷기: 지도 든 손 스틱 | 3 m |
@@ -461,7 +461,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 세기는 0~1, 시간은 ms다. 설정의 '진동 세기'(끔 / 0.5 / 1 / 1.5배)를 곱한다. 헤드셋이 잠든 동안에는 보내지 않는다.
 
-| 무엇을 할 때 | 세기 / 시간(ms) |
+| &numsp;&numsp;무&NoBreak;엇&NoBreak;을&nbsp;할&nbsp;때&numsp;&numsp; | &numsp;세&NoBreak;기&nbsp;/&nbsp;시&NoBreak;간&NoBreak;(ms)&numsp; |
 |---|---|
 | 총 자리에 손이 닿음 | 0.32 / 18 |
 | 총 꺼내기 / 넣기 | 0.55 / 35, 0.4 / 30 |
@@ -497,7 +497,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 크기 0.224×0.28 m, 그림 768×960 픽셀. 태블릿 틀 안에 있고 글자 크기 설정에 따라 0.85~1.25배가 된다.
 
-| 쪽 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;쪽&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 지도 | 확대 1~14배(처음 5.2배). 스틱 위아래로 가리킨 곳을 중심으로 확대, 끌거나 그립+스틱으로 옮기기, 짧게 톡 하면 핀(0.8 / 45 ms), `+`·`−`(1.6배씩)·'나'·'전체' 단추. 아래에 격자 번호, 화면 폭(m), 내 핀까지의 거리와 방향. 장소 이름은 겹치지 않게 중요한 것부터, 가장자리에 격자 눈금, 비행선의 길(처음 90초), 깃발 모양 핀(나와 동료 이름), 날씨 띠 |
 | 배낭 | 회복 물품 셋(누르면 쓰기), 투척물(누르면 고르기), 탄약, 무기 이름, '배낭 펼치기' |
@@ -515,7 +515,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 지도 든 손을 어깨 너머로 넘겨 그립을 쥐거나, 손목판의 '배낭 펼치기'로 연다. 눈앞 0.62 m에 패널 세 장이 부채꼴로 선다. 차를 시속 약 11 km(초속 3 m)보다 빠르게 몰 때는 열리지 않는다.
 
-| 패널 | 내용 |
+| 패&NoBreak;널 | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 총 | 주무기 1·2, 보조 무기, 근접 무기마다 탄창/예비 탄, 들기, 버리기, 붙인 부품 네 칸(조준경·총구·손잡이·탄창). 아래에 남은 부품 여섯 개까지(달기, 맞는 총 없음, 버리기) |
 | 가방 | 회복 물품(걸리는 시간과 +체력/+활력), 투척물, 탄약(누르면 한 통 내려놓는다), 버리기, '가득' 표시 |
@@ -535,7 +535,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 ### 메뉴와 거울
 
-| 쪽 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;쪽&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 첫 화면(개인 대기실) | 레벨 배지, 이름, 경기·우승·처치, 시각, 다음 레벨까지, 큰 '출격' 단추, 경기 방식, 함께 하기, 훈련장, 꾸미기, 설정, 처음 배우기, 모음, 조작표, VR 나가기, 오늘의 임무 셋 |
 | 경기 방식 | 방식마다 이름, 인원, 설명(길면 두 줄). 번개전은 그 자리에서 1인·2인·4인 가운데 분대 크기를 고른다 |
@@ -556,7 +556,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 ### 결과와 관전
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 결과 – 요약 | 처치, 준 피해, 받은 피해, 명중률, 버틴 시간, 걸은 거리, 차로 간 거리, 일으킨 동료(또는 기절시킴), 분대원의 상태 |
 | 결과 – 경과 | 시간 줄에 일어난 일(최대 60개, 아래에 최근 다섯), 다닌 길을 지도에 그린 그림(걸은 길은 선, 탄 길은 점선, 처치·쓰러진 곳 표시) |
@@ -574,7 +574,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 메뉴의 '설정'은 다섯 쪽이고(편안함, 조작, 글자·색, 화면, 소리·봇), PC 화면의 설정에도 VR 쪽이 있다. 두 곳은 같은 값을 쓴다.
 
-| 쪽 | 설정 | 고를 수 있는 것 | 기본 |
+| &numsp;&numsp;쪽&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;것&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;본&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 편안함 | 돌기 | 30도 / 45도 / 90도 / 부드럽게 | 30도 |
 | 편안함 | 움직일 때 시야 가림 | 끔 / 약하게 / 보통 / 세게 | 보통 |
@@ -612,7 +612,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 **멀미를 줄이는 것**
 
-| 항목 | VR | PC |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;VR&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 총 쏠 때 시야 | 돌리지 않는다. 총만 튄다 | 시야가 튄다 |
 | 폭발·화산탄·충돌의 화면 흔들림 | 하지 않는다. 그 자리는 진동과 소리로 알린다 | 흔든다 |
@@ -627,7 +627,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 **빠르기와 규칙**
 
-| 항목 | VR | PC |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;VR&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 비행선 갑판에서 걷기 | 초속 2.4 m. 가만히 서 있으면 몸을 옮기지 않아 난간 너머로 몸을 기울일 수 있다 | 초속 3.3 m |
 | 자유 낙하에서 옆으로 가는 힘 | 78% | 100% |
@@ -657,7 +657,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 ### 주사율과 화질
 
-| 기능 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 주사율 | 시작할 때 90 Hz 이하에서 고를 수 있는 가장 높은 값. 화질이 가장 낮은 단계에서도 밀리면 72 Hz로 내린다. 5분 동안 넉넉하면(처리 6 ms 아래) 90 Hz를 다시 시도한다(두 번까지) |
 | 가장자리 흐리기(포비에이션) | 0.9가 기본. 메뉴를 보는 첫 화면과 결과 화면 0.4, 훈련 갑판 0.6. 화질 단계가 2 이상이면 1.0 |
@@ -666,7 +666,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 **화질 단계**
 
-| 단계 | 그림자 | 그림자를 다시 그리는 틈 | 풀의 양 | 해상도 배율 | 나무를 간단한 모습으로 바꾸는 때 |
+| 단&NoBreak;계 | 그&NoBreak;림&NoBreak;자 | 그&NoBreak;림&NoBreak;자&NoBreak;를&nbsp;다&NoBreak;시&nbsp;그&NoBreak;리&NoBreak;는&numsp; 틈 | 풀&NoBreak;의&nbsp;양 | 해&NoBreak;상&NoBreak;도&nbsp;배&NoBreak;율 | 나&NoBreak;무&NoBreak;를&nbsp;간&NoBreak;단&NoBreak;한 &numsp;모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;꾸&NoBreak;는&nbsp;때&numsp; |
 |---:|---|---|---:|---:|---:|
 | 0 | 켬 | PC는 매 프레임, 헤드셋은 한 프레임씩 건너뛴다 | 1.0 | 1.0 | 1.0배 |
 | 1 | 켬 | 한 프레임씩 건너뛴다 | 0.6 | 0.9 | 1.1배 일찍 |
@@ -682,7 +682,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 브라우저가 알려 주는 이름(user agent)으로 Quest를 알아보고 가벼운 값을 쓴다. 섬의 모양과 놓인 자리는 같다. 장식만 빠진 곳에서도 난수는 똑같이 뽑아 물건의 자리가 어긋나지 않게 한다.
 
-| 항목 | Quest | PC |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;Quest&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 땅의 색 지도 | 1,024 | 2,048 |
 | 땅의 간략화 거리(m) / 눈에 보이는 오차(높이 차 ÷ 거리) | 30 · 120 · 330 / 0.02 | 80 · 270 · 640 / 0.0075 |
@@ -715,7 +715,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 ### 파일과 이음새
 
-| 파일 | 줄 | 맡은 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;줄&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;맡&NoBreak;은&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---:|---|
 | `xr.js` | 492 | 세션, 컨트롤러 읽기, 두 손의 자리, 걷기·돌기·벽 타기, 진동, 주사율, 포비에이션, 정면 맞추기, 잠들기 |
 | `xrbind.js` | 102 | 단추 배치 표(프리셋)와 짧게·길게의 해석, 단추 이름 |
@@ -829,7 +829,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 실제 기기 없이 고치고 견줄 수 있게 PC에서 헤드셋을 흉내 낸다. 아래의 화면과 숫자는 모두 PC에서 얻은 것이다. VR 시험은 흉내 낸 헤드셋(에뮬레이터)의 두 눈 화면으로, 사람 시험은 헤드셋용 값으로 그린 한 눈의 화면으로 잰다.
 
-| 도구 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;도&NoBreak;구&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 헤드셋 에뮬레이터 | `dev/wrap.py`가 만드는 시험용 페이지 `dev-xr.html`은 게임 앞에 XR 장치 에뮬레이터(IWER 2.0.1)를 넣는다. PC의 크롬이 Quest 3를 쓴 것처럼 돌아, 두 눈 화면과 두 손을 시험할 수 있다 |
 | 화면을 한 프레임씩 | 주소에 `#pump`를 붙이면 시계와 `requestAnimationFrame`을 손으로 넘긴다. 정해진 시간(16.7 ms)씩 나아가고, 창이 가려져도 돈다 |
@@ -842,7 +842,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 이 저장소를 새로 받아 개발용 PC의 창 없는 크롬에서 돌린 결과다.
 
-| 무엇을 | 결과 |
+| &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;을&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;결&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | VR 시험 | 통과, 55초. 대기실 장면(두 눈 합쳐 1,280×720)에서 그리기 132번 가운데 오른눈 몫 66번이 모두 준비를 건너뛰었다. 두 눈을 따로 그리면 138번이다. 비행선, 하늘, 다섯 장소에서도 오른눈 몫 43~65번이 모두 준비를 건너뛰었다. 여덟 장면 모두에서 두 그림의 가장 큰 차이는 255단계 가운데 1이거나 0이다 |
 | 사람 시험(헤드셋용 값) | 통과, 30초. 그리기 97회, 삼각형 18만 개 |

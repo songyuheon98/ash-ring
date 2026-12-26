@@ -27,7 +27,7 @@
 
 ### 기본 제원
 
-| 이름 | 칸 | 탄약 | 발사 방식(맨 앞이 처음) | 한 발 피해 | 분당 발 수 | 탄창 | 대용량 탄창 | 재장전(빈 총 / 탄이 남은 총) | 사거리 | 산탄 알 |
+| 이&NoBreak;름 | 칸 | 탄약 | 발&NoBreak;사 방&NoBreak;식&NoBreak;(&NoBreak;맨&numsp; 앞&NoBreak;이 처&NoBreak;음&NoBreak;) | 한&nbsp;발 피&NoBreak;해 | &numsp;분&NoBreak;당&nbsp;발&nbsp;수&numsp;&numsp; | 탄창 | 대&NoBreak;용량 탄&NoBreak;창 | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/ 탄&NoBreak;이&nbsp;남&NoBreak;은&nbsp;총&NoBreak;) | 사&NoBreak;거&NoBreak;리&numsp; | 산&numsp;&ZeroWidthSpace;탄 알 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 권총 | 보조 | 소구경 | 단발 | 25 | 340 | 12 | 16 | 1.20 / 1.03초 | 100 m | 1 |
 | 리볼버 | 보조 | 대구경 | 단발 | 60 | 150 | 6 | 없음 | 2.30 / 1.98초 | 140 m | 1 |
@@ -48,7 +48,7 @@
 
 ### 총구 속도와 거리에 따른 피해
 
-| 이름 | 총구 속도 | 공기 저항(1 m마다) | 조준경 없을 때 영점 | 피해가 줄기 시작 | 다 줄어드는 거리 | 그때 남는 비율 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;총&NoBreak;구&numsp;&numsp; 속&NoBreak;도 | 공&NoBreak;기 저&NoBreak;항&NoBreak;(1 m&NoBreak;마&NoBreak;다&NoBreak;) | 조&NoBreak;준&NoBreak;경 없&NoBreak;을 때 영&NoBreak;점 | 피&NoBreak;해&NoBreak;가 줄&NoBreak;기&nbsp;시&NoBreak;작 | 다 줄&NoBreak;어&NoBreak;드&NoBreak;는 거&NoBreak;리 | 그&NoBreak;때&numsp; 남&NoBreak;는 비&NoBreak;율 |
 |---|---|---|---|---|---|---|
 | 권총 | 380 m/s | 0.0024 | 50 m | 25 m | 70 m | 55% |
 | 리볼버 | 440 | 0.0019 | 50 | 32 | 95 | 60% |
@@ -68,7 +68,7 @@
 
 셈한 값이다. 칸마다 `낙차 · 나는 시간 · 남은 피해`를 적었다. 영점은 처음 값이고, 낙차는 조준점에서 아래로 떨어진 거리(cm)다. 음수는 조준점보다 위로 지나간다는 뜻이고, 빈칸은 사거리 밖이다.
 
-| 이름 | 25 m | 50 m | 100 m | 150 m | 200 m | 250 m | 300 m | 400 m | 500 m |
+| 이&numsp;&ZeroWidthSpace;름 | &numsp;25&nbsp;m&numsp;&numsp; | &numsp;50&nbsp;m&numsp; | &numsp;100&nbsp;m&numsp; | 150&nbsp;m&numsp; | 200&nbsp;m | 250&nbsp;m | 300&nbsp;m&numsp; | 400&nbsp;m&numsp; | 500&nbsp;m&numsp; |
 |---|---|---|---|---|---|---|---|---|---|
 | 권총 | −3.7 cm · 0.068초 · 25.0 | 0 · 0.140초 · 18.8 | 34.7 cm · 0.297초 · 13.8 | | | | | | |
 | 리볼버 | −2.7 · 0.058 · 60.0 | 0 · 0.119 · 53.1 | 24.6 · 0.250 · 36.0 | | | | | | |
@@ -86,7 +86,7 @@
 
 기본 퍼짐은 라디안이다. 도(°)로 적은 것은 셈한 값이고, 서서 멈춘 자세다.
 
-| 이름 | 기본 퍼짐 | 그냥 쏠 때 | 조준할 때 배율(PC / VR 두 손) | 조준 | 조준한 첫 발(배율) | 조준하고 다 벌어졌을 때 | 한 발에 벌어지는 정도 | 다 벌어지면 더해지는 몫 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;기&NoBreak;본&numsp; 퍼&NoBreak;짐 | 그&NoBreak;냥 쏠&nbsp;때 | 조&NoBreak;준&NoBreak;할&nbsp;때 &numsp;배&NoBreak;율&NoBreak;(PC&nbsp;/&numsp; VR&nbsp;두&nbsp;손&NoBreak;) | 조&NoBreak;준&numsp; | &numsp;조&NoBreak;준&NoBreak;한&nbsp;첫&numsp; 발&NoBreak;(&NoBreak;배&NoBreak;율&NoBreak;) | 조&NoBreak;준&NoBreak;하&NoBreak;고 다 벌&NoBreak;어&NoBreak;졌&NoBreak;을 때 | 한&nbsp;발&NoBreak;에 벌&NoBreak;어&NoBreak;지&NoBreak;는 정&NoBreak;도 | 다 벌&NoBreak;어&NoBreak;지&NoBreak;면 더&NoBreak;해&NoBreak;지&NoBreak;는 몫 |
 |---|---|---|---|---|---|---|---|---|
 | 권총 | 0.012 | 0.69° | 0.45 / 0.5 | 0.31° | 0.22° (0.7) | 0.84° | 0.34 | +170% |
 | 리볼버 | 0.0095 | 0.54° | 0.45 / 0.5 | 0.25° | 0.13° (0.55) | 0.88° | 0.8 | +260% |
@@ -102,7 +102,7 @@
 
 ### 총마다 다른 반동
 
-| 이름 | 반동 계수 | 한 발에 들리는 각(서서 / 조준, 셈한 값) | 좌우 흔들림 배율 | 위로 무늬 / 옆 무늬 길이 | 돌아오는 빠르기 | 진동 | 성격 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 반&NoBreak;동 계&NoBreak;수 | 한&nbsp;발&NoBreak;에 들&NoBreak;리&NoBreak;는 각&NoBreak;(&NoBreak;서&NoBreak;서&nbsp;/ &numsp;조&NoBreak;준&NoBreak;,&nbsp;셈&NoBreak;한&numsp; 값&NoBreak;) | 좌&NoBreak;우 흔&NoBreak;들&NoBreak;림 배&NoBreak;율 | 위&NoBreak;로 무&NoBreak;늬&nbsp;/ 옆&nbsp;무&NoBreak;늬&numsp; 길&NoBreak;이 | 돌&NoBreak;아&NoBreak;오&NoBreak;는 빠&NoBreak;르&NoBreak;기 | &numsp;진&NoBreak;동&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;성&NoBreak;격&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 권총 | 0.5 | 0.77° / 0.54° | 1 | 3 / 7발 | 13 | 35 ms | – |
 | 리볼버 | 1.15 | 2.37° / 1.66° | 1 | 2 / 6 | 8.5 | 90 | 손목이 번쩍 들리고, 다 돌아온 다음에 쏴야 맞는다 |
@@ -118,7 +118,7 @@
 
 ### 꺼내기와 조준과 걸음
 
-| 이름 | 꺼내 드는 시간 | 조준이 붙는 빠르기(1초당) | 들고 걷는 속도 배율 | 그 밖 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 꺼&NoBreak;내&nbsp;드&NoBreak;는&nbsp;시&NoBreak;간 | 조&NoBreak;준&NoBreak;이&nbsp;붙&NoBreak;는 &numsp;&numsp;&numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(1&NoBreak;초&NoBreak;당&NoBreak;)&numsp;&numsp;&numsp; | &numsp;들&NoBreak;고&nbsp;걷&NoBreak;는&nbsp;속&NoBreak;도&nbsp;배&NoBreak;율&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&nbsp;밖&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 권총 | 0.28초 | 21 | 1.00 | – |
 | 리볼버 | 0.36 | 17 | 1.00 | 부착물을 달 수 없다 |
@@ -142,7 +142,7 @@
 
 셈한 값이다. 체력 100인 상대를 피해가 줄지 않는 거리에서 같은 부위만 맞혔을 때다. 방탄은 새것이고 산탄은 8알이 모두 맞은 것으로 쳤다. 시간은 첫 발부터 마지막 발까지다.
 
-| 이름 | 가슴 맨몸 | 가슴 조끼 1 | 가슴 조끼 2 | 가슴 조끼 3 | 머리 맨몸 | 머리 방탄모 1 | 머리 방탄모 2 | 머리 방탄모 3 | 허벅지 |
+| &numsp;이&NoBreak;름&numsp; | &numsp;가&NoBreak;슴&numsp; 맨&NoBreak;몸 | 가&NoBreak;슴 조&NoBreak;끼&nbsp;1&numsp; | 가&NoBreak;슴 조&NoBreak;끼&nbsp;2&numsp; | 가&NoBreak;슴 조&NoBreak;끼&nbsp;3&numsp; | &numsp;머&NoBreak;리&numsp; 맨&NoBreak;몸 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;1 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;2 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;3 | 허&NoBreak;벅&NoBreak;지 |
 |---|---|---|---|---|---|---|---|---|---|
 | 권총 | 4발 0.53초 | 6발 0.88초 | 7발 1.06초 | 8발 1.24초 | 2발 0.18초 | 3발 0.35초 | 4발 0.53초 | 4발 0.53초 | 6발 0.88초 |
 | 리볼버 | 2 · 0.40 | 3 · 0.80 | 3 · 0.80 | 4 · 1.20 | 1 · 0 | 2 · 0.40 | 2 · 0.40 | 2 · 0.40 | 3 · 0.80 |
@@ -163,7 +163,7 @@
 
 희귀도 등급은 따로 없다. 물자 무리의 비중, 값어치, 빛기둥이 보이는 거리가 그 구실을 한다.
 
-| 이름 | 물자 무리 가운데 비중 | 한 판에 놓이는 수(물자 자리 1,465곳일 때 셈한 값) | 무리의 값어치 | 빛기둥이 보이는 거리 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;물&NoBreak;자&nbsp;무&NoBreak;리&nbsp;가&NoBreak;운&NoBreak;데&numsp;&numsp; 비&NoBreak;중 | 한&nbsp;판&NoBreak;에&nbsp;놓&NoBreak;이&NoBreak;는 수&NoBreak;(&NoBreak;물&NoBreak;자&nbsp;자&NoBreak;리 1,465&NoBreak;곳&NoBreak;일&nbsp;때&nbsp;셈&NoBreak;한&nbsp;값&NoBreak;) | 무&NoBreak;리&NoBreak;의&nbsp;값&NoBreak;어&NoBreak;치 | 빛&NoBreak;기&NoBreak;둥&NoBreak;이&nbsp;보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
 |---|---|---|---|---|
 | 기관단총 | 9.4% | 약 102 | 0.6 | 130 m |
 | 돌격소총 | 7.3% | 약 80 | 1.1 | 130 m |
@@ -181,7 +181,7 @@
 
 총마다 지어낸 제조사 '해무공방'의 이름, 일련번호, 안전·단발·점사·연사 기호, 산 모양 표시가 새겨져 있다. 길이는 모델의 좌표로 셈한 값이다.
 
-| 이름 | 모델 이름 | 번호 | 생김새 | 길이 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 모&NoBreak;델&nbsp;이&NoBreak;름 | &numsp;&numsp;&numsp;번&NoBreak;호&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;생&NoBreak;김&NoBreak;새&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;길&NoBreak;이&numsp; |
 |---|---|---|---|---|
 | 권총 | 솔개 9 | NO. 0412-77 | 검은 강철 슬라이드, 흙빛 몸틀 | – |
 | 리볼버 | 큰바위 | NO. 0088 | 은빛 강철, 구멍 난 갈빗대, 호두나무 손잡이, 왼쪽으로 열리는 돌림통(실린더) | – |
@@ -235,7 +235,7 @@
 - 재장전이 끊기는 때: 무기를 바꿀 때, 손도끼를 휘두를 때, 치료를 시작할 때, 산탄총을 쏠 때, 기절할 때, 든 총의 탄창 부착물을 바꿀 때다.
 - 총 갈래마다 재장전 동작이 다르고, 탄이 남았을 때와 비었을 때도 다르다.
 
-| 갈래 | 탄이 남았을 때 | 비었을 때 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;탄&NoBreak;이&nbsp;남&NoBreak;았&NoBreak;을&nbsp;때&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;비&NoBreak;었&NoBreak;을&nbsp;때&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 돌격소총 | 손으로 탄창을 뽑고, 허리춤에서 새것을 가져와 끼우고, 손바닥으로 밑을 친다 | 손목을 털어 탄창을 떨구고, 새것을 끼우고, 장전 손잡이를 당긴다 |
 | 기관단총 | 같은 순서 | 탄창을 떨구고 새것을 끼운 뒤 장전 손잡이를 손날로 쳐 내린다 |
@@ -256,7 +256,7 @@
 
 - 탄약은 네 종류이고 주머니가 따로다. 총을 바꿔도 다른 총의 예비 탄이 섞이지 않는다.
 
-| 탄약 | 쓰는 총 | 지닐 수 있는 수 | 바닥 한 묶음 |
+| &numsp;탄&NoBreak;약&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 지&NoBreak;닐&nbsp;수&nbsp;있&NoBreak;는&nbsp;수 | 바&NoBreak;닥&nbsp;한&nbsp;묶&NoBreak;음 |
 |---|---|---|---|
 | 소구경 | 권총, 기관단총, 개인방어화기 | 240 | 40 |
 | 중구경 | 돌격소총, 점사소총, 경기관총 | 210 | 30 |
@@ -272,7 +272,7 @@
 
 ### 부위 배율
 
-| 부위 | 사람이 쏜 탄 | 봇이 사람을 쏜 탄 |
+| &numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp; | 사&NoBreak;람&NoBreak;이&nbsp;쏜&nbsp;탄 | 봇&NoBreak;이&nbsp;사&NoBreak;람&NoBreak;을&nbsp;쏜&nbsp;탄 |
 |---|---|---|
 | 머리, 얼굴 | 2.1 | 1.5 |
 | 목 | 1.7 | 1.3 |
@@ -286,7 +286,7 @@
 
 ### 방탄 단계
 
-| 단계 | 조끼가 막는 비율 | 조끼 내구도 | 방탄모가 막는 비율 | 방탄모 내구도 |
+| 단&NoBreak;계 | 조&NoBreak;끼&NoBreak;가&nbsp;막&NoBreak;는&nbsp;비&NoBreak;율 | 조&NoBreak;끼&nbsp;내&NoBreak;구&NoBreak;도 | &numsp;방&NoBreak;탄&NoBreak;모&NoBreak;가&nbsp;막&NoBreak;는&nbsp;비&NoBreak;율&numsp; | 방&NoBreak;탄&NoBreak;모&nbsp;내&NoBreak;구&NoBreak;도 |
 |---|---|---|---|---|
 | 1 | 28% | 75 | 25% | 45 |
 | 2 | 40% | 110 | 40% | 75 |
@@ -294,7 +294,7 @@
 
 ### 방탄이 가리는 부위
 
-| 부위 | 가리는 몫 |
+| &numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;가&NoBreak;리&NoBreak;는&nbsp;몫&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 머리 | 방탄모가 전부 |
 | 얼굴 | 방탄모 1단계 35%, 2단계 60%, 3단계 90% |
@@ -314,7 +314,7 @@
 
 ## 총 부착물 7종
 
-| 부착물 | 자리 | 효과 | 달 수 있는 총 |
+| &numsp;&numsp;부&NoBreak;착&NoBreak;물&numsp;&numsp; | &numsp;자&NoBreak;리&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;달&nbsp;수&nbsp;있&NoBreak;는&nbsp;총&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 점 조준경 | 조준경 | 배율 1.35, 퍼짐 × 0.92 | 권총, 기관단총, 돌격소총, 산탄총, 개인방어화기, 점사소총, 연발 산탄총, 경기관총 |
 | 2배 조준경 | 조준경 | 배율 2, 퍼짐 × 0.85 | 기관단총, 돌격소총, 점사소총, 경기관총, 지정사수소총 |
@@ -352,14 +352,14 @@
 - 나무 판, 문, 얇은 철판, 칸막이, 가구, 차 문은 뚫리고 탄이 약해진다. 벽돌, 돌, 콘크리트, 흙, 굵은 나무, 엔진은 멈춘다.
 - 남는 피해 = `1 − 지나온 값 / 탄의 힘`이다. 15%보다 적게 남으면 그 안에 박힌다. 한 번에 살피는 깊이는 1.7 m다.
 
-| 탄약 | 뚫는 힘 |
+| &numsp;탄&NoBreak;약&numsp; | 뚫&NoBreak;는&nbsp;힘 |
 |---|---|
 | 산탄 | 5 |
 | 소구경 | 10 |
 | 중구경 | 25 |
 | 대구경 | 44 |
 
-| 재질 | 한 번 드는 값 | 1 cm마다 드는 값 | 무엇이 여기에 드나 |
+| &numsp;&numsp;재&NoBreak;질&numsp;&numsp; | 한&nbsp;번&nbsp;드&NoBreak;는&nbsp;값 | 1&nbsp;cm&NoBreak;마&NoBreak;다&nbsp;드&NoBreak;는&nbsp;값 | &numsp;무&NoBreak;엇&NoBreak;이&nbsp;여&NoBreak;기&NoBreak;에&nbsp;드&NoBreak;나&numsp; |
 |---|---|---|---|
 | 잎 | 0 | 0.01 | 덤불 |
 | 천 | 0.5 | 0.02 | 천막 |
@@ -385,7 +385,7 @@
 
 ## 퍼짐을 바꾸는 것
 
-| 무엇 | 퍼짐에 미치는 영향 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;퍼&NoBreak;짐&NoBreak;에&nbsp;미&NoBreak;치&NoBreak;는&numsp;&numsp; 영&NoBreak;향 |
 |---|---|
 | 걷기 | 최대 +15%(3.6 m/s까지 비례) |
 | 달리기 | 3.8 m/s부터 6.0 m/s까지 +50%가 더해진다 |
@@ -434,7 +434,7 @@
 
 - 확대된 세상은 렌즈 안에만 보인다. 총과 렌즈 밖의 세상은 그대로 보인다. PC와 VR이 같은 렌즈를 쓴다.
 
-| 조준경 | 배율 | 눈금 |
+| &numsp;&numsp;&numsp;&numsp;조&NoBreak;준&NoBreak;경&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;배&NoBreak;율&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;눈&NoBreak;금&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 점 조준경 | 1.35 | 빛나는 점. 눈을 옮겨도 점은 먼 목표에 머문다 |
 | 2배 | 2(점사소총 내장은 화각 40도, 약 2.0배) | 세 토막 원과 점 |
@@ -453,7 +453,7 @@
 
 ### 손도끼
 
-| 값 | 수치 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;수&NoBreak;치&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 뒤로 젖히기 → 휘두르기 → 거두기 | 0.15 → 0.14 → 0.33초 |
 | 다음 휘두르기까지 | 0.75초 |
@@ -474,7 +474,7 @@
 
 ### VR에서 실제로 휘두르기
 
-| 무엇으로 | 맞는 빠르기 | 피해 | 그 밖 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;으&NoBreak;로&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;맞&NoBreak;는&nbsp;빠&NoBreak;르&NoBreak;기&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;피&NoBreak;해&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&nbsp;밖&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 손도끼 | 날 끝이 초속 2.6~16 m | 55 × clamp(0.6 + (빠르기 − 2.6) × 0.12, 0.6, 1.15) | 0.5 m 안, 0.5초에 한 번(벽은 0.35초) |
 | 총을 쥔 손 | 총 끝이 초속 2.7~16 m | 24 × 아래 배율 | 0.42 m 안, 0.55초에 한 번, 친 뒤 0.25초는 쏘지 못한다 |
@@ -488,7 +488,7 @@
 
 ## 투척물 4종
 
-| 이름 | 터지는 때 | 던지는 빠르기(+ 위로) | 살짝 던질 때 | 떨어지는 가속도 | 튀는 정도 | 미치는 범위 | 효과와 시간 |
+| 이&numsp;&ZeroWidthSpace;름 | &numsp;&numsp;&numsp;터&NoBreak;지&NoBreak;는&nbsp;때&numsp;&numsp;&numsp; | 던&NoBreak;지&NoBreak;는 &numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(+&numsp; 위&NoBreak;로&NoBreak;) | 살&NoBreak;짝&numsp; 던&NoBreak;질 때 | 떨&NoBreak;어&NoBreak;지&NoBreak;는 가&NoBreak;속&NoBreak;도 | 튀&NoBreak;는&numsp; 정&NoBreak;도 | 미&NoBreak;치&NoBreak;는&nbsp;범&NoBreak;위&numsp; | &numsp;&numsp;효&NoBreak;과&NoBreak;와&nbsp;시&NoBreak;간&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 수류탄 | 핀을 뽑고 3.2초 | 초속 17 m + 3.6 | 7 + 2.6 | 13 m/s² | 0.38 | 8.5 m | 최대 115 |
 | 연막탄 | 4.2초. 1.1초가 지나고 멈춰 있으면 바로 | 15.5 + 3.7 | 6.4 + 2.5 | 13.5 | 0.26 | 연기 덩이 17개가 이루는 구름 | 1.5초 동안 퍼지고 18.5초에 다 사라진다 |
@@ -499,7 +499,7 @@
 
 거리 r에서 `115 × (1 − r/8.5)^1.3`이다. 방탄이 막기 전의 셈한 값이다.
 
-| 거리 | 0 m | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 거&NoBreak;리 | 0&nbsp;m | &numsp;1&numsp; | 2&numsp; | 3&numsp; | 4&numsp; | 5&numsp; | 6&numsp; | 7&numsp; | 8 |
 |---|---|---|---|---|---|---|---|---|---|
 | 피해 | 115 | 98 | 81 | 65 | 50 | 36 | 23 | 12 | 3 |
 
@@ -510,7 +510,7 @@
 
 ### PC에서 던지기
 
-| 조작 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | T를 누르고 있기 | 날아갈 길이 보인다. 놓으면 던진다 |
 | 누른 채 왼쪽 단추 | 바로 던진다 |
@@ -558,7 +558,7 @@
 
 - 세기는 `(1 − 거리/26)^0.75`에 바라보는 방향의 배율(0.16~1)과 1.2를 곱한 값이다(최대 1). 1.5 m 안이면 등을 돌려도 온전히 받는다. 연기 너머는 0.35배, 벽 뒤는 받지 않는다.
 
-| 거리(셈한 값) | 바라볼 때: 세기 / 눈부신 시간 | 등졌을 때: 세기 / 시간 | 봇이 못 보는 시간(바라볼 때 / 등졌을 때) |
+| 거&NoBreak;리&NoBreak;(&NoBreak;셈&NoBreak;한&nbsp;값&NoBreak;) | &numsp;&numsp;바&NoBreak;라&NoBreak;볼&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp; 눈&NoBreak;부&NoBreak;신&nbsp;시&NoBreak;간 | &numsp;&numsp;등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp; 시&NoBreak;간 | 봇&NoBreak;이&nbsp;못&nbsp;보&NoBreak;는 &numsp;&numsp;시&NoBreak;간&NoBreak;(&NoBreak;바&NoBreak;라&NoBreak;볼&nbsp;때&nbsp;/&numsp;&numsp; 등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;) |
 |---|---|---|---|
 | 2 m | 1.00 / 5.0초 | 0.18 / 1.4초 | 4.0 / 2.4초 |
 | 5 m | 1.00 / 5.0 | 0.16 / 1.2 | 4.0 / 2.4 |
@@ -581,7 +581,7 @@
 
 ## 회복과 활력
 
-| 이름 | 쓰는 시간 | 효과 | 단추 |
+| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | 쓰&NoBreak;는&nbsp;시&NoBreak;간 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 단&NoBreak;추 |
 |---|---|---|---|
 | 붕대 | 1.7초 | 체력 +15, 75까지. 75가 될 때까지 저절로 이어 감는다 | 8 |
 | 구급상자 | 4초 | 체력을 100까지 | 7 |
@@ -602,7 +602,7 @@
 - 도구 단추(기본 U)를 짧게 누르면 지금 알맞은 것을 쓴다. 곁의 차에 연료가 모자라면 연료통, 아니면 마지막에 고른 도구(미끼), 아니면 방탄 수선이다. 누르고 있으면 돌림판에서 고른다.
 - 시간이 걸리는 일은 쏘거나, 맞거나, 치료하거나, 무기를 바꾸거나, 차에 타거나, 정해진 거리(보통 1.1 m, 수선은 2.2 m)를 벗어나면 멈춘다. 한 번 더 눌러도 멈춘다.
 
-| 이름 | 한 판에 놓이는 수 | 걸리는 시간 | 효과 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp; | 한&nbsp;판&NoBreak;에&nbsp;놓&NoBreak;이&NoBreak;는&nbsp;수 | &numsp;&numsp;&numsp;&numsp;걸&NoBreak;리&NoBreak;는&nbsp;시&NoBreak;간&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 연료통 | 9 | 3초 | 운전석이 빈 곁의 차에 연료 +40%. 95%보다 많이 남았으면 쓸 수 없다 |
 | 방탄 수선 꾸러미 | 17 | 4.5초 | 입은 조끼와 방탄모를 각각 그 단계 내구도의 절반만큼 되살린다. 부서져 없어진 것은 못 고친다 |
@@ -621,7 +621,7 @@
 
 ## 가방과 소지 한도
 
-| 물건 | 지닐 수 있는 수 | 바닥 한 꾸러미 | 시작할 때 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;물&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;지&NoBreak;닐&nbsp;수&nbsp;있&NoBreak;는&nbsp;수&numsp;&numsp;&numsp; | &numsp;바&NoBreak;닥&nbsp;한&nbsp;꾸&NoBreak;러&NoBreak;미&numsp; | 시&NoBreak;작&NoBreak;할&nbsp;때&numsp; |
 |---|---|---|---|
 | 구급상자 | 5 | 1 | 1 |
 | 붕대 | 10 | 2 | 2 |
@@ -651,7 +651,7 @@
 
 물자는 하나씩이 아니라 함께 쓰는 것끼리 한 무리로 놓인다. 총 곁에는 언제나 그 총의 탄이 있다.
 
-| 비중 | 무리 | 값어치 |
+| 비&NoBreak;중 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 값&NoBreak;어&NoBreak;치 |
 |---|---|---|
 | 9 | 구급상자, 붕대 | 0.9 |
 | 6.5 | 붕대, 회복 물약 | 0.4 |
@@ -691,7 +691,7 @@
 
 물자 자리 1,465곳에 무리 1,143개가 놓인다. 아래 수는 같은 표로 400번 뽑아 평균한 셈한 값이다.
 
-| 갈래 | 모두 | 안에 든 것 |
+| &numsp;갈&NoBreak;래&numsp; | &numsp;모&NoBreak;두&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;안&NoBreak;에&nbsp;든&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 회복 | 714곳 | 붕대 412, 회복 물약 165, 구급상자 137 |
 | 방탄 | 687곳 | 1단계 방탄모 249, 1단계 조끼 241, 2단계 조끼 95, 2단계 방탄모 95, 3단계 조끼 3.4, 3단계 방탄모 3.4 |
@@ -720,7 +720,7 @@
 - 서서 내려다봐도 알아보게 실제보다 1.1~2.1배 크게 놓는다(긴 총 1.1~1.28배, 조준경 1.5~1.9배, 반동 제어기 2.1배). 구급상자 표시는 파란 십자다.
 - 물자마다 빛기둥이 선다. 무기는 가늘고 높게, 탄약과 투척물은 낮게, 회복은 굵게, 방탄은 가장 굵고 단계가 높을수록 높게, 쓰러진 이의 가방은 넓고 납작하게.
 
-| 빛기둥 | 보이는 거리 |
+| &numsp;&numsp;&numsp;&numsp;빛&NoBreak;기&NoBreak;둥&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&numsp;&numsp;&numsp; |
 |---|---|
 | 지정사수소총, 경기관총, 저격총, 3단계 방탄, 신호총 | 300 m, 지붕을 뚫고 보임 |
 | 금고 열쇠 | 260 m, 지붕을 뚫고 보임 |
@@ -755,7 +755,7 @@
 
 ### 방식마다 다른 양
 
-| 방식 | 바닥 물자의 양 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;방&NoBreak;식&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;바&NoBreak;닥&nbsp;물&NoBreak;자&NoBreak;의&nbsp;양&numsp;&numsp; |
 |---|---|
 | 개인전, 2인조, 분대전, 훈련장 | 1배 |
 | 번개전(한 지역에서 하는 짧은 판) | 1.5배. 원래 것 곁에 하나씩 더 놓고, 한 사람 몫이 적어도 4.5개가 되게 한다. 늘린 것 가운데 총의 절반은 붕대로 바꾼다 |
@@ -767,7 +767,7 @@
 
 - 하늘에서 내려오는 보급 상자는 48명 판에 5개다. 부착물을 단 총 한 자루, 탄약 2묶음, 3단계 조끼와 방탄모, 구급상자 2, 회복 물약 2, 탄약통, 화염병, 연막탄이 든다. 총은 저격총 3, 경기관총 3, 지정사수소총 3, 연발 산탄총 2, 점사소총 2, 돌격소총 1의 비중으로 고른다.
 
-| 보급 총 | 달린 부착물 |
+| &numsp;&numsp;&numsp;&numsp;보&NoBreak;급&nbsp;총&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;달&NoBreak;린&nbsp;부&NoBreak;착&NoBreak;물&numsp;&numsp;&numsp; |
 |---|---|
 | 저격총 | 4배, 소음기, 대용량 탄창 |
 | 경기관총 | 2배, 반동 제어기, 앞손잡이 |
@@ -779,7 +779,7 @@
 - 상자가 내려오면 둘레의 봇이 몰려든다(보통 상자 150 m 안 45%, 특별 보급 260 m 안 70%).
 - 금고는 여섯이다. 어느 금고에나 부착물을 단 총 두 자루와 저마다 탄 3묶음, 3단계 조끼와 방탄모, 구급상자, 물약, 붕대 3이 있다. 먼저 나오는 총과 더 놓이는 것은 금고마다 다르다.
 
-| 금고 | 먼저 나오는 총 | 선반에 더 놓이는 것 |
+| &numsp;&numsp;&numsp;금&NoBreak;고&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;먼&NoBreak;저&nbsp;나&NoBreak;오&NoBreak;는&nbsp;총&numsp;&numsp;&numsp; | &numsp;선&NoBreak;반&NoBreak;에&nbsp;더&nbsp;놓&NoBreak;이&NoBreak;는&nbsp;것&numsp; |
 |---|---|---|
 | 갱도 진지 | 경기관총, 돌격 또는 점사소총 | 수선 꾸러미 2, 수류탄 3, 구급상자, 붕대 4 |
 | 레이더 기지 | 저격총, 지정사수소총 | 4배와 2배 조준경, 물약, 구급상자, 연막탄 2 |
@@ -797,7 +797,7 @@
 - 그림을 쓰지 않는다. 쏠 때마다 시드 하나로 셰이더가 새 모양을 빚는다. 앞에서 보면 갈래 진 별과 튀는 불티, 옆에서 보면 앞으로 뻗는 혀다.
 - 총마다 크기, 갈래 수, 뾰족함, 옆으로 새는 불꽃, 길이가 다르다.
 
-| 총 | 크기 | 갈래 | 옆 불꽃 | 길이 |
+| &numsp;&numsp;&numsp;&numsp;총&numsp;&numsp;&numsp;&numsp;&numsp; | 크&NoBreak;기 | 갈&NoBreak;래 | 옆&nbsp;불&NoBreak;꽃 | 길&NoBreak;이 |
 |---|---|---|---|---|
 | 권총 | 0.62 | 5 | 0 | 0.7 |
 | 리볼버 | 0.95 | 6 | 0.5 | 0.8 |
@@ -824,7 +824,7 @@
 
 ### 재질마다 다른 착탄
 
-| 맞은 것 | 보이는 것 |
+| &numsp;&numsp;맞&NoBreak;은&nbsp;것&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;보&NoBreak;이&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 흙 | 솟는 흙 기둥, 먼지, 흙덩이 |
 | 풀 | 흙과 함께 찢긴 풀잎 |
@@ -851,7 +851,7 @@
 - 일곱 겹이다. 번쩍이는 별과 빛, 0.34초 동안 1.5 m에서 17 m로 퍼지는 고리, 검은 연기로 변하는 불덩이, 바람에 기우는 연기 기둥, 솟는 흙(물 위에서는 물기둥), 바닥을 따라 퍼지는 먼지 고리, 재질에 맞춘 파편과 불티.
 - 거리와 기기에 따라 세 단계로 줄인다. 160 m보다 멀면 가장 적게, 70 m보다 멀거나 헤드셋이면 가운데 단계다.
 
-| 겹 | 가까이(PC) | 가운데 | 멀리 |
+| &numsp;&numsp;&numsp;&numsp;겹&numsp;&numsp;&numsp;&numsp;&numsp; | 가&NoBreak;까&NoBreak;이&NoBreak;(PC) | 가&NoBreak;운&NoBreak;데 | 멀&NoBreak;리 |
 |---|---|---|---|
 | 불덩이 | 11 | 7 | 4 |
 | 연기 기둥 | 11 | 6 | 4 |
@@ -885,7 +885,7 @@
 
 색이 아니라 모양으로 나눈다.
 
-| 무엇 | 모양 | 떠 있는 시간 |
+| &numsp;&numsp;무&NoBreak;엇&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;양&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 떠&nbsp;있&NoBreak;는&nbsp;시&NoBreak;간 |
 |---|---|---|
 | 팔다리 | 가운데에서 떨어진 짧고 가는 네 획 | 170 ms |
 | 몸통 | 가운데 가까이의 네 획 | 200 ms |
@@ -940,7 +940,7 @@
 - 벽 앞에서는 총구가 벽에 닿지 않게 당겨 비껴 든다. 6프레임에 한 번만 잰다.
 - 보여 주는 동작이 일곱 가지 있다.
 
-| 동작 | 길이 | 언제 |
+| &numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;길&NoBreak;이&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 첫 장전 | 0.62초 | 처음 주운 총을 들 때 |
 | 발사 방식 | 0.4초 | 엄지로 조정간을 민다. 조준하면서도 된다 |
@@ -960,7 +960,7 @@
 - 소매는 네 가지이고 주름이 있다. 시계, 끈, 붕대(열 바퀴), 옷에 맞춘 장갑, 얼굴과 같은 살빛이 있다.
 - 총이 없을 때의 손동작도 있다.
 
-| 하는 일 | 손동작 |
+| &numsp;하&NoBreak;는&nbsp;일&numsp; | &numsp;&numsp;&numsp;&numsp;손&NoBreak;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 붕대 | 팔뚝에 3.4바퀴 감는다 |
 | 구급상자 | 왼손에 열어 놓고 주사기, 이어서 붕대 |
@@ -980,7 +980,7 @@
 - 다른 사람이 재장전하면 탄창이 총에서 사라졌다가 돌아온다.
 - 바닥의 물자는 거리마다 다르게 그린다.
 
-| 모습 | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;습&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 온전한 모양 | 3.2 m까지 | 1.9 m까지 |
 | 줄인 모양 | 13 m까지 | 8.5 m까지 |
@@ -1025,7 +1025,7 @@
 - 맞았는지는 쏜 사람이 정하고, 얼마나 다쳤는지는 맞은 사람이 정한다. 봇에게 준 피해는 방장(봇과 물자를 맡아 셈하는 한 사람의 기기)이 정한다.
 - 받은 쪽은 말이 안 되는 신호를 거른다.
 
-| 살피는 것 | 허용 |
+| &numsp;&numsp;살&NoBreak;피&NoBreak;는&nbsp;것&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;허&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 피해 | 그 총으로 낼 수 있는 값 +12% |
 | 거리 | 사거리 +10% + 25 m |
@@ -1059,7 +1059,7 @@
 
 ### 처음 배치된 단추
 
-| 동작 | 키보드·마우스 | 게임패드 | 터치 화면 | VR(기본 배치) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스 | &numsp;&numsp;&numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;터&NoBreak;치&nbsp;화&NoBreak;면&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;VR&NoBreak;(&NoBreak;기&NoBreak;본&nbsp;배&NoBreak;치&NoBreak;)&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 쏘기 | 마우스 왼쪽 | RT | 발사 | 총 든 손 방아쇠 |
 | 조준 | 마우스 오른쪽 | LT | 조준 | 총을 눈앞에 든다 |
@@ -1086,7 +1086,7 @@
 
 ### 설정
 
-| 이름 | 처음 값 | 고를 수 있는 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;처&NoBreak;음&nbsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; |
 |---|---|---|
 | 화면 흔들림 | 70% | 0~100% |
 | 번쩍임 줄이기 | 끔 | 켬 / 끔 |
@@ -1111,7 +1111,7 @@
 
 - 모든 파일은 전역 객체 `G` 하나에 기능을 더하는 스크립트다. 파일끼리는 알림(`G.emit` / `G.on`), 값을 거쳐 보내기(`G.pipe` / `G.filter`), 이미 있는 함수를 감싸기로 이어진다.
 
-| 하는 일 | 파일 | 대표 함수와 알림 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;대&NoBreak;표&nbsp;함&NoBreak;수&NoBreak;와&nbsp;알&NoBreak;림&numsp;&numsp; |
 |---|---|---|
 | 총의 제원, 연사, 재장전, 퍼짐, 반동, 날아가는 총알 | [shoot.js](../../js/shoot.js) | `G.fireTick`, `G.wstat`, `G.BAL`, `G.dropOf`, `G.dropMarks`, 알림 `fire`·`zero` |
 | 한 발이 지나며 닿는 것 | [pierce.js](../../js/pierce.js) | `G.trace`, `G.matOf`, `G.pierce`, `G.aimedShot`, `G.wallShot` |
@@ -1296,7 +1296,7 @@
 
 ### 여럿이 할 때의 권한
 
-| 정하는 것 | 정하는 사람 |
+| &numsp;&numsp;&numsp;정&NoBreak;하&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;정&NoBreak;하&NoBreak;는&nbsp;사&NoBreak;람&numsp;&numsp;&numsp; |
 |---|---|
 | 맞았는가 | 쏜 사람(그 화면에 보인 자세) |
 | 얼마나 다쳤는가, 기절, 방탄 | 맞은 사람. 봇은 방장 |
@@ -1322,7 +1322,7 @@
 
 ### 예산
 
-| 무엇 | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 한꺼번에 나는 내 총알 | 96 | 96 |
 | 불·연기 알갱이 / 파편 / 그을음 | 460 / 44 / 10 | 210 / 20 / 10 |

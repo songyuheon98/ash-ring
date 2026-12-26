@@ -30,7 +30,7 @@
 
 불러오기, 공용 도구, 설정, 저장, 소리
 
-| 파일(js/) | 하는 일 |
+| 파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `boot` | 불러오는 화면: 진행 막대, 한 겹씩 드러나는 섬 등고선, 요령. three.js보다 먼저 실행되고 window.G를 쓰지 않는다(core.js가 나중에 만든다) |
 | `core` | 공용 상수, 수학, 난수, 상자 메시 도우미 |
@@ -56,7 +56,7 @@
 
 땅, 바다, 빛, 날씨, 길
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `isle` | 재오름 섬의 장소 목록(자료). world.js가 읽어서 땅을 다지고, places*.js가 그 자리에 건물을 짓는다 |
 | `world` | 재오름 섬의 높이 함수와 이름 붙은 장소 |
@@ -89,7 +89,7 @@
 
 마을, 항구, 아파트, 살림살이, 간판
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `build` | 건물용 상자 쌓기. 보이는 면은 120 m 칸마다 메시로 합치고, 충돌 상자는 따로 모은다 |
 | `collide` | 밀어내기와 광선 검사 |
@@ -164,7 +164,7 @@
 
 ### 식물과 동물
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `flora` | 나무 심기(1/2). 풍경(G.biome)과 잡음으로 숲의 짜임새를 정한다: 빽빽한 솔숲과 숲속 빈터, 섞인 숲, 골짜기의 작은 숲 |
 | `flora2` | 심기(2/2). 이끼 낀 현무암, 숲 가장자리 덤불, 물가 갈대, 쓰러진 통나무와 그루터기, 꽃 무더기, 산울타리와 밭작물 |
@@ -182,7 +182,7 @@
 
 설명은 [people.md](people.md)
 
-| 파일(js/) | 하는 일 |
+| 파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `model` | 원기둥·공·상자 조각을 이어 붙여 모델 하나로 만든다(부드러운 음영, 꼭짓점 색) |
 | `pprig` | 새 사람의 뼈대. 몸(ppbody…)·얼굴(pf…)·움직임(pm…)이 모두 이 치수와 뼈 번호를 기준으로 삼는다 |
@@ -212,7 +212,7 @@
 
 자료의 형식은 [face-data.md](face-data.md). 여기서 '사진'은 그림 AI로 만든 가상의 사람 그림을 말한다. 실제 사람을 찍은 것은 없다.
 
-| 파일(js/) | 하는 일 |
+| &numsp;&numsp;&numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `pfdata` | 조각한 머리들의 자료(셈으로 빚어 구운 것이다. 손으로 고치지 않는다. 형식: docs/face-data.md) |
 | `pfskin` | 살빛의 표와, 얼굴 살갗의 재질 하나(살·눈알·젖은 눈시울·속눈썹을 한 번에 그린다) |
@@ -242,7 +242,7 @@
 
 설명은 [people.md](people.md)
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `pmcore` | 새 움직임의 바탕. 한 사람의 자세를 켜켜이 정해 뼈대(pprig.js)에 적는다 |
 | `pmhook` | 새 사람들의 재질이 모두 거치는 곳: G.PP.hook(mat). pprig.js 다음, 재질을 만드는 pp*·pf* 파일보다 먼저 읽는다 |
@@ -261,7 +261,7 @@
 
 ### 탈것과 비행
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `move3d` | 위아래 움직임: 설 수 있는 높이, 붙잡을 수 있는 곳, 출발 발판 |
 | `flight` | 판의 시작: 비행선이 섬을 곧게 가로지르고, 저마다 때를 골라 뛰어내린다(항로, 갑판에 타기, 뛰어내리기, 자유 낙하, 날개 활강, 여럿이 할 때 맞추기) |
@@ -277,7 +277,7 @@
 
 총의 모양·동작·효과, 던지는 것, 회복
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `items` | 무기 제원, 바닥에 놓인 물자, 줍기(가까이 가면 자동) |
 | `lootlod` | 바닥 물자 그리기. 종류마다 메시를 하나씩 두지 않고, 가까운 물자의 모양을 꼭짓점 묶음 두 개에 이어 붙여 한꺼번에 그린다 |
@@ -321,7 +321,7 @@
 
 보기, 길 찾기, 싸움
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `bots` | 봇의 모습과 배치(개인전은 저마다, 분대전은 세 명씩). 이름은 섬에 사는 짐승들 |
 | `nav` | 봇의 길 찾기. 가까운 곳은 0.5 m 칸에서 벽·바위·깊은 물을 돌아가는 길을, 먼 곳은 10 m 칸에서 바다·호수·절벽을 돌고 다리로 강을 건너는 길을 찾는다 |
@@ -336,7 +336,7 @@
 
 ### 판의 규칙과 분대
 
-| 파일(js/) | 하는 일 |
+| 파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `zone` | 재 폭풍: 안전 구역이 여덟 번 줄어든다 |
 | `player` | 플레이어 상태, 이동, 사격·재장전·치료 (PC와 VR이 같이 쓴다) |
@@ -354,7 +354,7 @@
 
 전투 화면, 지도, 배낭, 대기실, 기록
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `map` | 해도풍 바탕 지도: 높이 빛깔과 음영, 등고선, 숲 그늘, 밭과 포장 바닥, 강과 물가, 길과 다리, 잔교, 건물(가까이 보면 방 배치까지) |
 | `mapdraw` | 바탕 지도 위에 격자, 지명, 폭풍과 다음 구역, 낙하 구역, 보급, 총성, 분대원, 차, 핀, 발자취, 나를 겹쳐 그린다 |
@@ -379,7 +379,7 @@
 
 ### 꾸미기와 몸짓
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `collect` | 모음: 총 마감, 장식 고리, 몸짓, 자국, 이름판. 모두 경기에서 얻는다(레벨·훈장·전적). 사고파는 것도, 뽑기도 없다 |
 | `skinart` | 총 마감에 쓰는 무늬 그림을 코드로 그린다. 무늬마다 256×256 한 장(이어 붙여도 이음매가 없다) |
@@ -395,7 +395,7 @@
 
 두 손, 손목 판, 메뉴
 
-| 파일(js/) | 하는 일 |
+| 파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `xr` | 메타 퀘스트 3: 세션, 컨트롤러 읽기, 두 손의 자리(G.xrHand), 걷기·돌기·붙잡고 오르기, 진동 |
 | `xrbind` | VR 단추 배치표. 동작과 단추의 짝은 모두 이 표에 있다: xr.js는 단추를 직접 묻지 않고 G.xrEv.동작을 읽는다 |
@@ -419,7 +419,7 @@
 
 중계 서버는 dev/relay.py
 
-| 파일(js/) | 하는 일 |
+| 파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `net` | 멀티플레이(1/4): 연결, 검사를 거치는 메시지 층, 시계와 연결 품질, 방장 넘기기, 총성 같은 짧은 소식 |
 | `netcode` | 자리와 상태를 짧은 글로 줄이고 푼다. 게임(window.G.netcode)과 부하 시험(dev/swarm.js)이 같이 쓴다. 중계 서버(dev/relay.py)는 줄 길이와 온전한 줄의 자리만 안다 |
@@ -430,7 +430,7 @@
 
 ### 시험용 (게임에는 들어가지 않는다)
 
-| 파일(js/) | 하는 일 |
+| &numsp;파&NoBreak;일&NoBreak;(js&NoBreak;/&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `studio` | 개발용(게임에 넣지 않는다): 섬 없이 사람만 보는 스튜디오. main.js가 주소에 studio가 있으면 이 파일로 넘긴다 |
 | `boottest` | 개발용: 시험 화면을 한 번에 준비한다. await bootTest() — 음소거 확인, dbg·brtest·placetest 읽기, 화면 숨기기, 맑은 하늘, 고운 무늬 |

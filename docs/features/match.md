@@ -37,7 +37,7 @@
 
 방식마다의 규칙은 `modes.js`의 자료(`G.MODES`) 한 벌에 들어 있다. 폭풍 계획이 따로 없는 방식은 `zone.js`의 여덟 단계를 쓴다.
 
-| 방식(코드의 이름) | 참가자 | 한 편 | 편의 수 | 폭풍 계획 | 물자 양 | 되돌아오는 법 | 봉화 | 열리는 곳 |
+| 방&NoBreak;식&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;의 이&NoBreak;름&NoBreak;) | 참가자 | &numsp;한&nbsp;편&numsp;&numsp; | 편&NoBreak;의&nbsp;수 | &numsp;폭&NoBreak;풍&numsp;&numsp; 계&NoBreak;획 | 물&NoBreak;자 양 | &numsp;&numsp;되&NoBreak;돌&NoBreak;아&NoBreak;오&NoBreak;는&nbsp;법&numsp;&numsp;&numsp; | &numsp;봉&NoBreak;화&numsp; | 열&NoBreak;리&NoBreak;는 곳 |
 |---|---|---|---|---|---|---|---|---|
 | 개인전 `solo` | 48 | 1 | 48 | 8단계(첫 원 1,250 m) | 1배 | 없음 | 없음 | 섬 전체 |
 | 2인조 `pairs` | 48 | 2 | 24 | 8단계 | 1배 | 일으켜 세우기, 봉화 한 번 | 있음 | 섬 전체 |
@@ -82,7 +82,7 @@
 
 처음 원은 섬 가운데(0, 0), 반지름 1,250 m다.
 
-| 단계 | 기다림 | 좁혀 옴 | 좁힌 뒤 반지름 | 폭풍 속 초당 피해 | 좁혀 오기 시작(누적) | 끝(누적) |
+| 단&NoBreak;계 | 기&NoBreak;다&NoBreak;림 | 좁&NoBreak;혀&nbsp;옴 | 좁&NoBreak;힌&nbsp;뒤&nbsp;반&NoBreak;지&NoBreak;름 | 폭&NoBreak;풍&nbsp;속&nbsp;초&NoBreak;당&nbsp;피&NoBreak;해 | 좁&NoBreak;혀&nbsp;오&NoBreak;기&nbsp;시&NoBreak;작&NoBreak;(&NoBreak;누&NoBreak;적&NoBreak;)&numsp; | 끝&NoBreak;(&NoBreak;누&NoBreak;적&NoBreak;) |
 |---|---|---|---|---|---|---|
 | 1 | 150초 | 110초 | 640 m | 0.8 | 150초 | 260초 |
 | 2 | 90초 | 80초 | 360 m | 1.4 | 350초 | 430초 |
@@ -99,7 +99,7 @@
 
 첫 원은 지역 가운데, 반지름 420 m다. 합계 370초(6분 10초)에 비행 시간이 더해진다.
 
-| 단계 | 기다림 | 좁혀 옴 | 좁힌 뒤 반지름 | 초당 피해 | 시작(누적) | 끝(누적) |
+| 단&NoBreak;계 | 기&NoBreak;다&NoBreak;림 | 좁&NoBreak;혀&nbsp;옴 | 좁&NoBreak;힌&nbsp;뒤&nbsp;반&NoBreak;지&NoBreak;름 | 초&NoBreak;당&nbsp;피&NoBreak;해 | 시&NoBreak;작&NoBreak;(&NoBreak;누&NoBreak;적&NoBreak;) | 끝&NoBreak;(&NoBreak;누&NoBreak;적&NoBreak;) |
 |---|---|---|---|---|---|---|
 | 1 | 70초 | 48초 | 230 m | 1.2 | 70초 | 118초 |
 | 2 | 52초 | 38초 | 120 m | 2.4 | 170초 | 208초 |
@@ -126,7 +126,7 @@
 
 ## 비행선과 강하
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 비행 높이 | 260 m(섬 폭 2,400 m. 폭 960 m 섬이면 150 m) |
 | 항로 | 섬 한가운데서 조금(섬 평균 반지름의 42%까지) 비껴 지나는 곧은 길, 방향은 아무 쪽 |
@@ -189,7 +189,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ### 속력
 
-| 움직임 | 속력 | 조건 |
+| &numsp;&numsp;&numsp;움&NoBreak;직&NoBreak;임&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;속&NoBreak;력&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 걷기 | 3.6 m/s |  |
 | 달리기 | 6.2 m/s | 앞으로 갈 때만. 조준·엎드림·쏘는 중과 그 뒤 0.3초에는 걷는다 |
@@ -202,7 +202,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 - **곱해지는 값**: 뒷걸음 0.78, 옆걸음 0.92, 가파른 오르막에서 0.5까지, 깊은 물에서 0.5까지, 조준하면 0.6, 치료 중 0.5, 착지 충격으로 0.55까지, 회복 물약의 활력 1.03(60 초과면 1.07).
 - **든 무기의 무게**: 종류로 정한 배율과 무기마다의 값을 곱한 만큼 느려지거나 빨라진다.
 
-| 든 무기 | 배율 | 달리기(계산) | 든 무기 | 배율 | 달리기(계산) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;든&nbsp;무&NoBreak;기&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 배&NoBreak;율 | 달&NoBreak;리&NoBreak;기&NoBreak;(&NoBreak;계&NoBreak;산&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;든&nbsp;무&NoBreak;기&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;배&NoBreak;율&numsp;&numsp; | 달&NoBreak;리&NoBreak;기&NoBreak;(&NoBreak;계&NoBreak;산&NoBreak;) |
 |---|---|---|---|---|---|
 | 손도끼 | 1.09 | 6.8 m/s | 돌격소총·산탄총 | 0.93 | 5.8 m/s |
 | 권총·리볼버 | 1 | 6.2 m/s | 연발 산탄총 | 0.91 | 5.7 m/s |
@@ -250,7 +250,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 - **VR의 활강**: 벌린 두 팔을 기울이면 낮은 손 쪽으로 돌고, 두 손을 내리면 급강하, 머리 위로 들면 제동이다. 팔을 쓰지 않으면 스틱과, 14도 넘게 0.5초 이상 바라보는 쪽으로 난다. 진행 방향은 부드럽게 휘고 시야는 고른 회전 설정(끊어 돌기·부드럽게)을 따른다. 자유 낙하에서도 같은 팔 동작으로 옆으로 미끄러지고 앞뒤로 간다.
 - **떨어져 다치기**: 땅에 닿는 속력이 12.6 m/s(5.7 m에서 떨어진 속력)를 넘으면 다친다. 피해 = (v − 12.6) × (6 + (v − 12.6) × 0.55).
 
-| 떨어진 높이 | 8 m | 10 m | 12 m | 17 m |
+| 떨&NoBreak;어&NoBreak;진&nbsp;높&NoBreak;이 | 8&nbsp;m | 10&nbsp;m | 12&nbsp;m | 17&nbsp;m |
 |---|---|---|---|---|
 | 피해(계산) | 17 | 34 | 52 | 102 |
 
@@ -266,7 +266,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 이동, 탈것, 분대의 기본 키다. 모두 설정에서 바꿀 수 있다. 조작 전체는 [화면과 조작](interface.md)에 있다.
 
-| 동작 | 키 | 동작 | 키 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;키&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;키&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 앞·뒤·왼쪽·오른쪽 | W·S·A·D 또는 화살표 | 줍기·벽 오르기·일으켜 세우기 | E |
 | 달리기 | Shift | 차 타기·내리기 | G |
@@ -287,7 +287,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ### 줄타기(집라인) 여섯 줄
 
-| 이름 | 길이(수평) | 위 → 아래(x, z) | 타는 시간(PC, 계산) |
+| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 길&NoBreak;이&NoBreak;(&NoBreak;수&NoBreak;평&NoBreak;) | &numsp;&numsp;위&nbsp;→&nbsp;아&NoBreak;래&NoBreak;(x,&nbsp;z)&numsp;&numsp;&numsp; | &numsp;타&NoBreak;는&nbsp;시&NoBreak;간&NoBreak;(PC,&nbsp;계&NoBreak;산&NoBreak;)&numsp; |
 |---|---|---|---|
 | 재오름 북쪽 줄 | 230 m | (-170, -565) → (-150, -794) | 18.9초 |
 | 바람 언덕 줄 | 230 m | (-395, 335) → (-242, 163) | 18.9초 |
@@ -313,7 +313,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 "계산"이라고 적은 줄은 주행 식에 표의 값을 넣어 셈한 것이다.
 
-|  | 사륜차 `fourby` | 오토바이 `bike` | 짐 트럭 `truck` | 모래 버기 `buggy` |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 사륜차 `fourby` | 오토바이 `bike` | 짐 트럭 `truck` | 모래 버기 `buggy` |
 |---|---|---|---|---|
 | 자리 | 4 | 2 | 4 | 2 |
 | 최고 속력(길) | 23 m/s(83 km/h) | 28 m/s(101 km/h) | 21 m/s(76 km/h) | 26 m/s(94 km/h) |
@@ -422,7 +422,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ### 여럿이 할 때 맞추는 것
 
-| 메시지 `vh`의 칸 | 내용 | 보내는 때 |
+| 메시지 `vh`의 칸 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;보&NoBreak;내&NoBreak;는&nbsp;때&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `d` | 차, 피해, 터진 바퀴 | 상할 때 |
 | `b` | 폭발한 차 | 터질 때(그 차를 정하는 사람만) |
@@ -439,7 +439,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ## 분대와 기절
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 기절한 뒤 버티는 시간 | 35초(체력 100에서 초마다 2.86씩 빠진다) |
 | 일으켜 세우는 시간 | 4.5초 |
@@ -510,7 +510,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 - 같은 곳(6 m 안)을 1.1초 안에 두 번 찍으면 "위험"이 된다. 기절해 있으면 무엇을 찍어도 "도와줘"가 된다.
 - 한 사람에 하나, 모두 합쳐 네 개까지 남는다. 0.4초에 한 번 찍을 수 있다. 찍은 물자를 누가 집어 가면 그 핑도 사라진다.
 
-| 종류 | 이름 | 남는 시간 | 바탕 모양 | 봇이 하는 일 |
+| &numsp;종&NoBreak;류&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 남&NoBreak;는&nbsp;시&NoBreak;간 | 바&NoBreak;탕&nbsp;모&NoBreak;양 | &numsp;&numsp;&numsp;봇&NoBreak;이&nbsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | `go` | 이리로 | 8초 | 마름모 | 그 둘레 1.4 m에 벌려 서서 11초 지킨다 |
 | `place` | 이곳으로(장소 이름) | 8초 | 마름모 | 위와 같다 |
@@ -567,7 +567,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ### 봉화(2인조·분대전)
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 봉화대 자리 | 물자 등급이 2 이상이거나 큰 장소의 빈터, 많아야 10곳. 서로 520 m(모자라면 400 m) 넘게 떨어진다 |
 | 올리는 법 | 2.6 m 안에서 E(VR은 지도 든 손 그립)를 6초. 움직이면 쌓은 시간이 3배 빠르게 줄어든다 |
@@ -592,7 +592,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ### 보급 투하
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 횟수 | 한 판 다섯 번. 번개전도 같다 |
 | 때 | 폭풍이 좁혀 오기 시작할 때마다 하나씩, 다섯 번째 단계까지 |
@@ -609,7 +609,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 - **엄폐물**: 상자(1.3 m) 뒤에 몸을 숨길 수 있다.
 - **내용**: 부착물을 갖춘 드문 총 한 자루와 그 총의 탄약 두 묶음, 3단계 조끼와 방탄모, 구급상자 2, 회복 물약 2, 탄약 하나, 화염병, 연막.
 
-| 상자에서 나오는 총 | 달린 부착물 | 나올 비율 |
+| &numsp;상&NoBreak;자&NoBreak;에&NoBreak;서&nbsp;나&NoBreak;오&NoBreak;는&nbsp;총&numsp; | &numsp;&numsp;&numsp;&numsp;달&NoBreak;린&nbsp;부&NoBreak;착&NoBreak;물&numsp;&numsp;&numsp;&numsp; | 나&NoBreak;올&nbsp;비&NoBreak;율 |
 |---|---|---|
 | 저격총 | 4배 조준경, 소음기, 대용량 탄창 | 3/14 |
 | 경기관총 | 2배 조준경, 반동 제어기, 앞손잡이 | 3/14 |
@@ -637,7 +637,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 섬에 금고가 여섯 채 있다. 같은 표식의 열쇠를 찾아야 열린다.
 
-| 번호(벽의 점 수) | 장소 | 지붕에 얹힌 것 | 먼저 고르는 총 두 자루 | 선반에 더 있는 것 |
+| 번&NoBreak;호&NoBreak;(&NoBreak;벽&NoBreak;의&nbsp;점&nbsp;수&NoBreak;) | &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;지&NoBreak;붕&NoBreak;에&nbsp;얹&NoBreak;힌&nbsp;것&numsp;&numsp;&numsp; | &numsp;먼&NoBreak;저&nbsp;고&NoBreak;르&NoBreak;는&nbsp;총&nbsp;두&numsp;&numsp; 자&NoBreak;루 | &numsp;선&NoBreak;반&NoBreak;에&nbsp;더&nbsp;있&NoBreak;는&nbsp;것&numsp;&numsp; |
 |---|---|---|---|---|
 | 1 | 갱도 진지 | 모래주머니, 잠망경 | 경기관총 + 돌격소총 또는 점사소총 | 방탄 수선 2, 수류탄 3, 구급상자, 붕대 4 |
 | 2 | 레이더 기지 | 접시 안테나 | 저격총 + 지정사수소총 | 4배·2배 조준경, 물약, 구급상자, 연막 2 |
@@ -660,7 +660,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 ## 화산탄 낙하
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 처음 떨어지는 때 | 폭풍이 처음 좁혀 오기 시작하고 20초 뒤(섬 전체에서 할 때 170초, 번개전 90초, 계산) |
 | 그 뒤 | 70~120초마다 |
@@ -688,7 +688,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 U 키(VR은 고르기 바퀴)로 쓰는 도구가 셋 있다.
 
-| 도구 | 쓰임 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;도&NoBreak;구&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 연료통 | 운전자가 없는 차에 붓는다 | 3초, 연료 +40%, 두 개까지 지님 |
 | 방탄 수선 꾸러미 | 조끼와 방탄모의 내구도를 채운다 | 4.5초, 최대 내구도의 절반, 세 개까지 지님 |
@@ -708,7 +708,7 @@ U 키(VR은 고르기 바퀴)로 쓰는 도구가 셋 있다.
 - 마지막 네 단계를 지나온 만큼(0~1)에 0.8을 곱한 값과, 남은 사람 수로 정한 값 가운데 큰 것을 쓴다: 10명 이하 0.35, 5명 이하 0.65, 3명 이하 0.85, 2명 이하 1.
 - 이 값이 오르는 만큼 달라지는 것:
 
-| 달라지는 것 | 가장 셀 때 |
+| &numsp;&numsp;달&NoBreak;라&NoBreak;지&NoBreak;는&nbsp;것&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;가&NoBreak;장&nbsp;셀&nbsp;때&numsp;&numsp;&numsp; |
 |---|---|
 | 색(PC 화면 마무리) | 채도 −20% |
 | 화면 가장자리의 어둠(PC) | +80% |
@@ -761,7 +761,7 @@ U 키(VR은 고르기 바퀴)로 쓰는 도구가 셋 있다.
 
 위에서부터 살펴 먼저 맞는 것 하나를 쓴다. 까닭마다 조언 한 줄이 따로 있다.
 
-| 까닭 | 가리는 조건 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;가&NoBreak;리&NoBreak;는&nbsp;조&NoBreak;건&numsp;&numsp;&numsp; |
 |---|---|
 | 폭풍이 삼켰다 | 마지막 피해가 폭풍 |
 | 차가 터졌다 / 차에 부딪혔다 / 높은 데서 떨어졌다 / 내 수류탄에 휘말렸다 / 내 불길에 휘말렸다 / 화산탄에 맞았다 | 상대가 사람이 아님(여섯 가지) |
@@ -787,7 +787,7 @@ U 키(VR은 고르기 바퀴)로 쓰는 도구가 셋 있다.
 - **1인칭(F)**: 그 사람의 눈으로 본다. 그 사람의 총이 보이고 몸과 이름표는 감춘다.
 - **자유 시점(F 한 번 더, 혼자 하는 판만)**: WASD로 초속 8 m, Shift로 26 m, Q·E로 높이를 바꾼다. 벽에서 0.35 m 앞에 선다.
 
-| 키 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;키&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | ←·→ 또는 A·D | 다음 사람 |
 | F | 시점 바꾸기 |
@@ -815,7 +815,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 ### 이긴 장면(11.2초)
 
-| 시각 | 일어나는 일 |
+| &numsp;&numsp;시&NoBreak;각&numsp;&numsp;&numsp; | &numsp;&numsp;일&NoBreak;어&NoBreak;나&NoBreak;는&nbsp;일&numsp;&numsp;&numsp; |
 |---|---|
 | 0~2.1초 | 마지막 상대가 쓰러지는 모습을 몸 뒤 비스듬한 3.1 m 낮은 자리에서 0.45배속으로 본다. PC에서, 처치하고 3초 안이고, 상대가 봇일 때만 |
 | 이어서 | 살아남은 사람(최대 넷)이 등불 곁으로 초속 1.75 m로 걸어와 서로 인사한다. 걸어오는 길은 최대 5.4 m다 |
@@ -884,7 +884,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 `G.state` 하나가 지금 어디에 있는지를 나타낸다.
 
-| 값 | 뜻 |
+| &numsp;&numsp;값&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `title` | 개인 대기실 |
 | `room` | 비행선 갑판(출격 대기실·훈련장) |
@@ -897,7 +897,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 - **시간 걸음**은 프레임마다 다르다. 지난 프레임과의 간격을 0.001~0.05초로 자르고 느린 장면의 배율(`G.slowK`)을 곱한다.
 - **멈춤 메뉴**: 혼자 하는 판에서 멈춤 메뉴를 열면 세계가 멈춘다. 여럿이 있으면 메뉴를 열어도 시간이 흐른다.
 
-| 차례 | 하는 일 |
+| 차&NoBreak;례 | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 1 | VR이면 이번 프레임의 머리 자세를 먼저 읽는다 |
 | 2 | 비행선을 옮긴다(`updateFlight`) |
@@ -928,7 +928,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 - **시작 차례**: `main.js`가 `init*` 함수를 차례로 부르고 `init` 이벤트를 낸다. 나중에 더한 파일은 `init`에서 물체를 만들고 `ready`에서 이미 있는 함수를 감싼다. `ready`는 시작 코드가 모두 끝난 뒤 `modes.js`가 낸다.
 - **이벤트(`G.on`/`G.emit`)**: 한 번에 값을 세 개까지 넘긴다. 이 문서가 다루는 파일들이 주고받는 것은 다음과 같다.
 
-| 이벤트 | 내는 곳 | 알리는 때 | 듣는 곳 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;벤&NoBreak;트&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;내&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;알&NoBreak;리&NoBreak;는&nbsp;때&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;듣&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | `init` | `main.js` | 시작할 때 한 번 | 98개 파일 |
 | `ready` | `modes.js` | 시작 코드가 모두 끝난 뒤 | `rally` `spec` `recap` `finale` `net4` |
@@ -945,7 +945,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 - **값 거르기(`G.filter`/`G.pipe`)**: 등록한 함수들을 차례로 지나며 값 하나를 바꾼다.
 - **감싸기**: 원래 함수를 변수에 담아 두고 새 함수로 바꿔 단다. 그래서 원본 파일을 고치지 않고 규칙을 더한다. 이 문서의 범위에서 감싼 것은 다음과 같다.
 
-| 감싸는 파일 | 감싸이는 함수 | 더하는 일 |
+| &numsp;&numsp;&numsp;&numsp;감&NoBreak;싸&NoBreak;는&nbsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;감&NoBreak;싸&NoBreak;이&NoBreak;는&nbsp;함&NoBreak;수&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;더&NoBreak;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `flight.js` | `placePlayer` `movePlayer` `reload` `enterRoom` `sendWorld` `updateRemotes` | 갑판·낙하·날개, 늦게 온 사람에게 항로 보내기 |
 | `flight2.js` | `updateBots` `puppetBots` `adoptBots` `sqLeader` | 봇의 갑판·낙하·날개, 날고 있는 봇이 저만의 길잡이를 따르게 하기 |
@@ -1005,7 +1005,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 - **걸음 나누기**: 한 프레임에 움직일 거리를 잘게 나눠 벽과 바닥을 다시 본다. 모두 많아야 12번이다.
 
-| 움직임 | 한 걸음의 길이 |
+| &numsp;&numsp;&numsp;&numsp;움&NoBreak;직&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp; | 한&nbsp;걸&NoBreak;음&NoBreak;의&nbsp;길&NoBreak;이 |
 |---|---|
 | 걷기·달리기·점프·추진·판 도중의 활강(바깥 겹) | 0.3 m |
 | 같은 움직임(안쪽 겹, 손으로 붙잡고 당기기도) | 0.2 m |
@@ -1079,7 +1079,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 - **적기**: 1초에 열 번, 150 m 안의 사람을 `Float32Array` 하나에 돌려 적는다. 칸은 54(시각) × 80(사람) × 7(값) = 30,240개, 120,960바이트다(계산). 적을 때 새로 만드는 메모리가 없다.
 
-| 값 | 내용 |
+| &numsp;값&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 0~2 | 자리 x, 발 높이, z |
 | 3·4 | 보는 방향, 위아래 각 |
@@ -1109,7 +1109,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 - **방장이 바뀌면**: 줄어들던 폭풍은 지금 자리에서 되짚어 시작 원을 구해 이어 좁힌다. 되돌아올 사람과 봉화, 아직 떨어지지 않은 보급도 이어받는다.
 - **늦게 온 사람**: 항로, 폭풍, 깨진 유리, 옮겨진 차, 열린 금고, 진행 중인 화산탄, 처치 수를 받는다.
 
-| 메시지 | 내용 | 보내는 파일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;메&NoBreak;시&NoBreak;지&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;보&NoBreak;내&NoBreak;는&nbsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `flight` | 시드, 지난 시간, 항로 여섯 값 | `flight.js` |
 | `down` `rev` `bdown` `brev` `focus` | 기절, 일으킴(사람과 봇), 함께 노릴 적 | `squad.js` `botai.js` `net4.js` |
@@ -1247,7 +1247,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 #### 화면과 카메라
 
-| 문제 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 폭풍의 벽이 좁혀 오면 무늬가 늘어지거나 미끄러진다 | 무늬를 원통이 아니라 세계 자리에 박고, 벽이 향한 쪽에 따라 두 방향의 무늬를 섞는다 |
 | 폭풍의 경계에서 싸우면 한쪽만 안 보인다 | 가까운 벽의 아랫부분을 사람이 비칠 만큼 옅게 한다 |
@@ -1276,7 +1276,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 #### 움직임과 탈것
 
-| 문제 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 엎드린 채 계단을 내려가면 다리가 위 칸에 걸린다 | 다리를 두 점으로 나누고 뒤로 갈수록 0.3 m씩 높은 데를 본다 |
 | 저절로 비행선에서 떨어진 사람이 바다에 빠진다 | 아무것도 누르지 않고 고개도 돌리지 않으면 섬 안쪽으로 데려간다 |
@@ -1290,7 +1290,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 #### 분대와 여럿이 하는 판
 
-| 문제 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 셋째부터의 봇이 분대장 양옆 두 자리로 몰려 겹친다 | 앞 번호 봇의 뒤를 잇는다. 앞 봇이 분대장에게서 16 m 넘게 떨어지거나 싸우고 있으면 분대장을 바로 따른다 |
 | 먼 곳에 핑을 찍으면 봇이 호수나 벼랑 앞에 멈춘다 | 38 m보다 멀면 길 찾기로 길을 알려 준다. 한 번에 한 명만 해서 계산이 몰리지 않는다 |
@@ -1305,7 +1305,7 @@ PC에서 혼자 하는 판에만 나온다. 마지막 처치 뒤 시간이 0.22�
 
 #### 성능
 
-| 문제 | 해결 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;해&NoBreak;결&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 봇 47명이 만 개 넘는 상자를 프레임마다 모두 훑는다 | 12 m 칸에 나눠 담아 가까운 칸만 본다 |
 | VR 탈것 코드가 프레임마다 버려지는 객체를 만든다 | 바뀌는 수를 한 객체에 모으고 `Math.hypot` 대신 제곱근을 쓴다 |

@@ -22,7 +22,7 @@
 
 자주 나오는 말
 
-| 말 | 뜻 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;말&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 오름 | 섬 곳곳에 솟은 작은 화산 언덕. 섬 이름이 된 '재오름'은 북쪽 가운데의 큰 화산이다 |
 | 안전 구역, 폭풍 | 판이 흐를수록 좁아지는 둥근 땅과, 그 밖을 덮는 재 폭풍 |
@@ -34,7 +34,7 @@
 
 ### 섬
 
-| 항목 | 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;항&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 섬 본체 | 동서 1,914 m(x −909 ~ 1,005), 남북 1,878 m(z −1,008 ~ 870) |
 | 작은 섬까지 넣은 범위 | x −1,062 ~ 1,041 m, z −1,008 ~ 1,047 m |
@@ -55,7 +55,7 @@
 - **호수**: 중심 (212, 118), 반지름 92 × 74 m. 물가가 들쭉날쭉하다.
 - **작은 섬 셋**: 높이 0.62 m의 모랫길 넷으로 걸어서 건넌다.
 
-| 작은 섬의 자리 | 반지름 | 높이 |
+| 작&NoBreak;은&nbsp;섬&NoBreak;의&nbsp;자&NoBreak;리 | 반&NoBreak;지&NoBreak;름 | 높&NoBreak;이&numsp; |
 |---|---|---|
 | (960, −470) | 78 m | 13 m |
 | (−430, 985) | 66 m | 10 m |
@@ -67,7 +67,7 @@
 
 땅빛, 나무, 풀, 소리, 새가 모두 이 구분을 함께 쓴다.
 
-| 풍경 | 이름(코드) | 어디인가 | 물 위 땅에서 차지하는 몫 |
+| &numsp;&numsp;풍&NoBreak;경&numsp;&numsp; | 이&NoBreak;름&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;인&NoBreak;가&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;물&nbsp;위&nbsp;땅&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp; 차&NoBreak;지&NoBreak;하&NoBreak;는&nbsp;몫 |
 |---|---|---|---|
 | 솔숲 | pine | 북쪽(±130 m로 흔들리는 경계)이거나 잡음이 0.6을 넘는 곳 | 48.0% |
 | 풀밭 | meadow | 나머지 | 22.9% |
@@ -90,7 +90,7 @@
 
 <details><summary><b>펼치기: 장소 44곳의 자리, 높이, 크기</b></summary>
 
-| # | 이름 | id | 자리 (x, z) | 격자 | 땅 높이 m | 다진 반경 m | 물자 | 큰길 |
+| #&numsp; | &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;id&numsp;&numsp; | &numsp;자&NoBreak;리&nbsp;(x,&nbsp;z)&numsp; | 격&NoBreak;자 | 땅&nbsp;높&NoBreak;이&nbsp;m | &numsp;다&NoBreak;진&nbsp;반&NoBreak;경&nbsp;m&numsp; | 물&NoBreak;자 | 큰&NoBreak;길 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 돌담 마을 | village | −345, 60 | E7 | 15.2 | 38 | 1 | ○ |
 | 2 | 폐창고 | depot | 520, 40 | I7 | 16.4 | 30 | 2 | ○ |
@@ -147,7 +147,7 @@
 
 <details><summary><b>펼치기: 작은 자리 32곳의 이름, 자리, 볼거리</b></summary>
 
-| # | 이름 | id | 자리 (x, z) | 반경 m | 볼거리 |
+| #&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;id&numsp;&numsp;&numsp; | &numsp;자&NoBreak;리&nbsp;(x,&nbsp;z)&numsp; | 반&NoBreak;경&nbsp;m | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;볼&NoBreak;거&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 1 | 주저앉은 망막 | hut | −622, −448 | 9 | 기둥 하나가 낮게 기울고 지붕이 한쪽으로 주저앉은 움막, 평상, 모닥불 자리 |
 | 2 | 물질꾼 불턱 | warm | −882, 533 | 9 | 바람을 막는 둥근 돌담 안의 불자리, 입구 둘 |
@@ -190,7 +190,7 @@
 
 여덟 방향에 하나씩 세워, 300 m 밖에서도 내가 섬의 어디쯤인지 짐작하게 한다. 북서쪽은 세 선돌이 맡는다. 색이 아니라 **윤곽**으로 구별하고, 둘레 34 × 34 m에는 나무를 심지 않는다. 표지에도 총과 물건이 놓이는 자리가 모두 14개 있다.
 
-| 방향 | 이름 | id | 자리 (x, z) | 높이와 모양 |
+| 방&NoBreak;향 | &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;id&numsp;&numsp;&numsp; | &numsp;자&NoBreak;리&nbsp;(x,&nbsp;z)&numsp; | &numsp;&numsp;&numsp;&numsp;높&NoBreak;이&NoBreak;와&nbsp;모&NoBreak;양&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 북 | 폭풍 신호대 | markN | −135, −585 | 20 m, 매단 공 셋 |
 | 북동 | 세 폭 깃발 틀 | markNE | 450, −585 | 18.5 m |
@@ -215,7 +215,7 @@
 - **줄타기 여섯**: 오름과 산마루에서 골짜기로 내려가는 쇠줄이다. 타는 방법은 [판의 규칙과 움직임](match.md)에 있다.
 - **숨을 것 66모둠**: 아래 표와 같다.
 
-| 모둠 | 수 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;둠&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 수 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 주상절리 | 8 | 육각 돌기둥 무리. 큰 것 둘은 가장 높은 데가 5.6 m, 보통은 3.4 m |
 | 밭담 | 9 | 낮은 돌담. 드나드는 틈이 있다 |
@@ -229,7 +229,7 @@
 
 큰 지도에서는 모양으로 구별한다. 지도를 1.6배 넘게 키우면 이름도 나온다.
 
-| 지도의 표시 | 뜻 |
+| &numsp;&numsp;지&NoBreak;도&NoBreak;의&nbsp;표&NoBreak;시&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 점선 | 오솔길 |
 | 끝에 화살촉이 달린 실선 | 줄타기 |
@@ -242,14 +242,14 @@
 
 ### 길과 다리
 
-| 항목 | 값 |
+| &numsp;항&NoBreak;목&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 길 | 67줄, 모두 약 14.4 km |
 | 큰길 | 45줄 약 10.8 km. 폭 6 m 자갈길이고 차가 다닌다 |
 | 오솔길 | 22줄 약 3.7 km. 폭 2.6 m 흙길이다 |
 | 길 그물 | 점 1,147개. 봇과 차가 길 찾기(A*)에 쓴다 |
 
-| 다리 | 한가운데 (x, z) | 길이 | 폭 | 상판 높이 |
+| &numsp;&numsp;다&NoBreak;리&numsp;&numsp;&numsp; | 한&NoBreak;가&NoBreak;운&NoBreak;데&nbsp;(x,&nbsp;z) | &numsp;길&NoBreak;이&numsp; | &numsp;폭&numsp;&numsp; | 상&NoBreak;판&nbsp;높&NoBreak;이 |
 |---|---|---|---|---|
 | 1 | 447, 716 | 58 m | 7 m | 3.6 m |
 | 2 | 379, 505 | 52 m | 7 m | 3.6 m |
@@ -289,7 +289,7 @@
 
 <details><summary><b>펼치기: 재질 무늬 23장</b></summary>
 
-| 번호 | 이름 | 무엇 |
+| 번&NoBreak;호 | &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 0 | grass | 풀(획 3,200개) |
 | 1 | dirt | 흙(알갱이 700개) |
@@ -319,7 +319,7 @@
 
 그 밖에 코드가 그리는 그림
 
-| 그림 | 크기(PC / 헤드셋) | 내용 |
+| &numsp;&numsp;&numsp;그&NoBreak;림&numsp;&numsp;&numsp; | &numsp;크&NoBreak;기&NoBreak;(PC&nbsp;/&nbsp;헤&NoBreak;드&NoBreak;셋&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 잎과 껍질 | 2048² / 1024² | 4 × 4칸 16장: 솔가지 둘, 마른 가지, 곰솔 껍질과 나이테와 이끼, 활엽수 잎, 옅은 잎, 동백(붉은 꽃), 흰 껍질과 잿빛 껍질, 감귤(열매 9개), 야자 잎, 덤불 잎, 산울타리, 갈대, 고사리, 밭작물 넷, 꽃 넷 |
 | 풀 | 2048 × 1024 / 1024 × 512 | 4 × 2칸 8장: 짧은 풀 둘, 이삭 달린 마른풀 둘, 고사리, 늪 풀, 토끼풀, 들꽃 섞인 풀 |
@@ -343,7 +343,7 @@
 
 실제 판의 하늘은 아래 [날씨와 시각](#날씨와-시각)을 따른다. 대기실과 연습장, 시험에서는 고정된 하늘 여덟 가지를 쓴다.
 
-| 번호 | 하늘 | 안개의 가까운 끝~먼 끝(m, 기기 배율을 곱하기 전) | 특징 |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;하&NoBreak;늘&numsp;&numsp;&numsp; | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp; 끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을 곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 0 | 맑은 낮 | 80~460 | |
 | 1 | 해 질 녘 | 70~440 | |
@@ -358,7 +358,7 @@
 
 ### 그림자
 
-| 그림자 | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&NoBreak;림&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 해와 달의 그림자 그림 | 4096², 사방 88 m | 2048², 사방 50 m |
 | 부드러운 가장자리 | 4번 겹쳐 읽기 | 2번 겹쳐 읽기 |
@@ -425,7 +425,7 @@
 
 날씨 13가지
 
-| 날씨 | 비 | 바람 | 돌풍 | 안개의 가까운 끝~먼 끝(m, 기기 배율을 곱하기 전) | 특징 |
+| &numsp;&numsp;날&NoBreak;씨&numsp;&numsp; | &numsp;비&numsp; | 바&NoBreak;람 | 돌&NoBreak;풍 | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp; 끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을 곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 맑음 | 0 | 0.25 | 0.2 | 그 시각의 하늘 그대로 | |
 | 옅은 구름 | 0 | 0.36 | 0.2 | 그 시각의 하늘에 가깝다 | 새털구름 |
@@ -443,7 +443,7 @@
 
 줄거리 12가지. 숫자는 판의 몇 %에서 그 날씨가 되는지다.
 
-| 줄거리 | 뽑힐 무게(합 112) | 날씨가 바뀌는 차례 | 하루의 시각 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;줄&NoBreak;거&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 뽑&NoBreak;힐&nbsp;무&NoBreak;게&NoBreak;(&NoBreak;합&nbsp;112) | &numsp;날&NoBreak;씨&NoBreak;가&nbsp;바&NoBreak;뀌&NoBreak;는&nbsp;차&NoBreak;례&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;루&NoBreak;의&nbsp;시&NoBreak;각&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 맑다가 천둥비, 저녁에 갬 | 14 | 맑음 0 → 옅은 구름 10 → 먹구름 24 → 천둥비 34 → 비 갬 62 → 맑음 84 | 한낮 → 노을 |
 | 이슬비 내리는 아침, 차츰 맑음 | 8 | 이슬비 0 → 흐림 30 → 비 갬 48 → 옅은 구름 74 | 해돋이 → 아침 |
@@ -473,7 +473,7 @@
 
 날씨가 싸움에 미치는 것
 
-| 날씨 | 영향 |
+| &numsp;&numsp;&numsp;&numsp;날&NoBreak;씨&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;영&NoBreak;향&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 안개 | 안개가 사람을 묻는 거리를 재어, 봇도 그 너머는 보지 못한다. 눈과 상대의 높이로 잰다 |
 | 어두움 | 봇이 상대를 알아보는 거리가 줄어든다. 두 군데에서 곱해진다: 날씨 쪽 −24%(밤)·−10%(천둥비), 감각 쪽 −32% × 어두움 |
@@ -512,7 +512,7 @@
 
 큰 나무 13가지
 
-| 이름 | 코드 | 키 m | 수관 반지름 m | 삼각형 수(가까이 / 중간) | 어디에 서나 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp; | 키&nbsp;m&numsp; | 수&NoBreak;관 반&NoBreak;지&NoBreak;름 m | 삼&NoBreak;각&NoBreak;형 수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp; 중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&nbsp;서&NoBreak;나&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 숲속 키 큰 솔 | pine1 | 9.6 | 2.35 | 722 / 188 | 솔숲 안쪽. 아래 줄기가 훤하다 |
 | 들에서 자란 솔 | pine2 | 8 | 2.5 | 822 / 220 | 숲 가장자리와 방풍림. 밑가지까지 넓다 |
@@ -529,7 +529,7 @@
 
 작은 것과 낮은 것
 
-| 이름 | 코드 | 키 m | 삼각형 수(가까이 / 중간) | 비고 |
+| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;키&nbsp;m&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;삼&NoBreak;각&NoBreak;형&nbsp;수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp;&numsp; 중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;비&NoBreak;고&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 어린 솔 | pineS | 2.2 | 398 / 116 | 솔숲의 덤불 자리 |
 | 동백 | camellia | 3.1 | 642 / 54 | 붉은 꽃에 노란 술 |
@@ -545,7 +545,7 @@
 
 심는 목표 수. 길과 물, 건물을 비켜 심기 때문에 실제 수는 이보다 적다.
 
-| 것 | 목표 | 어디에 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;목&NoBreak;표&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 나무 | 10,900그루(장소에 심은 것, 방풍림, 가로수 포함) | 솔숲, 풀밭의 작은 숲, 강가, 바닷가 |
 | 덤불 | 2,700. 둘레로 작은 것이 0~3개씩 번진다 | 숲 가장자리와 빈터, 길섶, 바닷가 |
@@ -581,7 +581,7 @@
 
 보이는 거리(PC / 헤드셋, m)
 
-| 갈래 | 가까운 모습까지 | 중간 모습까지 | 끝 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 가&NoBreak;까&NoBreak;운&nbsp;모&NoBreak;습&NoBreak;까&NoBreak;지 | 중&NoBreak;간&nbsp;모&NoBreak;습&NoBreak;까&NoBreak;지 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;끝&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 큰 나무 | 57 / 24.6 | 162 / 68 | 안개 끝까지(사진 한 장짜리 판) |
 | 덤불과 작은 나무 | 34 / 17 | 97 / 45 | 420 / 190(사진 판) |
@@ -595,7 +595,7 @@
 
 발밑의 풀
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 첫째 단계(네모 한 변 / 포기 간격 / 거리) | 4 m / 0.37 m / 0~16 m | 4 m / 0.58 m / 0~10 m |
 | 둘째 단계 | 8 m / 0.54 m / 12~42 m | 8 m / 1.05 m / 7~25 m |
@@ -616,7 +616,7 @@
 
 ### 새
 
-| 갈래 | 보이는 거리 PC(헤드셋은 0.62배) | 어디에 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리 PC&NoBreak;(&NoBreak;헤&NoBreak;드&NoBreak;셋&NoBreak;은&nbsp;0.62&NoBreak;배&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 까마귀 떼 | 190 m | 들판의 맨땅 | 쪼고, 깡충거리고, 돌아서다가 놀라면 한꺼번에 날아오른다 |
 | 물가에 앉은 갈매기 떼 | 190 m | 해발 1.7 m 아래의 모래밭 | 까마귀와 같다 |
@@ -638,7 +638,7 @@
 
 ### 짐승과 물가의 작은 생물
 
-| 종 | 알아채는 거리(서 있을 때 + 빠르기 × 배수, 웅크리면 곱함) | 걷기 / 달리기 m/s | 달아나는 거리 | 총소리에 놀라는 거리 | 깨어 있는 거리 PC / 헤드셋 | 삼각형 수 |
+| &numsp;종&numsp; | 알&NoBreak;아&NoBreak;채&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(&NoBreak;서 있&NoBreak;을&nbsp;때&nbsp;+&nbsp;빠&NoBreak;르&NoBreak;기&nbsp;× 배&NoBreak;수&NoBreak;,&nbsp;웅&NoBreak;크&NoBreak;리&NoBreak;면&nbsp;곱&NoBreak;함&NoBreak;) | 걷&NoBreak;기&nbsp;/ 달&NoBreak;리&NoBreak;기&nbsp;m&NoBreak;/&NoBreak;s | 달&NoBreak;아&NoBreak;나&NoBreak;는&numsp; 거&NoBreak;리 | 총&NoBreak;소&NoBreak;리&NoBreak;에&numsp; 놀&NoBreak;라&NoBreak;는 거&NoBreak;리 | 깨&NoBreak;어&nbsp;있&NoBreak;는 &numsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋 | 삼&NoBreak;각&NoBreak;형&nbsp;수&numsp; |
 |---|---|---|---|---|---|---|
 | 노루 | 15 + 2.7v, ×0.5 | 0.9 / 11.5 | 95 m | 120 m | 170 / 105 m | 546 |
 | 토끼 | 6.5 + 1.15v, ×0.45 | 1.4 / 12.5 | 55 m | 45 m | 90 / 60 m | 388 |
@@ -675,7 +675,7 @@
 - **나룻배와 부표**: 바다에 붙은 장소 10곳의 앞바다에서 물결에 까딱인다. 한 곳에 묶어 둔 나룻배(올라설 수 있다) 둘, 부표 셋까지다.
 - **물방울**: 유황 광산, 갱도 진지, 지열 발전소, 땅끝 포대, 물숨 포구의 낮은 천장에서 저마다 열 군데까지 듣고, 바닥에 물고리가 퍼진다.
 
-| 움직이는 것 | 보이는 거리 PC / 헤드셋 |
+| 움&NoBreak;직&NoBreak;이&NoBreak;는&nbsp;것 | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp; 헤&NoBreak;드&NoBreak;셋 |
 |---|---|
 | 깜박이는 등 | 1,100 / 420 m |
 | 식힘탑의 김 | 420 / 220 m |
@@ -687,7 +687,7 @@
 
 둘레를 떠다니는 작은 것. 모두 합쳐 56 / 26마리까지다.
 
-| 것 | 언제 | 어디에 | 한꺼번에(PC / 헤드셋) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;한&NoBreak;꺼&NoBreak;번&NoBreak;에&NoBreak;(PC&nbsp;/&numsp;&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋&NoBreak;) |
 |---|---|---|---|
 | 나비(여섯 빛깔) | 낮. 비가 0.25, 폭풍이 0.4보다 약할 때 | 풀밭, 들, 억새밭, 늪, 솔숲 | 16 / 7 |
 | 잠자리 | 낮 | 민물 가 | 9 / 4 |
@@ -703,7 +703,7 @@
 
 장면을 다 그린 뒤 PC에서만 거치는 단계다. 헤드셋은 바로 그린다.
 
-| 효과 | 내용 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 구석 그늘 | 물건이 맞닿는 자리와 구석이 어두워진다. 절반 해상도, 표본 12개, 반지름은 1.15 m와 거리의 4.5% 가운데 큰 쪽이다. 90~165 m에서 옅어지고 안개 속에서는 사라진다. 밝은 색 물건은 그늘이 옅다 |
 | 빛 번짐 | 밝기 0.86을 넘는 자리만 번진다. 화면의 1/4~1/32 크기 네 단계, 세기 0.16. 이미 밝은 자리에는 덜 보탠다 |
@@ -719,7 +719,7 @@
 
 ### 그래픽 설정과 헤드셋의 자동 화질
 
-| 설정 | 값 | 처음 값 | 어디에서 바꾸나 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; | &numsp;&numsp;어&NoBreak;디&NoBreak;에&NoBreak;서&nbsp;바&NoBreak;꾸&NoBreak;나&numsp;&numsp; |
 |---|---|---|---|
 | 그림자 | 끔 / 선명 / 부드럽게 | 부드럽게 | 그래픽, VR 메뉴 |
 | 화면 마무리 | 끔 / 가볍게(구석 그늘 빼고) / 모두 | 모두 | 그래픽(PC만) |
@@ -731,7 +731,7 @@
 
 헤드셋은 1초마다 초당 그린 장수를 보고 네 단계 사이를 오간다.
 
-| 단계 | 그림자 | 풀 | 화면 해상도 | 나무가 간단한 모습으로 바뀌는 거리 |
+| 단&NoBreak;계 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&NoBreak;림&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;풀&numsp;&numsp; | 화&NoBreak;면&nbsp;해&NoBreak;상&NoBreak;도 | 나&NoBreak;무&NoBreak;가&nbsp;간&NoBreak;단&NoBreak;한 모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;뀌&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
 |---|---|---|---|---|
 | 0 | 켬. 두 프레임에 한 번 새로 그린다 | 100% | 100% | 그대로 |
 | 1 | 켬. 두 프레임에 한 번 | 60% | 90% | 1/1.1 |
@@ -787,7 +787,7 @@
 
 섬을 240 m 조각 10 × 10으로 나누고, 가장 높은 곳도 −4.5 m보다 깊은 조각은 만들지 않는다. 남는 조각은 69개다.
 
-| 단계 | 칸 | 조각 하나의 삼각형(치마 포함) | 쓰는 거리 PC / 헤드셋 |
+| 단&NoBreak;계 | &numsp;칸&numsp;&numsp; | 조&NoBreak;각&nbsp;하&NoBreak;나&NoBreak;의 &numsp;삼&NoBreak;각&NoBreak;형&NoBreak;(&NoBreak;치&NoBreak;마&nbsp;포&NoBreak;함&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋 |
 |---|---|---|---|
 | 0 | 3 m | 13,440 | 80 / 30 m 안 |
 | 1 | 6 m | 3,520 | 270 / 120 m 안 |
@@ -857,7 +857,7 @@
 - 섬을 위에서 본 그림 한 장(반정밀도 네 칸)에 '이 자리에서 그늘이 지는 높이'를 굽는다. 해 쪽으로 걸어가며 (가로막은 것의 높이 − 걸은 거리 × 해의 기울기)를 재고, 그 가운데 가장 큰 값을 적는다.
 - 어떤 점이든 그 높이보다 낮으면 그늘이다. 그래서 땅뿐 아니라 먼 집의 벽, 나무, 사람에게도 한 번 읽는 것으로 맞는다.
 
-| 칸 | 담는 것 |
+| 칸 | &numsp;&numsp;&numsp;&numsp;담&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 1 | 땅만 따진 그늘 높이(산그늘) |
 | 2 | 집과 나무까지 따진 그늘 높이 |
@@ -981,14 +981,14 @@
 
 ### 그리기 호출과 삼각형 줄이기
 
-| 한 프레임의 한도 | 그리기 호출 | 삼각형 |
+| 한&nbsp;프&NoBreak;레&NoBreak;임&NoBreak;의&nbsp;한&NoBreak;도 | 그&NoBreak;리&NoBreak;기&nbsp;호&NoBreak;출 | &numsp;삼&NoBreak;각&NoBreak;형&numsp;&numsp; |
 |---|---|---|
 | 헤드셋(눈마다) | 130회 | 200,000개 |
 | PC | 260회 | 600,000개 |
 
 자동 시험이 마을 한복판에 사람 여섯을 세워 두고 이 한도를 넘는지 잰다. 48명이 섬에 있는 분대전에서 장소 11곳을 여덟 방향으로 보며 잰 값은 아래와 같다.
 
-| 개발용 PC에서 잰 값 | PC 표(1920×1080) | 헤드셋 표(1280×720, 한 눈) |
+| 개&NoBreak;발&NoBreak;용&nbsp;PC&NoBreak;에&NoBreak;서&nbsp;잰&nbsp;값&numsp; | &numsp;PC&nbsp;표&NoBreak;(1920×1080)&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;표&NoBreak;(1280×720, 한&nbsp;눈&NoBreak;) |
 |---|---|---|
 | 그리기 호출, 평균 / 가장 많을 때 | 110회 / 183회 | 74회 / 117회 |
 | 삼각형, 평균 / 가장 많을 때 | 30만 / 50만 개 | 14만 / 22만 개 |
@@ -1019,7 +1019,7 @@
 
 ### 재는 창구
 
-| 이름 | 무엇을 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;을&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `G.perf` | 1초마다 장수, 평균과 가장 긴 시간, CPU 시간, 그리기 호출 수, 삼각형 수 |
 | `G.warmed`, `G.warmMs`, `G.warmDrawMs` | 셰이더 수와 단계별 시간 |

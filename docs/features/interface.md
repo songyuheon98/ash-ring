@@ -31,7 +31,7 @@
 동작의 이름, 처음 단추, 기기마다 하는 법은 모두 표 하나에 있다. 설정, 도움말, 처음 안내, 훈련 과정, 화면 안내가 같은 표를 읽는다.
 보조 단추는 바꿀 수 없고, 다른 동작이 그 단추를 쓰면 꺼진다. '배정 가능'은 처음에는 비어 있지만 설정에서 게임패드 단추를 줄 수 있다는 뜻이다. VR 칸은 오른손잡이, 단추 배치 '기본'일 때의 이름이다.
 
-| 묶음 | 동작 | 키보드·마우스 | 보조 | 게임패드 | 터치 | VR |
+| 묶음 | &numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마우&NoBreak;스 | &numsp;보&NoBreak;조&numsp; | &numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;터&NoBreak;치&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;VR&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|
 | 이동 | 앞으로 | W | ↑ | 왼쪽 스틱 | 화면 왼쪽 끌기 | 왼손 스틱 |
 | 이동 | 뒤로 | S | ↓ | 왼쪽 스틱 | 화면 왼쪽 끌기 | 왼손 스틱 |
@@ -84,7 +84,7 @@
 
 ### 누르는 방식
 
-| 방식 | 동작 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;방&NoBreak;식&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 누르고 있는 동안 | 이동, 달리기, 기울이기, 둘러보기, 발사, 조준(설정에서 전환식으로 바꿀 수 있다), 웅크리기(설정에서 전환식으로), 벽 오르기, 일으켜 세우기, 현황판 |
 | 누르고 있다가 놓으면 | 던지기 |
@@ -99,7 +99,7 @@
 
 ### 표에 없는 단추(화면마다 정해져 있다)
 
-| 때 | 단추와 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;단&NoBreak;추&NoBreak;와&nbsp;하&NoBreak;는&nbsp;일&numsp;&numsp; |
 |---|---|
 | 경기·연습 중 | Esc 또는 P 멈춤, 마우스 휠로 앞·뒤 무기(0.16초에 한 번) |
 | 대기실 첫 화면 | Enter 출격 |
@@ -172,7 +172,7 @@
 - 발사 단추를 누른 채 밀면 쏘면서 조준을 옮긴다.
 - 오른쪽 아래에 가로 4칸, 세로 4칸의 단추 격자가 있다. 발사가 2×2칸이다. 칸 하나는 3.1rem(휴대폰 2.9rem)이고 '단추 크기' 설정(80~130 %)을 따른다.
 
-| 때 | 단추 격자(한 줄씩) |
+| &numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;단&NoBreak;추&nbsp;격&NoBreak;자&NoBreak;(&NoBreak;한&numsp;&numsp; 줄&NoBreak;씩&NoBreak;) |
 |---|---|
 | 걸을 때 | 핑·배낭·지도·사용 / 투척·종류·장전·조준 / 치료·앉기·발사·발사 / 눕기·점프·발사·발사 |
 | 운전할 때 | 핑·배낭·지도·사용(차) / 자리·시점 / 치료·경적 / 손브레이크 |
@@ -196,7 +196,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 그래픽 (7)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 그림자 | 끔 / 선명 / 부드럽게 | 부드럽게 | 끄면 화면이 가장 가벼워진다 |
 | 화면 마무리 | 끔 / 가볍게 / 모두 | 모두 | 구석의 그늘, 빛 번짐, 햇살을 더한다. '가볍게'는 그늘 계산을 뺀다. 헤드셋에는 이 줄이 없다 |
@@ -208,7 +208,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 화면 표시 (6)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 글자와 표시 크기 | 85~140 %, 5 % 간격 | 100 % | 메뉴와 경기 화면의 글자, 지도, 체력 표시가 함께 커진다. 손을 떼면 바뀐다 |
 | 글자 배경 진하기 | 85~135 %, 5 % 간격 | 100 % | 글자 뒤 판의 진하기. 아래에 눈밭, 한낮, 밤의 미리 보기가 있다 |
@@ -219,7 +219,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 조준 (7)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 마우스 감도 | 0.2~3배, 0.05 간격 | 1배 | 시선이 도는 빠르기 |
 | 조준할 때 감도 | 0.2~2배, 0.05 간격 | 1배 | 겨눈 동안 곱한다 |
@@ -231,7 +231,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 키보드·마우스 (2 + 단추 배치)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;처&NoBreak;음&nbsp;값&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 웅크리기 방식 | 누르는 동안 / 눌러서 전환 | 누르는 동안 | 누르고 있지 않아도 앉아 있게 할 수 있다 |
 | 조준 방식 | 누르는 동안 / 눌러서 전환 | 누르는 동안 | 누르고 있지 않아도 겨누고 있게 할 수 있다 |
@@ -239,7 +239,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 게임패드 (2 + 단추 배치)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;처&NoBreak;음&nbsp;값&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 시선 빠르기 | 0.3~3배, 0.05 간격 | 1배 | 오른쪽 스틱으로 도는 빠르기 |
 | 위아래 뒤집기 | 켬 / 끔 | 끔 | 스틱을 밀면 아래를 본다 |
@@ -247,14 +247,14 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 터치 (2 + 화면 단추 목록)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 시선 빠르기 | 0.3~3배, 0.05 간격 | 1배 | 화면 오른쪽을 끌 때 도는 빠르기 |
 | 단추 크기 | 80~130 %, 5 % 간격 | 100 % | 오른쪽 아래 단추들의 크기 |
 
 ### 소리 (8)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 전체 소리 | 0~100 %, 5 % 간격 | 80 % | 아래 소리를 모두 함께 키우고 줄인다 |
 | 효과음 | 0~100 %, 5 % 간격 | 100 % | 총성, 발소리, 폭발, 탈것 |
@@ -267,7 +267,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 경기와 안내 (2 + 단추 1)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 상대 봇의 세기 | 쉬움 / 보통 / 어려움 | 보통 | 조준이 정확한 정도와 반응 빠르기. 여럿이 할 때는 방을 만든 사람의 설정을 따른다 |
 | 처음 안내 | 켬 / 끔 | 켬 | 처음 겪는 순간에 나오는 안내 16가지 |
@@ -275,7 +275,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### VR (19)
 
-| 설정 | 고를 수 있는 값 | 처음 값 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 회전 | 30°씩 / 45°씩 / 90°씩 / 부드럽게 | 30°씩 | 오른손 스틱으로 도는 방식 |
 | 이동 중 시야 가림 | 끔 / 약하게 / 보통 / 세게 | 보통 | 움직이는 동안 가장자리를 어둡게 한다 |
@@ -299,7 +299,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 어느 기기에서 듣는 설정인가
 
-| 듣는 곳 | 설정 |
+| &numsp;&numsp;&numsp;&numsp;듣&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 모든 기기 | 그림자, 적 윤곽 강조, 적 윤곽 색, 번쩍임 줄이기 둘, 색 구분 보정, 소리 여덟 가지, 상대 봇의 세기, 처음 안내 |
 | 모니터와 휴대폰 화면(VR 밖) | 화면 마무리, 시야각, 화면 흔들림, 글자와 표시 크기, 글자 배경 진하기, 고대비 화면, 쓰지 않는 표시 흐리게, 조준점의 모양·크기·굵기·색 |
@@ -311,7 +311,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### VR 메뉴에 나오는 설정(다섯 갈래 30줄)
 
-| 갈래 | 줄 |
+| &numsp;갈&NoBreak;래&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;줄&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 편안함 | 돌기, 움직일 때 시야 가림, 앉아서 하기, 웅크리기, 키 맞추기(단추), 눈높이 더하기 |
 | 조작 | 총 드는 손, 재장전, 어깨 받침, 단추 배치, 줄타기, 걷는 방향, 팔 흔들어 달리기, 총의 조준선 |
@@ -369,7 +369,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 명중 표시와 처치
 
-| 맞힌 결과 | 모양 | 남는 시간 |
+| 맞&NoBreak;힌&nbsp;결&NoBreak;과 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;양&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 남&NoBreak;는&nbsp;시&NoBreak;간 |
 |---|---|---|
 | 팔다리 | 바깥쪽의 짧은 네 획 | 170 ms |
 | 몸 | 가위표 | 200 ms |
@@ -410,7 +410,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 무엇이 언제 숨는가
 
-| 때 | 숨거나 흐려지는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;숨&NoBreak;거&NoBreak;나&nbsp;흐&NoBreak;려&NoBreak;지&NoBreak;는&numsp; 것 |
 |---|---|
 | 배낭을 열었을 때 | 위·아래 판, 아래 더미, 가까운 물자, 터치 단추 |
 | 돌림판이 떴을 때 | 가까운 물자, 아래 더미. 작은 화면에서는 무기, 위 더미, 구역도 |
@@ -448,7 +448,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 고르는 법: 마우스를 움직인 방향, 숫자 1~9, 휠, 게임패드 오른쪽 스틱, 터치로 밀기, 터치로 칸 누르기. 가운데에서 떼면 취소다. 고르는 동안 시야는 멈춘다.
 - 칸마다 그림, 이름, 개수가 있고 고른 칸의 풀이가 가운데에 나온다. 쓸 수 없는 칸은 점선 테에 흐리게 나오고 '가진 것이 없다' 또는 '지금은 쓸 수 없다'고 적는다. 고른 칸은 밝아지고 바깥에 세모가 붙는다.
 
-| 돌림판 | 칸과 풀이 |
+| &numsp;&numsp;&numsp;돌&NoBreak;림&NoBreak;판&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;칸&NoBreak;과&nbsp;풀&NoBreak;이&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 회복 | 구급상자(체력 100까지 · 4.0초), 붕대(체력 +15, 75까지 · 1.7초), 회복 물약(활력 +45 · 2.2초) |
 | 투척 | 수류탄(터지면 둘레를 다치게 한다), 연막탄(짙은 연기로 가린다), 섬광탄(본 사람의 눈을 멀게 한다), 화염병(바닥을 태워 길을 막는다) |
@@ -476,7 +476,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 화면 가득 펼쳐진다. 섬 전체에서 1 m가 10픽셀이 되는 확대까지 끊김 없이 확대한다. 닫았다 다시 열면 마지막 확대 그대로다.
 - 지도를 펴도 멈추지 않는다. 마우스는 잠긴 채 십자 커서로 바뀌고, 걷기와 달리기는 계속할 수 있다. 아래의 체력과 탄약 줄도 남는다.
 
-| 손놀림 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;손&NoBreak;놀&NoBreak;림&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 휠, + −, 확대·축소 단추 | 커서 아래의 땅이 그 자리에 남도록 확대한다. 내 화살표 위에서 굴리면 계속 나를 따라간다 |
 | 끌기 | 옮기기. 놓으면 조금 미끄러진다. 섬에서 너무 멀리 벗어나지 않는다 |
@@ -497,7 +497,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 지도에 그려지는 것(겹친 차례대로)
 
-| 층 | 그림 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;층&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;그&NoBreak;림&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 섬 그림 | 땅의 색과 그늘, 등고선, 나무, 길, 건물([지도 그림에 담긴 것](#지도-그림에-담긴-것)) |
 | 200 m 칸 | 세로 줄 A~L, 가로 줄 1~12. 확대하면 100 m, 50 m 줄이 더해지고 칸 이름이 가장자리에 붙는다 |
@@ -550,14 +550,14 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 게임을 멈추지 않고 화면 위에 열린다. 근처, 배낭, 장비의 세 구역이다. 걷기, 재장전, 무기 바꾸기, 치료 단추는 그대로 듣는다.
 - 무게는 없다. 물건마다 개수 한도가 있고 막대로 보인다(열둘까지는 칸으로 나뉜 막대).
 
-| 물건 | 한도 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;물&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp; |
 |---|---|
 | 구급상자 / 붕대 / 회복 물약 | 5 / 10 / 5 |
 | 수류탄 / 연막탄 / 섬광탄 / 화염병 | 4 / 3 / 3 / 2 |
 | 남는 부품 | 6 |
 | 연료통 / 방탄 수선 꾸러미 / 소리 미끼 | 2 / 3 / 3 |
 
-| 구역 | 있는 것 | 할 수 있는 일 |
+| &numsp;&numsp;&numsp;구&NoBreak;역&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;있&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;할&nbsp;수&nbsp;있&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 근처(3 m 안) | 물건 이름, 거리, 줍지 않은 까닭 | 줍기, 바꾸기(무엇 대신인지 적힌다) |
 | 배낭 | 탄약(지금 쓰는 탄 표시), 회복, 투척, 도구와 열쇠, 남는 부품 | 쓰기·멈추기, 던질 것 고르기, 달기, 버리기 |
@@ -610,7 +610,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 진행 막대는 지난번에 불러오는 데 걸린 시간에 맞춰 찬다. 첫 방문은 6초로 어림하고, 저장된 값은 0.5초를 넘을 때만 쓰며 40초에서 자른다.
 - 요령 10가지 가운데 4가지를 아무 데서나 시작해 차례로 보여 준다. 하나에 5초씩, 20초에 한 바퀴 돈다.
 
-| 번호 | 불러오는 동안 나오는 요령 |
+| 번&NoBreak;호 | &numsp;불&NoBreak;러&NoBreak;오&NoBreak;는&nbsp;동&NoBreak;안&numsp;&numsp; 나&NoBreak;오&NoBreak;는&nbsp;요&NoBreak;령 |
 |---|---|
 | 1 | 지도에서 점선 원이 다음 안전 구역이다. 폭풍이 움직이기 전에 미리 들어간다 |
 | 2 | 달리면 발소리가 멀리 간다. 집 가까이에서는 걷는다 |
@@ -659,7 +659,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 - 아홉 장, 카드 29장이다. 카드마다 그림(25가지를 코드로 그린다), 제목, 글이 있다.
 
-| 장 | 카드 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;장&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;카&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 첫 판 | 내릴 곳을 고른다, 물자를 줍는다, 원 안으로 옮긴다, 마지막까지 남는다 |
 | 움직이기 | 걷기와 달리기, 몸 낮추기, 넘고 오르기, 추진 배낭과 활강, 줄 타기, 차 |
@@ -682,7 +682,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 처음 겪는 순간에 카드 한 장이 뜬다. 16가지다.
 
-| 순서 | 제목 | 언제 | 사라지는 때(해냈을 때) |
+| 순&NoBreak;서 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;제&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;사&NoBreak;라&NoBreak;지&NoBreak;는&nbsp;때&NoBreak;(&NoBreak;해&NoBreak;냈&NoBreak;을&numsp; 때&NoBreak;) |
 |---|---|---|---|
 | 1 | 기절했습니다 | 기절했을 때 | 9초가 지나면 |
 | 2 | 내려가는 중입니다 | 강하하거나 활강할 때 | 땅에 내리면 |
@@ -716,7 +716,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 원칙
 
-| 원칙 | 게임에서 지키는 방법 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;원&NoBreak;칙&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;게&NoBreak;임&NoBreak;에&NoBreak;서&nbsp;지&NoBreak;키&NoBreak;는&numsp; 방&NoBreak;법 |
 |---|---|
 | 뜻을 색만으로 나타내지 않는다 | 색은 모양, 글자, 무늬, 자리와 늘 함께 쓴다. [파일 지도](../structure.md)에 지켜야 할 규칙으로 적혀 있다 |
 | 적록을 가르는 데 기대지 않는다 | 기본 색이 파랑과 노랑 계열이고 밝기 차이가 크다. 좋음과 나쁨은 ▲▼, 위험은 빗금이나 세모로 나눈다 |
@@ -728,7 +728,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 색 말고 무엇으로 나누는가
 
-| 뜻 | 색 말고 쓰는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;색&nbsp;말&NoBreak;고&nbsp;쓰&NoBreak;는&nbsp;것&numsp; |
 |---|---|
 | 분대 네 사람 | 핀의 모양(원, 네모, 육각형, 방패)과 번호 |
 | 이리로 / 적 / 물자 / 도움 | 마름모 / 느낌표가 든 세모 / 상자 / 십자 |
@@ -746,7 +746,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 접근성에 쓰이는 설정
 
-| 갈래 | 설정 |
+| &numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 보기 | 색 구분 보정(처음부터 켜져 있다), 고대비 화면, 글자와 표시 크기 85~140 %, 글자 배경 진하기, 적 윤곽의 세기와 색 5가지, 조준점의 모양·크기·굵기·색, 시야각 |
 | 빛과 움직임 | 화면 흔들림 0~100 %, 번쩍임 줄이기(폭발), 번쩍임 줄이기(천둥), 화면 마무리 끄기 |
@@ -771,7 +771,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 들리는 소리의 방향과 종류를 화면 가운데 둘레에 그림으로 보여 준다. 소리를 듣기 어렵거나 소리를 끄고 하는 경우를 위한 것이다.
 - 소리 엔진이 '이 소리가 귀에 이만큼 들린다'고 알려 줄 때만 그린다. 벽, 거리, 날씨에 묻혀 들리지 않는 소리는 나오지 않는다. 켜도 귀로 들을 수 없는 것을 알게 되지는 않는다.
 
-| 종류 | 그림 | 남는 시간 |
+| &numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp; | &numsp;&numsp;그&NoBreak;림&numsp;&numsp; | 남&NoBreak;는&nbsp;시&NoBreak;간 |
 |---|---|---|
 | 발소리 | 발자국 | 1.2초 |
 | 총소리 | 겨눔 표시 | 1.5초 |
@@ -942,7 +942,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 주소 끝의 `#` 뒤에 적으면 게임이 읽는다.
 
-| 붙이는 말 | 하는 일 | 되는 곳 |
+| &numsp;&numsp;&numsp;&numsp;붙&NoBreak;이&NoBreak;는&nbsp;말&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;되&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `#mute` | 소리를 내지 않는다. 설정, 전적, 지도 고르기, 불러온 시간을 저장하지 않는다. 대문자와 소문자를 가리지 않는다 | 어디서나 |
 | `#r=방 번호` | 그 번호의 방으로 바로 들어간다. 번호는 글자와 숫자 4~8자다. 방을 만들거나 들어가면 주소에 저절로 붙는다. 저절로 만드는 번호는 헷갈리는 I, O, 0, 1을 뺀 네 글자다 | 어디서나 |

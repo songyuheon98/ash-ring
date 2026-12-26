@@ -11,7 +11,7 @@
 
 뼈의 번호(`RIG.B`):
 
-| 번호 | 뼈 | 번호 | 뼈 |
+| &numsp;번&NoBreak;호&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뼈&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;번&NoBreak;호&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뼈&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 0~4 | 골반, 배, 가슴, 목, 머리 | 23~26 | 무릎, 정강이 |
 | 5~10 | 빗장뼈, 위팔, 위팔 비틀림 | 27~30 | 발, 발가락 |
@@ -26,7 +26,7 @@
 
 ## 2. 겉모습 (`G.PP`)
 
-| 함수 | 돌려주는 것 | 파일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;함&NoBreak;수&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;돌&NoBreak;려&NoBreak;주&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `PP.body(look, q)` | 옷 한 덩어리 + 손 한 덩어리, `hand(p, i, 모양)` | `ppbody*.js`, `pptop*.js`, `pplow*.js`, `pphand.js` |
 | `PP.head(look, q)` | 얼굴, 눈, 머리카락과 모자, `helm`, `life` | `pfrhead.js`와 `pf*.js` |
@@ -43,7 +43,7 @@
 
 `look`은 값의 묶음이다. 고를 수 있는 값은 `G.LOOKS`, 이름은 `G.LOOK_COLORS`(`profile.js`, `looks.js`)에 있다.
 
-| 칸 | 뜻 | 칸 | 뜻 |
+| &numsp;&numsp;칸&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;칸&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | `jacket` | 웃옷 색 | `outfit` | 웃옷 30가지 |
 | `helm` | 헬멧·모자·신발 색 | `bottom` | 하의 14가지 |
@@ -58,7 +58,7 @@
 
 ## 4. 세 벌의 겉모습과 바뀌는 때
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 0번 벌 | 14 m 안, 가까운 여덟까지. `q` 0 | 20 m 안, 가까운 일곱까지. `PP.mid` + 줄인 머리 |
 | 1번 벌 | 110 m 안, 스물넷까지. `q` 1 | 3.2 m 안의 가까운 둘(셋째·넷째는 2 m 안). `q` 1 |
@@ -84,7 +84,7 @@
 
 게임이 프레임마다 넘기는 값이다. 없는 칸은 하지 않는 것으로 본다.
 
-| 갈래 | 칸 |
+| &numsp;갈&NoBreak;래&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;칸&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 무기 | `weapon` `weapon2` `aim` `pitch` `reloadT` `reloadMax` `meleeT` `low` `hold` `idle` |
 | 자세 | `crouch` `prone` `down` `sit` `lean` `neckY` |
@@ -122,7 +122,7 @@
 
 `G.randomLook`으로 뽑은 여덟 사람을 재면 이렇다(삼각형 / 그리기 횟수).
 
-| | 자세한 벌 | 줄인 벌 | 먼 벌 | `PP.mid` |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;자&NoBreak;세&NoBreak;한&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;줄&NoBreak;인&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;먼&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | `PP.mid` |
 |---|---|---|---|---|
 | 몸 | 13,900~18,100 / 2 | 5,200~6,800 / 2 | 1,150~1,300 / 1(머리까지) | 5,100~5,900 / 1 |
 | 머리와 머리카락 | 12,600~18,000 / 4~5 | 4,600~5,900 / 3~5 | | |

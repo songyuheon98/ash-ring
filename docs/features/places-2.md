@@ -30,7 +30,7 @@
 - **물자 등급**: 큰 지도에 마름모 셋으로 나오고, 찬 마름모의 수가 등급이다. 1은 적음, 2는 보통, 3은 많음이다. 장소의 등급과 따로, 물자 자리 하나하나에도 등급(1 보통, 2 좋음, 3 아주 좋음)이 있어서 높은 곳이나 숨은 곳에 더 좋은 물자가 놓인다.
 - **닿는 길**: 너비 6 m 큰길은 차가 다니는 자갈길이고, 너비 2.6 m 오솔길은 풀이 벗겨진 흙길이다. 열여덟 곳 가운데 열네 곳에 큰길이 닿는다.
 
-| 장소 | 지도 칸 | 한가운데에서 | 터 반지름 | 터 높이 | 물자 등급 | 닿는 길 | 짓는 파일 |
+| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | 지&NoBreak;도 칸 | &numsp;&numsp;&numsp;한&NoBreak;가&NoBreak;운&NoBreak;데&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp; | 터 반&NoBreak;지&NoBreak;름 | 터&nbsp;높&NoBreak;이 | &numsp;물&NoBreak;자&numsp;&numsp; 등&NoBreak;급 | &numsp;&numsp;닿&NoBreak;는&nbsp;길&numsp;&numsp; | &numsp;짓&NoBreak;는&nbsp;파&NoBreak;일&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 언덕 아파트 | G5 | 동 115 m, 북 235 m | 38 m | 12.3 m | 2 (보통) | 큰길, 오솔길 | [places12.js](../../js/places12.js) |
 | 송신탑 | H4 | 동 262 m, 북 520 m | 16 m | 49.9 m | 2 (보통) | 큰길 | [places12b.js](../../js/places12b.js) |
@@ -53,7 +53,7 @@
 
 장소마다 짓는 것의 수다. 가장 높은 물자 자리의 높이는 장소의 터에서 쟀다. 건물은 층이나 방이 있는 집과 넓은 홑채를 센 것이다. 냉각탑, 가마, 온실, 헛간처럼 손으로 지은 것은 장소별 설명에 따로 적었다.
 
-| 장소 | 건물 | 방 | 집 안 계단 | 물자 자리 | 보통 / 좋음 / 아주 좋음 | 차 자리 | 가장 높은 물자 자리 | 충돌 상자 |
+| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | &numsp;방&numsp; | 집 안 계&NoBreak;단 | 물&NoBreak;자 자&NoBreak;리 | 보&NoBreak;통&nbsp;/&nbsp;좋&NoBreak;음&nbsp;/&numsp; 아&NoBreak;주&nbsp;좋&NoBreak;음 | 차 자&NoBreak;리 | &numsp;가&NoBreak;장&numsp; 높&NoBreak;은 물&NoBreak;자 자&NoBreak;리 | &numsp;충&NoBreak;돌&numsp; 상&NoBreak;자 |
 |---|---|---|---|---|---|---|---|---|
 | 언덕 아파트 | 7 | 43 | 17 | 32 | 23 / 5 / 4 | 2 | 12.0 m | 1,213 |
 | 송신탑 | 2 | 4 | 2 | 23 | 13 / 6 / 4 | 2 | 19.6 m | 349 |
@@ -457,7 +457,7 @@
 
 이름 붙은 장소 사이의 들판에 작은 자리 82곳이 있다. 가장 가까운 장소의 가장자리에서 90 m 넘게 떨어진 빈 땅을 재어 골랐다. 종류는 32가지다. 같은 종류라도 놓을 때마다 배치·방향·딸린 물건이 달라진다.
 
-| 종류 | 수 | 무엇이 있는가 | 지도 칸 |
+| &numsp;&numsp;&numsp;&numsp;종&NoBreak;류&numsp;&numsp;&numsp;&numsp; | 수 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;이&nbsp;있&NoBreak;는&NoBreak;가&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;지&NoBreak;도&nbsp;칸&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 외딴 농가 | 8 | 살림집(1층 9.2×6.4 m 또는 2층 8.4×6.4 m), 헛간, 돌담 마당. 마당은 네 모양: 경운기와 빨랫줄 / 짚단 / 저장통과 우리 / 저장통과 비닐 온실과 버려진 차 | E9 G7 K7 H3 D6 H8 G9 G6 |
 | 주유소 | 1 | '해오름 주유소', 주유기 넷, 기름 값판, 옥상 계단이 있는 매점 9.6×5.6 m | E7 |
@@ -520,7 +520,7 @@
 
 건물은 미리 만든 모형이 아니라 함수 호출이다. `G.bld`에 너비·깊이·층수·지붕·문과 창의 자리를 적으면 벽, 바닥, 계단, 지붕, 방, 충돌 상자, 물자 자리까지 한 번에 만든다. 켜 놓은 게임에서 세면 건물 246채, 방 435칸, 계단 239곳, 옛집 14채다.
 
-| 부분 | 만드는 것 | 기본 치수 |
+| &numsp;&numsp;부&NoBreak;분&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;만&NoBreak;드&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;기&NoBreak;본&nbsp;치&NoBreak;수&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 바깥벽 | 창과 문 자리를 정말로 비운 벽. 토막마다 충돌 상자가 하나씩 붙는다 | 두께 0.26 m, 층 높이 3 m |
 | 바닥 | 층마다 바닥판과 천장. 계단 자리는 구멍으로 비운다 | 두께 0.22 m |
@@ -570,7 +570,7 @@
 
 방 435칸에 가구를 코드로 들인다. 쓰임새마다 차림이 다르고, 같은 쓰임새라도 방의 자리에서 나온 난수로 배치가 달라진다. 모든 기기에서 같은 방이 나온다.
 
-| 쓰임새 | 벽과 바닥 | 들이는 것 | 넓은 방(52 m² 넘음)에 더하는 것 |
+| &numsp;&numsp;&numsp;쓰&NoBreak;임&NoBreak;새&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;벽&NoBreak;과&nbsp;바&NoBreak;닥&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;들&NoBreak;이&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 넓&NoBreak;은&nbsp;방&NoBreak;(52&nbsp;m² &numsp;넘&NoBreak;음&NoBreak;)&NoBreak;에&nbsp;더&NoBreak;하&NoBreak;는&nbsp;것&numsp;&numsp; |
 |---|---|---|---|
 | 살림집 `home` | 벽지, 마루 | 1층 부엌(조리대, 냉장고, 식탁과 걸상), 소파·TV·깔개. 위층은 어른 방, 아이들 방(이층 침대, 지구본, 섬 지도), 온돌방(요, 병풍, 자개장, 방석) 가운데 하나 | 칸막이벽 하나에서 셋 |
 | 사무실 `office` | 회벽, 체크 바닥 | 책상 하나에서 일곱, 흰 칠판, 서류장, 복사기, 정수기, 회의 탁자 | 기둥, 책상 섬 |
@@ -602,7 +602,7 @@
 
 문이 달린 자리는 618곳이다(문짝이 떨어져 나간 자리 포함). 문은 여닫이, 두 짝 여닫이, 셔터 세 가지다. 바깥문은 열다섯에 둘쯤 문짝이 없거나 열린 채 굳어 있고, 방문은 절반쯤만 달려 있다. 판을 시작하면 달린 문은 모두 닫혀 있으므로, 열린 문은 누가 다녀갔다는 표시다.
 
-| 문짝 | 버티는 정도(HP) | 주로 달리는 곳 |
+| &numsp;&numsp;문&NoBreak;짝&numsp;&numsp; | &numsp;&numsp;버&NoBreak;티&NoBreak;는&nbsp;정&NoBreak;도&NoBreak;(HP)&numsp;&numsp; | &numsp;&numsp;&numsp;주&NoBreak;로&nbsp;달&NoBreak;리&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp; |
 |---|---|---|
 | 판문 | 130 | 살림집, 여관, 방문 |
 | 널문 | 110 | 농가, 빈 집, 옛집, 창고 일부 |
@@ -664,7 +664,7 @@
 
 상자, 나무통, 기름통, 독, 의자, 울타리, 좌판이 부서지고, 밀려나고, 구른다. 스물네 가지이고, 섬 전체에 2천 개가 넘는다(판 158에서 2,145개). 집 둘레, 마당, 야영지, 길가에 놓인다. 몸을 잠깐 가려 주지만 오래 버티지 못한다.
 
-| 물건 | 크기 (m) | 무게 (kg) | HP | 몸이 걸림 | 깨지면 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;물&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;크&NoBreak;기&nbsp;(m)&numsp;&numsp;&numsp;&numsp;&numsp; | 무&NoBreak;게&nbsp;(kg) | HP&numsp; | &numsp;&numsp;&numsp;몸&NoBreak;이&nbsp;걸&NoBreak;림&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;깨&NoBreak;지&NoBreak;면&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 작은 나무 상자 | 0.62×0.58×0.62 | 13 | 48 | 예 | 널 조각. 14 %에 물건 |
 | 나무 상자 | 0.96×0.86×0.96 | 34 | 92 | 예 | 널 조각. 24 %에 물건 |

@@ -4,7 +4,7 @@
 
 ## 무엇이 들어 있나 (기능 명세)
 
-| 문서 | 다루는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;서&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;다&NoBreak;루&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | [전투](features/combat.md) | 총, 탄도, 관통, 부위별 피해, 반동과 조준, 부착물, 던지는 것, 치료, 배낭과 물자 |
 | [판의 규칙과 움직임](features/match.md) | 경기 방식, 폭풍, 비행선과 활강, 몸놀림, 탈것, 분대, 보급과 금고, 승리와 관전 |
@@ -19,7 +19,7 @@
 
 ## 어떻게 만들었나
 
-| 문서 | 다루는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;문&NoBreak;서&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;다&NoBreak;루&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | [개발 이력](history.md) | 판 1부터 162까지 더하고 바꾸고 고친 것, 버린 것과 까닭, 앞뒤로 잰 값 |
 | [문제 해결 모음](problem-solving.md) | 어려웠던 문제를 문제·해결·결과로 적은 사례 |

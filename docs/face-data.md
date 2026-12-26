@@ -31,7 +31,7 @@
 
 `G.PFR.MESH = { nv, n0, es, eye, t, z }`. 점은 4,352개(`nv`)이고, 4,335번(`n0`)부터는 뒤통수 솔기에서 한 번 더 적은 점이다. `t`는 `이름: [꼴, 시작 바이트, 개수]`이고 풀린 크기는 346,556바이트다.
 
-| 이름 | 꼴 | 뜻 |
+| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | &numsp;&numsp;꼴&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | `i0` | d16 | 자세한 머리의 삼각형 7,676개. d16은 앞 값과의 차이이고 65,536으로 나눈 나머지로 더해 간다 |
 | `i1` | d16 | 줄인 머리의 삼각형 3,100개. 번호는 `sub` 안의 차례다 |
@@ -58,7 +58,7 @@
 
 읽는 코드는 `pfrhead.js`다. 게임에서는 그림이 두 장이 된다. `C`는 살빛과 윤기(RGBA, sRGB), `N`은 높이에서 셈한 기울기와 높이(RGBA)다. 한 사람의 크기는 `변² × 8 × 4/3`바이트로, 1024는 10.7 MB, 512는 2.7 MB, 256은 0.7 MB다.
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 모두가 늘 갖는 작은 그림 | 128² | 64² |
 | 가까운 사람 | 9 m 안 넷까지 1024², 24 m 안 다섯까지 512² | 7 m 안 셋까지 512² |
@@ -73,7 +73,7 @@
 
 표정은 뼈 38의 행렬에서 쓰지 않는 칸에 적어 셰이더로 보낸다. 칸 k는 `boneMatrices[38 * 16 + k]`이다. 행렬의 대각선 칸에는 1을 더해 적는다.
 
-| 칸 | 값 | 칸 | 값 |
+| &numsp;칸&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;칸&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;값&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 0 | 1 + 입술 다물기 | 9 | 눈 감기 0..1 |
 | 1 | 헬멧 단계 0..3 | 10 | 1 + 두 눈이 감기는 차이 |

@@ -4,17 +4,17 @@
 
 ![비행선 갑판의 분대](docs/title.jpg)
 
-| | |
-|---|---|
-| **장르** | 1인칭 배틀로얄. 개인전·2인조·분대전·번개전·재기전과 훈련장 |
-| **기기** | PC의 크롬·엣지, Meta Quest 3·3S의 브라우저(WebXR) |
-| **기술** | JavaScript, WebGL(three.js r149 위에 직접 쓴 셰이더), WebXR, Web Audio, WebSocket, Python 표준 라이브러리 |
-| **코드** | 게임 코드 파일 304개, 빈 줄을 빼고 약 6만 6천 줄. 그 밖에 얼굴·머리카락·옷 주름의 자료 파일 63개 |
-| **섬** | 동서와 남북이 약 1.9 km인 본섬에 걸어서 건너는 작은 섬 셋. 땅 넓이는 모두 2.4 km², 가장 높은 곳 108 m. 이름 붙은 장소 44곳, 들어가 볼 수 있는 건물 246채, 방 435칸, 길 14 km, 나무 10,429그루 |
-| **한 판** | 사람과 봇을 합쳐 48명(번개전은 24명). 혼자 켜도 봇이 빈자리를 채운다 |
-| **여럿이** | 직접 만든 WebSocket 중계 서버. 방 코드로 모여 같은 판을 한다 |
-| **시험** | 창 없는 크롬으로 게임을 열어 보는 자동 시험 7가지, 헤드셋 에뮬레이터로 하는 VR 시험, 화면 여러 개를 붙이는 접속 시험 |
-| **문서** | [기능 문서 10편](docs/README.md) · 판 1부터 162까지의 [개발 이력](docs/history.md) · [문제 해결 모음](docs/problem-solving.md) · [파일 지도](docs/structure.md) |
+<table>
+<tr><td nowrap><b>장르</b></td><td>1인칭 배틀로얄. 개인전·2인조·분대전·번개전·재기전과 훈련장</td></tr>
+<tr><td nowrap><b>기기</b></td><td>PC의 크롬·엣지, Meta Quest 3·3S의 브라우저(WebXR)</td></tr>
+<tr><td nowrap><b>기술</b></td><td>JavaScript, WebGL(three.js r149 위에 직접 쓴 셰이더), WebXR, Web Audio, WebSocket, Python 표준 라이브러리</td></tr>
+<tr><td nowrap><b>코드</b></td><td>게임 코드 파일 304개, 빈 줄을 빼고 약 6만 6천 줄. 그 밖에 얼굴·머리카락·옷 주름의 자료 파일 63개</td></tr>
+<tr><td nowrap><b>섬</b></td><td>동서와 남북이 약 1.9 km인 본섬에 걸어서 건너는 작은 섬 셋. 땅 넓이는 모두 2.4 km², 가장 높은 곳 108 m. 이름 붙은 장소 44곳, 들어가 볼 수 있는 건물 246채, 방 435칸, 길 14 km, 나무 10,429그루</td></tr>
+<tr><td nowrap><b>한 판</b></td><td>사람과 봇을 합쳐 48명(번개전은 24명). 혼자 켜도 봇이 빈자리를 채운다</td></tr>
+<tr><td nowrap><b>여럿이</b></td><td>직접 만든 WebSocket 중계 서버. 방 코드로 모여 같은 판을 한다</td></tr>
+<tr><td nowrap><b>시험</b></td><td>창 없는 크롬으로 게임을 열어 보는 자동 시험 7가지, 헤드셋 에뮬레이터로 하는 VR 시험, 화면 여러 개를 붙이는 접속 시험</td></tr>
+<tr><td nowrap><b>문서</b></td><td><a href="docs/README.md">기능 문서 10편</a> · 판 1부터 162까지의 <a href="docs/history.md">개발 이력</a> · <a href="docs/problem-solving.md">문제 해결 모음</a> · <a href="docs/structure.md">파일 지도</a></td></tr>
+</table>
 
 <table>
 <tr>
@@ -57,7 +57,7 @@
 
 ### 숫자로 보는 결과
 
-| 무엇 | 전 | 뒤 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;전&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 헤드셋 한 눈의 그리기 호출(장소 44곳에서 가장 무거운 방향의 평균) | 141회 | **60회** |
 | 판이 시작되는 순간의 멈춤 | 172~226 ms | **13~16 ms** |
@@ -72,7 +72,7 @@
 
 ### 처음에 세운 조건
 
-| 조건 | 그래서 한 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;건&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;그&NoBreak;래&NoBreak;서&nbsp;한&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | **설치하지 않는다.** 주소를 여는 것만으로 시작한다 | 게임 엔진 없이 브라우저의 WebGL·WebXR·Web Audio만 쓴다. 바깥 라이브러리는 three.js 하나다 |
 | **묶는 과정이 없다.** 파일을 고치면 바로 보인다 | 모듈과 번들러를 쓰지 않고, 평범한 스크립트 파일 수백 개가 `window.G` 하나를 함께 쓴다 |
@@ -84,7 +84,7 @@
 
 ### 다룬 기술 영역
 
-| 영역 | 이 프로젝트에서 한 일 | 자세히 |
+| &numsp;&numsp;&numsp;&numsp;영&NoBreak;역&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;이&nbsp;프&NoBreak;로&NoBreak;젝&NoBreak;트&NoBreak;에&NoBreak;서&nbsp;한&nbsp;일&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;자&NoBreak;세&NoBreak;히&numsp;&numsp;&numsp; |
 |---|---|---|
 | 실시간 그래픽 | 지형 조각과 거리별 촘촘함, 물결과 물낯 비침, 높이를 아는 안개, 해 그림자와 먼 그림자 지도, 방 안 빛, 화면 마무리(구석 그늘·빛 번짐·햇살), 인스턴싱과 거리별 모습 | [섬과 그림](docs/features/nature.md) |
 | 절차적 생성 | 섬의 높이 함수, 길과 강, 건물 짓기 연장, 방마다 가구 들이기, 캔버스로 그린 재질 무늬와 간판 | [장소 1](docs/features/places-1.md) · [장소 2](docs/features/places-2.md) |
@@ -337,7 +337,7 @@ python -X utf8 dev/serve.py
 
 ### 잘 안 될 때
 
-| 겪는 일 | 해 볼 것 |
+| &numsp;&numsp;&numsp;&numsp;겪&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;해&nbsp;볼&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 화면이 불러오는 중에 오래 머문다 | 처음에는 셰이더를 만드느라 30초 가까이 걸릴 수 있다. 1분이 넘으면 인터넷(three.js를 받는다)과 개발자 도구의 콘솔을 본다 |
 | 움직임이 뚝뚝 끊긴다 | 설정의 '그래픽'에서 그림자를 끄고 화면 마무리를 '가볍게'나 '끔'으로 바꾼다. 크롬의 하드웨어 가속이 켜져 있는지도 본다 |
@@ -374,7 +374,7 @@ flowchart TB
 4. **물자.** 권총 한 자루와 손도끼로 시작한다. 물자가 놓일 수 있는 자리 1,465곳 가운데 1,143곳에 총, 부착물, 방탄 장비, 치료 물품, 던지는 것이 무리 지어 놓인다. 비행선 길에서 먼 자리, 사람이 많이 내리는 자리, 높은 자리일수록 좋은 것이 나온다.
 5. **폭풍.** 안전 구역은 여덟 번 줄어들고, 바깥에 있으면 다친다. 단계가 오를수록 더 아프다. 다음 구역은 걸어 다닐 땅이 넉넉한 곳에서 고른다.
 
-   | 단계 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+   | &numsp;&numsp;&numsp;&numsp;&numsp;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;1&numsp;&numsp; | &numsp;2&numsp; | &numsp;3&numsp; | &numsp;4&numsp; | 5&numsp; | 6&numsp; | 7&numsp; | 8&numsp; |
    |---|---|---|---|---|---|---|---|---|
    | 기다리는 시간(초) | 150 | 90 | 70 | 50 | 40 | 30 | 22 | 15 |
    | 줄어드는 시간(초) | 110 | 80 | 60 | 45 | 35 | 28 | 22 | 18 |
@@ -397,7 +397,7 @@ flowchart TB
 
 ![사륜차, 오토바이, 짐 트럭, 모래 버기](docs/img/cars.jpg)
 
-| 방식 | 참가자 | 한 편 | 폭풍 | 물자 | 쓰러진 뒤 |
+| &numsp;방&NoBreak;식&numsp; | 참&NoBreak;가&NoBreak;자 | 한&nbsp;편 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;폭&NoBreak;풍&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;물&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;쓰&NoBreak;러&NoBreak;진&nbsp;뒤&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 개인전 | 48 | 1 | 8단계 | 1배 | 끝 |
 | 2인조 | 48 | 2 | 8단계 | 1배 | 일으키기, 봉화 한 번 |
@@ -417,7 +417,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 강하와 이동의 값</b></summary>
 
-| 움직임 | 속력(m/s) | 규칙 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;움&NoBreak;직&NoBreak;임&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;속&NoBreak;력&NoBreak;(m&NoBreak;/&NoBreak;s)&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;규&NoBreak;칙&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 자유 낙하 | 아래로 29~57, 앞으로 15~27 | 땅에서 78 m가 되면 날개가 저절로 펴진다 |
 | 날개 활강 | 앞으로 15.4, 아래로 4.8 | 보는 땅으로 곧장 간다. 땅에서 13 m부터 천천히 내려앉는다 |
@@ -441,7 +441,7 @@ flowchart TB
 
 지역은 큰 장소를 가운데로 한 반지름 420 m 원 여섯이다. 송신탑, 재오름 분화구, 한가운데 장터, 폐창고, 폐차장, 섬 분교 둘레이고, 갑판의 판을 총으로 쏘거나 단추를 눌러 투표한다.
 
-| 단계 | 1 | 2 | 3 | 4 | 5 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;1&numsp;&numsp; | &numsp;2&numsp; | &numsp;3&numsp; | 4&numsp; | 5&numsp; |
 |---|---|---|---|---|---|
 | 기다리는 시간(초) | 70 | 52 | 38 | 28 | 18 |
 | 줄어드는 시간(초) | 48 | 38 | 32 | 26 | 20 |
@@ -452,7 +452,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 탈것</b></summary>
 
-| | 사륜차 | 오토바이 | 짐 트럭 | 모래 버기 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 사&NoBreak;륜&NoBreak;차 | 오&NoBreak;토&NoBreak;바&NoBreak;이 | 짐&nbsp;트&NoBreak;럭 | 모&NoBreak;래&nbsp;버&NoBreak;기 |
 |---|---|---|---|---|
 | 자리 | 4 | 2 | 4 | 2 |
 | 최고 속력(길, km/h) | 83 | 101 | 76 | 94 |
@@ -540,7 +540,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 총 11종과 손도끼의 제원</b></summary>
 
-| 이름 | 탄약 | 발사 방식 | 피해 | 분당 발 수 | 탄창(대용량) | 재장전(빈 총 / 탄이 남은 총) | 총구 속도 | 사거리 |
+| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | 탄&NoBreak;약 | &numsp;발&NoBreak;사&numsp; 방&NoBreak;식 | &numsp;피&NoBreak;해&numsp; | 분&NoBreak;당&nbsp;발 수 | 탄&NoBreak;창&NoBreak;(&NoBreak;대&NoBreak;용량&NoBreak;) | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/&nbsp;탄&NoBreak;이&numsp; 남&NoBreak;은&nbsp;총&NoBreak;) | &numsp;총&NoBreak;구&numsp; 속&NoBreak;도 | 사&NoBreak;거&numsp;&ZeroWidthSpace;리 |
 |---|---|---|---|---|---|---|---|---|
 | 권총 | 소구경 | 단발 | 25 | 340 | 12(16) | 1.20 / 1.03초 | 380 m/s | 100 m |
 | 리볼버 | 대구경 | 단발 | 60 | 150 | 6 | 2.30 / 1.98 | 440 | 140 |
@@ -562,7 +562,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 부위별 피해, 방탄, 탄약</b></summary>
 
-| 맞은 곳 | 피해 배율 | 막아 주는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;맞&NoBreak;은&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;피&NoBreak;해&nbsp;배&NoBreak;율&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;막&NoBreak;아&nbsp;주&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 머리 / 얼굴 | 2.1 | 방탄모(얼굴은 단계마다 35 / 60 / 90%만) |
 | 목 | 1.7 | 3단계 조끼가 60%만 |
@@ -570,12 +570,12 @@ flowchart TB
 | 팔 | 0.65 | 3단계 조끼가 35%만 |
 | 허벅지 / 정강이 / 손발 | 0.72 / 0.6 / 0.5 | 없음 |
 
-| 방탄 | 1단계 | 2단계 | 3단계 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;방&NoBreak;탄&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;1&NoBreak;단&NoBreak;계&numsp;&numsp; | &numsp;&numsp;2&NoBreak;단&NoBreak;계&numsp;&numsp; | &numsp;&numsp;3&NoBreak;단&NoBreak;계&numsp;&numsp; |
 |---|---|---|---|
 | 조끼가 막는 비율 · 내구도 | 28% · 75 | 40% · 110 | 52% · 150 |
 | 방탄모가 막는 비율 · 내구도 | 25% · 45 | 40% · 75 | 55% · 110 |
 
-| 탄약 | 산탄 | 소구경 | 중구경 | 대구경 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;탄&NoBreak;약&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 산&NoBreak;탄 | 소&NoBreak;구&NoBreak;경 | 중&NoBreak;구&NoBreak;경 | 대&NoBreak;구&NoBreak;경 |
 |---|---|---|---|---|
 | 지닐 수 있는 수 | 40 | 240 | 210 | 60 |
 | 뚫는 힘(단단한 나무 몇 cm) | 5 | 10 | 25 | 44 |
@@ -584,7 +584,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 부착물, 투척물, 회복, 도구, 물자</b></summary>
 
-| 이름 | 효과 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;효&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 점 / 2배 / 4배 조준경 | 배율 1.35 / 2 / 4, 퍼짐 × 0.92 / 0.85 / 0.75 |
 | 반동 제어기 / 앞손잡이 | 반동 × 0.76 / 반동 × 0.86과 퍼짐 × 0.92 |
@@ -641,7 +641,7 @@ flowchart TB
 - **날씨 13가지**: 맑음, 옅은 구름, 구름 많음, 흐림, 이슬비, 비, 먹구름, 천둥비, 비 갬, 바다 안개, 옅은 안개, 흙바람, 재 내림
 - **줄거리 12가지**: 맑다가 천둥비 뒤 갬, 이슬비 아침, 바다 안개 낀 새벽, 맑은 낮과 붉은 저녁, 노을 지나 달밤, 달밤에서 해돋이, 흙먼지, 재 내리는 오후, 흐린 뒤 비, 저녁 바다 안개, 밤 천둥비, 구름 흐르는 날
 
-| 날씨 | 미치는 것 |
+| &numsp;&numsp;&numsp;날&NoBreak;씨&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;미&NoBreak;치&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 안개 | 봇도 안개 너머를 보지 못한다. 화면의 안개와 같은 식으로 잰다 |
 | 밤과 비 | 봇이 사람을 알아보는 거리가 줄어든다. 총을 쏘면 들킨다 |
@@ -659,7 +659,7 @@ flowchart TB
 - **낮은 것**: 동백, 감귤, 덤불 셋, 갈대, 들꽃 넷(유채·들국화·자운영·철쭉), 밭작물 넷(배추·고구마·대파·콩), 산울타리, 통나무, 그루터기, 바위 셋
 - **숲의 짜임새**: 솔숲은 빽빽한 데와 빈터가 번갈아 나온다. 들은 방풍림이 가르고, 큰길에는 가로수가 두 줄로 선다.
 
-| 동물 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;물&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 까마귀와 갈매기 떼 | 맨땅에 앉아 있다가 사람, 차, 총소리에 놀라 한꺼번에 날아오른다 |
 | 꿩, 작은 새 | 풀숲과 나무에 숨어 있다가 다가가면 튀어 오른다 |
@@ -687,7 +687,7 @@ flowchart TB
 
 <details><summary><b>펼치기: PC와 헤드셋에서 다르게 그리는 것, 그래픽 설정</b></summary>
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;PC&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 그림자 그림 | 4096², 사방 88 m | 2048², 사방 50 m |
 | 섬 전체 그늘 지도 | 2048² | 1024² |
@@ -731,7 +731,7 @@ flowchart TB
 
 지도 칸은 한 변 200 m다. 물자 등급은 게임 지도에 마름모 세 개로 보인다.
 
-| 장소 | 지도 칸 | 물자 등급 | 무엇이 있는가 |
+| &numsp;&numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp; | 지&NoBreak;도&nbsp;칸 | 물&NoBreak;자&nbsp;등&NoBreak;급 | &numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;이&nbsp;있&NoBreak;는&NoBreak;가&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 돌담 마을 | E7 | 1 적음 | 검은 돌담 골목을 따라 선 이층집 9채와 단층집 5채, 초가 5채. 팽나무 쉼터와 우물, 서로 마주 보는 평지붕 |
 | 폐창고 | I7 | 2 보통 | 난간길이 있는 창고와 화산탄이 지붕을 뚫은 창고, 10.4 m 물탱크 탑, 컨테이너 골목 |
@@ -804,7 +804,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 장소 열여덟 곳</b></summary>
 
-| 장소 | 지도 칸 | 물자 등급 | 무엇이 있는가 |
+| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | 지&NoBreak;도&nbsp;칸 | 물&NoBreak;자&nbsp;등&NoBreak;급 | &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;이&nbsp;있&NoBreak;는&NoBreak;가&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 언덕 아파트 | G5 | 2 보통 | 3~4층 아파트 다섯 동. 트인 복도와 발코니, 옆집으로 뚫린 벽 구멍, 반쯤 무너져 돌무더기를 딛고 오르는 105동, 물탱크 탑 |
 | 송신탑 | H4 | 2 보통 | 섬 어디서나 보이는 45 m 철탑. 탑 속 나선 계단으로 9.8 m와 19.6 m 발판에 오른다. 곁에 2층 송신소와 콘크리트 초소 |
@@ -920,7 +920,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 고를 수 있는 옷, 머리, 장신구, 체형의 이름</b></summary>
 
-| 부위 | 수 | 이름 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;부&NoBreak;위&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 수&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 윗옷 | 30 | 후드티, 스웨터와 넥타이, 재킷과 티셔츠, 전술 조끼, 갑판 셔츠, 멜빵 티셔츠, 긴 튜닉, 멜빵바지, 작업 앞치마, 롱 코트, 여밈 재킷, 테크웨어, 잠수 재킷, 감귤 따는 차림, 연락선 승무원 외투, 지질 조사원 조끼, 밤 제빵사 옷, 등대지기 겉옷, 산악 구조대 재킷, 어부 방수복, 플리스 집업, 체크 셔츠, 패딩 조끼, 정비공 작업복, 바람막이, 카디건, 줄무늬 티, 누비 조끼, 섬 우체부 재킷, 정원사 셔츠 |
 | 아래옷 | 14 | 긴 바지, 반바지와 양말, 치마와 긴 양말, 레깅스, 반바지와 루즈삭스, 치마와 줄무늬 긴 양말, 반바지와 긴 양말, 조거 바지, 건빵 바지, 통 넓은 바지, 걷어 올린 청바지, 무릎 덧댄 작업 바지, 무릎길이 반바지, 방수 바지 |
@@ -934,7 +934,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 움직임의 상태</b></summary>
 
-| 상태 | 하는 일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;상&NoBreak;태&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 서기, 걷기, 뛰기, 앉기 | 뒤꿈치부터 발가락까지 구르며 딛는다. 가만히 서면 한 다리에 기대고 이따금 무게를 옮긴다 |
 | 뜀, 구르며 내려앉기 | 꼭대기를 지나면 두 발을 모은다. 빨리 떨어지면 어깨에서 등으로 한 바퀴 구른다 |
@@ -951,7 +951,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 거리마다 그리는 양</b></summary>
 
-| 모습 | 쓰는 곳 | 옷 입은 몸의 삼각형 / 그리기 호출 |
+| &numsp;&numsp;&numsp;모&NoBreak;습&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 옷&nbsp;입&NoBreak;은&nbsp;몸&NoBreak;의&nbsp;삼&NoBreak;각&NoBreak;형&nbsp;/&numsp; 그&NoBreak;리&NoBreak;기&nbsp;호&NoBreak;출 |
 |---|---|---|
 | 자세한 모습 | PC 14 m 안, 8명까지 | 13,900~18,100 / 2 |
 | 줄인 모습 | PC 110 m 안, 24명까지. 헤드셋 3.2 m 안, 2명까지 | 5,200~6,800 / 2 |
@@ -996,7 +996,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 봇의 세기, 성격, 할 일의 차례</b></summary>
 
-| 세기 | 쉬움 | 보통 | 어려움 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;세&NoBreak;기&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;쉬&NoBreak;움&numsp; | &numsp;보&NoBreak;통&numsp; | 어&NoBreak;려&NoBreak;움 |
 |---|---|---|---|
 | 보는 거리와 알아채는 빠르기 | 0.72배 | 1배 | 1.15배 |
 | 반응 시간 | 1.7배 | 1배 | 0.72배 |
@@ -1004,7 +1004,7 @@ flowchart TB
 | 점사 사이의 쉼 | 1.5배 | 0.95배 | 0.75배 |
 | 한 사람에게 한꺼번에 달려드는 수 | 1명 | 2명 | 3명 |
 
-| 성격 | 비율 | 다른 점 |
+| 성&NoBreak;격 | 비&NoBreak;율 | &numsp;&numsp;&numsp;&numsp;&numsp;다&NoBreak;른&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 대담 | 2/8 | 찾아가 밀어붙이고, 코앞에서는 숨지 않는다 |
 | 신중 | 2/8 | 엄폐 뒤에서 오래 버티고, 안전 구역으로 일찍 떠난다 |
@@ -1020,7 +1020,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 핑과 말에 분대원이 하는 일</b></summary>
 
-| 내가 하는 말 | 분대원 봇 |
+| &numsp;&numsp;내&NoBreak;가&nbsp;하&NoBreak;는&nbsp;말&numsp;&numsp; | &numsp;&numsp;&numsp;분&NoBreak;대&NoBreak;원&nbsp;봇&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 적 발견 | 그 적을 함께 노리고 거리를 답한다 |
 | 저기를 공격 | 45 m 안의 적을 노리고 벌려 서서 16초 머문다 |
@@ -1107,7 +1107,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 전투 화면의 요소</b></summary>
 
-| 요소 | 보여 주는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;요&NoBreak;소&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;보&NoBreak;여&nbsp;주&NoBreak;는&nbsp;것&numsp;&numsp; |
 |---|---|
 | 몸 상태(왼쪽 아래) | 방탄조끼·방탄모의 단계와 내구도, 자세 그림 8가지, 체력(방금 잃은 만큼은 빗금 친 잔상), 활력, 추진 연료, 회복 3칸, 투척 4칸 |
 | 무기(오른쪽 아래) | 부착물 그림 넷, 발사 방식, 남은 탄과 예비 탄, 탄약 그림, 무기 네 칸 |
@@ -1126,7 +1126,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 지도에 그려지는 것</b></summary>
 
-| 층 | 그리는 것 |
+| &numsp;&numsp;&numsp;층&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;그&NoBreak;리&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 바탕 | 높이에 따른 색 9단계, 그늘, 등고선(10 m, 확대하면 5 m), 물 깊이, 나무, 길, 다리, 건물과 평면도 |
 | 판의 상황 | 재 폭풍(빗금), 다음 구역(점선 원)과 거기까지의 거리·시간, 화산탄 구역(반대로 기운 빗금), 비행선 항로, 보급 상자 |
@@ -1141,7 +1141,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 접근성</b></summary>
 
-| 뜻 | 색 말고 쓰는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;뜻&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;색&nbsp;말&NoBreak;고&nbsp;쓰&NoBreak;는&nbsp;것&numsp; |
 |---|---|
 | 분대 네 사람 | 원, 네모, 육각형, 방패 모양의 핀과 번호 |
 | 이리로 / 적 / 물자 / 도움 | 마름모 / 느낌표가 든 세모 / 상자 / 십자 |
@@ -1208,7 +1208,7 @@ flowchart TB
 
 오른손잡이 기준이다. 왼손잡이로 바꾸면 거울처럼 바뀌고, 안내 글의 단추 이름도 따라 바뀐다.
 
-| 걷는 동안 | 배치 '기본' | 배치 '점프 단추' |
+| &numsp;&numsp;&numsp;&numsp;걷&NoBreak;는&nbsp;동&NoBreak;안&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;배&NoBreak;치&nbsp;'&NoBreak;기&NoBreak;본&NoBreak;'&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;배&NoBreak;치&nbsp;'&NoBreak;점&NoBreak;프&nbsp;단&NoBreak;추&NoBreak;'&numsp;&numsp;&numsp; |
 |---|---|---|
 | 걷기 / 달리기 | 왼손 스틱 / 누르기 | 같다 |
 | 돌기 / 낮추기(길게 엎드리기) / 일어서기 | 오른손 스틱 옆 / 아래 / 위 | 같다 |
@@ -1220,7 +1220,7 @@ flowchart TB
 | 손목판을 볼 때 쪽 넘기기, 아니면 분대 핑 / 길게: 말하기 바퀴 | 왼손 Y | 같다 |
 | 붙잡기(총, 주머니, 물자, 문, 벽, 동료) | 두 손 그립 | 같다 |
 
-| 상황 | 조작 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;상&NoBreak;황&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;조&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 차를 몰 때 | 핸들은 그립으로 쥐고 돌린다(왼손 스틱도 된다). 오른손 방아쇠는 가속, 왼손 방아쇠는 제동과 후진, A는 손브레이크, X는 경적이다. 왼손 스틱을 길게 누르면 자리를 바꾸고, 오른손 스틱을 누르면 내린다 |
 | 비행선 | 난간을 넘거나, 난간에서 스틱을 바깥으로 밀거나, 점프·재장전 단추로 뛰어내린다 |
@@ -1232,7 +1232,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 총마다의 재장전(오른손잡이)</b></summary>
 
-| 총 | 장전 단추 | 왼손으로 허리에서 꺼내 | 약실이 비었으면 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;장&NoBreak;전&nbsp;단&NoBreak;추&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;왼&NoBreak;손&NoBreak;으&NoBreak;로&nbsp;허&NoBreak;리&NoBreak;에&NoBreak;서&numsp;&numsp; 꺼&NoBreak;내 | &numsp;&numsp;약&NoBreak;실&NoBreak;이&nbsp;비&NoBreak;었&NoBreak;으&NoBreak;면&numsp;&numsp; |
 |---|---|---|---|
 | 탄창을 쓰는 긴 총 | 탄창이 떨어진다 | 새 탄창을 밀어 넣는다 | 장전 손잡이를 뒤로 당긴다 |
 | 권총 | 탄창이 떨어진다 | 새 탄창을 밀어 넣는다 | 슬라이드를 뒤로 당긴다 |
@@ -1246,7 +1246,7 @@ flowchart TB
 
 <details><summary><b>펼치기: VR 설정(굵은 것이 기본값)</b></summary>
 
-| 쪽 | 설정 |
+| &numsp;&numsp;쪽&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 편안함 | 돌기 **30도**·45도·90도·부드럽게 / 시야 가림 끔·약하게·**보통**·세게 / 앉아서 하기 **끔**·켬 / 웅크리기 **몸과 단추**·단추만 / 키 맞추기 / 눈높이 −20~+30 cm(**0**) |
 | 조작 | 총 드는 손 **오른손**·왼손 / 재장전 **손으로**·단추로 / 어깨 받침 **끔**·켬 / 단추 배치 **기본**·점프 단추 / 줄타기 **보통**·천천히·짧게 / 걷는 방향 **보는 쪽**·손 쪽 / 팔 흔들어 달리기 **끔**·켬 / 조준선 끔·**켬** |
@@ -1313,7 +1313,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 소리의 갈래</b></summary>
 
-| 갈래 | 담은 것 |
+| &numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;담&NoBreak;은&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 총 | 총 11종 × 다섯 겹, 스치는 총알, 도탄, 탄피(돌·쇠·나무·흙), 장전 7갈래 × 세 순간, 총 다루기 8가지, 바꿔 들기, 빈 총 |
 | 몸 | 발소리 9바닥, 장비 흔들림, 부스럭, 착지, 미끄러지기, 담 넘기, 헤엄, 숨, 심장, 여섯 사람의 목소리(아픔, 힘쓰기, 내쉬기, 쓰러짐) |
@@ -1330,7 +1330,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 얼마나 멀리 들리나, 음악은 언제 나오나</b></summary>
 
-| 소리 | 끝(m) | 소리 | 끝(m) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;끝&NoBreak;(m)&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;끝&NoBreak;(m)&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 웅크린 발소리 / 걷기 / 뛰기 | 9 / 20 / 42 | 문 여닫기 / 차서 열기 | 42~60 / 120 |
 | 장전 / 회복 | 24 / 15 | 유리창 / 상자와 병 | 90 / 120 |
@@ -1338,7 +1338,7 @@ flowchart TB
 | 소음기를 단 총 | 90 | 총성 | 1,500(420 밖은 드문드문) |
 | 탄이 박히는 소리 | 70 | 폭풍을 알리는 종 | 1,200 |
 
-| 음악 | 언제 | 내용 |
+| &numsp;&numsp;음&NoBreak;악&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 대기실 | 개인 대기실 | 느린 가락 네 토막. 차례, 가락을 맡는 악기, 뜯는 무늬를 매번 새로 고른다 |
 | 비행선 | 타고 있을 때 | 낮은 줄과 북. 마디가 지날수록 겹이 는다 |
@@ -1350,13 +1350,13 @@ flowchart TB
 
 <details><summary><b>펼치기: 소리의 한도와 벽이 막는 크기</b></summary>
 
-| | PC | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;PC&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋 |
 |---|---|---|
 | 동시에 나는 소리 / 그중 HRTF | 40 / 9 | 24 / 4 |
 | 한 프레임에 벽을 재는 광선 | 24개 | 9개 |
 | 펴 둔 소리의 한도 | 16 MB | 12 MB |
 
-| 벽의 재질 | 천 | 유리 | 나무 | 쇠 | 돌 | 흙 |
+| &numsp;&numsp;&numsp;&numsp;벽&NoBreak;의&nbsp;재&NoBreak;질&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;천&numsp;&numsp; | 유&NoBreak;리&numsp; | 나&NoBreak;무&numsp; | &numsp;쇠&numsp;&numsp; | &numsp;돌&numsp; | &numsp;흙&numsp; |
 |---|---|---|---|---|---|---|
 | 깎는 크기(dB) | 3 | 5 | 9 | 12 | 15 | 18 |
 | 남는 높은 소리의 끝(Hz) | 6,000 | 4,200 | 1,700 | 1,150 | 780 | 520 |
@@ -1365,7 +1365,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 누가 정하고, 얼마나 보내고, 무엇을 막나</b></summary>
 
-| 맡은 쪽 | 정하는 것 |
+| &numsp;&numsp;맡&NoBreak;은&nbsp;쪽&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;정&NoBreak;하&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 저마다의 화면 | 내 자리와 동작, 내 탄이 맞았는지, 내가 받은 피해 |
 | 방장 | 봇, 폭풍, 보급, 물자의 주인, 끊긴 사람의 몸, 순위 |
@@ -1388,21 +1388,25 @@ flowchart TB
 ### 파일과 서버가 맞물리는 모양
 
 ```mermaid
-flowchart LR
-  P["page.html<br/>원본. 스크립트의 차례"] --> W["dev/wrap.py"]
-  W --> I["index.html<br/>게임"]
-  W --> X["dev-xr.html<br/>헤드셋 에뮬레이터가 든 시험용"]
-  J["js/ 파일 359개<br/>style.css, hud.css"] --> S
-  I --> S["dev/serve.py<br/>파일 보내기와 중계(relay.py)"]
-  X --> S
-  S <-->|"파일, /ws"| A["PC 브라우저"]
-  S <-->|"파일, /ws"| B["헤드셋 브라우저<br/>WebXR, 가벼운 헤드셋 표"]
-  S <-->|"파일"| T["dev/run.mjs<br/>창 없는 크롬으로 하는 시험"]
-  S <-->|"/ws"| N["dev/headless.js<br/>그림 없는 게임으로 하는 접속 시험"]
-  J --> N
-  I --> D["dev/bundle.py<br/>다른 곳에 올릴 묶음"]
-  J --> D
-  D ~~~ Z[" "]
+flowchart TB
+  subgraph ALL[" "]
+    direction LR
+    P["page.html<br/>원본. 스크립트의 차례"] --> W["dev/wrap.py"]
+    W --> I["index.html<br/>게임"]
+    W --> X["dev-xr.html<br/>헤드셋 에뮬레이터가 든 시험용"]
+    J["js/ 파일 359개<br/>style.css, hud.css"] --> S
+    I --> S["dev/serve.py<br/>파일 보내기와 중계(relay.py)"]
+    X --> S
+    S <-->|"파일, /ws"| A["PC 브라우저"]
+    S <-->|"파일, /ws"| B["헤드셋 브라우저<br/>WebXR, 가벼운 헤드셋 표"]
+    S <-->|"파일"| T["dev/run.mjs<br/>창 없는 크롬으로 하는 시험"]
+    S <-->|"/ws"| N["dev/headless.js<br/>그림 없는 게임으로 하는 접속 시험"]
+    J --> N
+    I --> D["dev/bundle.py<br/>다른 곳에 올릴 묶음"]
+    J --> D
+  end
+  ALL ~~~ Z[" "]
+  style ALL fill:none,stroke:none
   style Z fill:none,stroke:none
 ```
 
@@ -1477,7 +1481,7 @@ sequenceDiagram
 
 ### 정한 것과 까닭
 
-| 정한 것 | 까닭 | 대신 생긴 일과 대처 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;정&NoBreak;한&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;까&NoBreak;닭&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;대&NoBreak;신&nbsp;생&NoBreak;긴&nbsp;일&NoBreak;과&nbsp;대&NoBreak;처&numsp; |
 |---|---|---|
 | **묶지 않은 평범한 스크립트 파일** | 고치고 새로 고치면 바로 보인다. 빌드도, 설치할 꾸러미도 없다 | 받을 파일이 수백 개다. 서버가 한 연결로 이어 보내고, 다른 곳에 올릴 때만 적힌 차례 그대로 이어 붙인다 |
 | **`window.G` 하나와 사건 목록** | 새 기능을 파일 하나로 끼운다. `G.on`과 `G.emit`으로 듣고 알리며, `G.filter`와 `G.pipe`로 값을 바꾼다 | 읽는 차례가 중요하다. 차례는 `page.html` 한 곳에만 적는다 |
@@ -1490,7 +1494,7 @@ sequenceDiagram
 
 ### 시험이 도는 방법
 
-| 방법 | 어떻게 하나 | 몇 가지 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;방&NoBreak;법&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;떻&NoBreak;게&nbsp;하&NoBreak;나&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;몇&nbsp;가&NoBreak;지&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | **창 없는 크롬** | `dev/run.mjs`가 크롬을 개발자 도구 프로토콜로 조종한다. 시험 파일은 페이지 안에서 돌아서 게임의 함수를 그대로 부른다. 한 판을 통째로 볼 때는 그리지 않고 프레임만 넘긴다 | 7가지. 걸린 시간을 더하면 326초, 셋씩 나란히 돌리면 3분쯤 |
 | **헤드셋 에뮬레이터** | `dev-xr.html`이 WebXR 장치와 헤드셋 브라우저를 흉내 낸다. 프레임을 손으로 넘기며, 두 눈을 한 번에 그린 그림과 따로 그린 그림을 화소로 견준다 | 위의 7가지 가운데 `vr`과 헤드셋 표의 `people` |
@@ -1500,7 +1504,7 @@ sequenceDiagram
 
 <details><summary><b>펼치기: 접속 시험 28가지</b></summary>
 
-| 갈래 | 시험 |
+| &numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;시&NoBreak;험&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 모이고 출격하기 | `join` 모이기와 출격 · `squad` 분대 편성과 기절 · `mode` 방식과 지역 · `fly` 비행선과 강하 · `room` 방 코드 · `late` 뛰어들기 |
 | 싸움 | `dmg` 방탄과 피해 · `gear` 총과 자세가 남에게도 같은가 · `friend` 나간 동료와 봉화 · `again` 하늘에서 되돌아오기 · `crown` 지켜보던 사람의 우승 화면 |
@@ -1522,7 +1526,7 @@ node dev/nettest.js http://127.0.0.1:8777/index.html join,dmg,host
 
 독립형 헤드셋은 PC보다 훨씬 약한 칩으로 두 눈의 그림을 1초에 72~90번 그려야 한다. 그래서 처음부터 한도를 정해 두고, 같은 섬을 PC 표와 헤드셋 표 두 벌로 그린다.
 
-| 한 프레임의 한도 | PC | 헤드셋(눈마다) |
+| 한&nbsp;프&NoBreak;레&NoBreak;임&NoBreak;의&nbsp;한&NoBreak;도 | &numsp;&numsp;PC&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋&NoBreak;(&NoBreak;눈&NoBreak;마&NoBreak;다&NoBreak;) |
 |---|---|---|
 | 그리기 호출 | 260회 | 130회 |
 | 삼각형 | 60만 개 | 20만 개 |
@@ -1531,7 +1535,7 @@ node dev/nettest.js http://127.0.0.1:8777/index.html join,dmg,host
 
 분대전을 시작하고 100초 뒤(48명이 모두 섬에 있을 때), 이름 붙은 장소 11곳에 서서 여덟 방향을 보며 쟀다. 개발용 PC의 창 없는 크롬에서 잰 값이고, 헤드셋 표도 PC에서 돌린 것이다. 실제 헤드셋의 프레임 시간은 이 값으로 알 수 없다. 실제 기기에서 잰 것은 섬이 작던 초기 판뿐이다(88~90 fps, 앱의 GPU 시간 5.2 ms).
 
-| | PC 표(1920×1080) | 헤드셋 표(1280×720, 한 눈) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;PC&nbsp;표&NoBreak;(1920×1080)&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;표&NoBreak;(1280×720, 한&nbsp;눈&NoBreak;) |
 |---|---|---|
 | 그리기 호출, 평균 / 가장 많을 때 | 110회 / 183회 | 74회 / 117회 |
 | 삼각형, 평균 / 가장 많을 때 | 30만 / 50만 개 | 14만 / 22만 개 |
@@ -1565,7 +1569,7 @@ node dev/test/all.mjs fast     # 빠른 다섯 가지만
 
 이 저장소를 새로 받아 돌린 결과다. 셋씩 나란히 돌아서 모두 3분쯤 걸렸다.
 
-| 시험 | 무엇을 보나 | 결과 | 걸린 시간 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;시&NoBreak;험&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&NoBreak;을&nbsp;보&NoBreak;나&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;결&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 걸&NoBreak;린&nbsp;시&NoBreak;간 |
 |---|---|---|---|
 | `boot` | 오류 없이 켜져 대기실까지 가는가 | 통과. 셰이더 준비 4.6초 | 19초 |
 | `people` (PC 표) | 한 화면에 일곱 사람이 가까이 섰을 때 그리는 양이 한도(260회, 60만 개) 안인가 | 통과. 161회, 52만 개 | 28초 |
@@ -1583,7 +1587,7 @@ node dev/test/all.mjs fast     # 빠른 다섯 가지만
 
 다섯 묶음을 한꺼번에 돌렸을 때는 PC가 버거워 두 상황에서 세 개가 기준을 넘었다. 그 둘은 따로 돌려 통과한 결과로 셌다.
 
-| 상황 | 잰 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;상&NoBreak;황&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;잰&nbsp;값&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | 방장이 창을 가리거나 나간다 | 0.04초 만에 다른 사람이 봇과 폭풍을 이어받는다 |
 | 방장의 게임이 굳는다 | 1.3초 만에 이어받는다 |
@@ -1603,7 +1607,7 @@ node dev/test/all.mjs fast     # 빠른 다섯 가지만
 
 고칠 때마다 판 번호를 하나씩 올렸고, 지금은 판 162다. 상자를 이어 붙인 군인이 작은 섬에 내리던 뼈대에서 시작해, 섬을 두 번 넓히고 사람을 세 번 새로 지었다. '헤드셋'의 숫자는 따로 적지 않으면 PC에서 흉내 낸 헤드셋(에뮬레이터)으로 잰 값이다.
 
-| 단계 | 판 | 무엇을 만들었나 | 대표 결과 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;단&NoBreak;계&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;판&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;무&NoBreak;엇&NoBreak;을&nbsp;만&NoBreak;들&NoBreak;었&NoBreak;나&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;대&NoBreak;표&nbsp;결&NoBreak;과&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 1. 뼈대 | v1~v19 | 강하, 총 다섯, 사륜차, 봇, 대기실, 중계 서버 | 주소 하나로 PC와 VR이 한 판에 든다 |
 | 2. 분대와 여러 사람 | v20~v35 | 기절과 일으키기, 봇 동료, 길 찾기, 판 넘기기 | 57명 규모 시험, 실제 헤드셋 88~90 fps |
@@ -1767,7 +1771,7 @@ node dev/test/all.mjs fast     # 빠른 다섯 가지만
 
 ## 폴더와 코드 읽는 법
 
-| 자리 | 있는 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;자&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;있&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|
 | `page.html` | 원본 페이지. 여기를 고치고 `dev/wrap.py`를 돌리면 `index.html`(게임)과 `dev-xr.html`(헤드셋 에뮬레이터가 든 시험용)이 나온다 |
 | `js/` | 게임 코드. 평범한 스크립트 파일이고 모듈도 묶는 도구도 쓰지 않는다 |
@@ -1779,7 +1783,7 @@ node dev/test/all.mjs fast     # 빠른 다섯 가지만
 
 파일이 많아서 갈래를 나눠 두었다. 파일마다 하는 일을 한 줄로 적은 전체 지도는 [docs/structure.md](docs/structure.md)에 있다.
 
-| 갈래 | 다루는 것 | 먼저 볼 파일 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;다&NoBreak;루&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;먼&NoBreak;저&nbsp;볼&nbsp;파&NoBreak;일&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|
 | 바탕 | 불러오기, 공용 도구, 설정, 저장, 소리 | `core.js` · `main.js` · `opts.js` · `audio.js` |
 | 섬과 하늘 | 땅, 바다, 빛, 날씨, 길 | `world.js` · `terrain.js` · `render.js` · `water.js` · `weather.js` |
@@ -1820,7 +1824,7 @@ python -X utf8 dev/bundle.py dist
 
 **이동 (12)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;터&NoBreak;치&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 앞으로 | `W` 또는 `↑` | 왼쪽 스틱 | 화면 왼쪽 끌기 | 왼손 스틱 |
 | 뒤로 | `S` 또는 `↓` | 왼쪽 스틱 | 화면 왼쪽 끌기 | 왼손 스틱 |
@@ -1837,7 +1841,7 @@ python -X utf8 dev/bundle.py dist
 
 **전투 (14)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스 | &numsp;&numsp;&numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;터&NoBreak;치&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 발사 | 왼쪽 클릭 | RT | 발사 | 오른손 방아쇠 |
 | 조준 · 공중에서 활강 | 오른쪽 클릭 | LT | 조준 | 총을 눈앞에 들기. 활강은 두 팔 벌리기 |
@@ -1856,7 +1860,7 @@ python -X utf8 dev/bundle.py dist
 
 **물품 (8)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스 | &numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;터&NoBreak;치&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 알맞은 회복 물품 | `F` | 십자키 위 | 치료 | 왼손 X |
 | 구급상자 | `7` | 배정 가능 | 치료 길게 | 오른손 B 길게(바퀴에서 고르기) |
@@ -1869,7 +1873,7 @@ python -X utf8 dev/bundle.py dist
 
 **정보 (5)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;터&NoBreak;치&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 분대 핑 | `V` 또는 휠 클릭 | RB | 핑 | 왼손 Y. 길게 누르면 할 말 고르기 |
 | 몸짓(누르고 있으면 고르기) | `5` | 십자키 오른쪽 길게 | 몸짓 | 왼손 Y 길게(바퀴에서 고르기) |
@@ -1879,7 +1883,7 @@ python -X utf8 dev/bundle.py dist
 
 **지도 (3)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스 | 게&NoBreak;임&NoBreak;패&NoBreak;드&numsp; | 터&NoBreak;치 | 헤&NoBreak;드&NoBreak;셋 |
 |---|---|---|---|---|
 | 미니맵 넓게 | `]` | 배정 가능 | – | – |
 | 미니맵 가깝게 | `[` | 배정 가능 | – | – |
@@ -1887,7 +1891,7 @@ python -X utf8 dev/bundle.py dist
 
 **차 (3)**
 
-| 기능 | 키보드·마우스 | 게임패드 | 터치 | 헤드셋 |
+| &numsp;&numsp;&numsp;&numsp;기&NoBreak;능&numsp;&numsp;&numsp;&numsp; | 키&NoBreak;보&NoBreak;드&NoBreak;·&NoBreak;마&NoBreak;우&NoBreak;스 | &numsp;&numsp;&numsp;&numsp;&numsp;게&NoBreak;임&NoBreak;패&NoBreak;드&numsp;&numsp;&numsp;&numsp;&numsp; | 터&NoBreak;치 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;헤&NoBreak;드&NoBreak;셋&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 차 시점 바꾸기 | `V` | RB | 시점 | – |
 | 차 자리 바꾸기 | `X` | B | 자리 | 왼손 스틱 길게 누르기 |
@@ -1913,7 +1917,7 @@ python -X utf8 dev/bundle.py dist
 
 **그래픽 (7)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; |
 |---|---|---|
 | 그림자 | 끔 / 선명 / 부드럽게 | 부드럽게 |
 | 화면 마무리 | 끔 / 가볍게 / 모두 | 모두 |
@@ -1925,7 +1929,7 @@ python -X utf8 dev/bundle.py dist
 
 **화면 표시 (6)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 |
 |---|---|---|
 | 글자와 표시 크기 | 85~140 %, 5 % 간격 | 100 % |
 | 글자 배경 진하기 | 85~135 %, 5 % 간격 | 100 % |
@@ -1936,7 +1940,7 @@ python -X utf8 dev/bundle.py dist
 
 **조준 (7)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; |
 |---|---|---|
 | 마우스 감도 | 0.2~3배, 0.05 간격 | 1배 |
 | 조준할 때 감도 | 0.2~2배, 0.05 간격 | 1배 |
@@ -1948,7 +1952,7 @@ python -X utf8 dev/bundle.py dist
 
 **키보드·마우스 (2)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;&numsp;처&NoBreak;음&nbsp;값&numsp;&numsp; |
 |---|---|---|
 | 웅크리기 방식 | 누르는 동안 / 눌러서 전환 | 누르는 동안 |
 | 조준 방식 | 누르는 동안 / 눌러서 전환 | 누르는 동안 |
@@ -1956,7 +1960,7 @@ python -X utf8 dev/bundle.py dist
 
 **게임패드 (2)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 |
 |---|---|---|
 | 시선 빠르기 | 0.3~3배, 0.05 간격 | 1배 |
 | 위아래 뒤집기 | 켬 / 끔 | 끔 |
@@ -1964,14 +1968,14 @@ python -X utf8 dev/bundle.py dist
 
 **터치 (2)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 |
 |---|---|---|
 | 시선 빠르기 | 0.3~3배, 0.05 간격 | 1배 |
 | 단추 크기 | 80~130 %, 5 % 간격 | 100 % |
 
 **소리 (8)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 |
 |---|---|---|
 | 전체 소리 | 0~100 %, 5 % 간격 | 80 % |
 | 효과음 | 0~100 %, 5 % 간격 | 100 % |
@@ -1984,7 +1988,7 @@ python -X utf8 dev/bundle.py dist
 
 **경기와 안내 (2)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | 처&NoBreak;음&nbsp;값 |
 |---|---|---|
 | 상대 봇의 세기 | 쉬움 / 보통 / 어려움 | 보통 |
 | 처음 안내 | 켬 / 끔 | 켬 |
@@ -1992,7 +1996,7 @@ python -X utf8 dev/bundle.py dist
 
 **VR (19)**
 
-| 설정 | 고를 수 있는 값 | 처음 값 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;설&NoBreak;정&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;고&NoBreak;를&nbsp;수&nbsp;있&NoBreak;는&nbsp;값&numsp;&numsp;&numsp; | &numsp;처&NoBreak;음&nbsp;값&numsp; |
 |---|---|---|
 | 회전 | 30°씩 / 45°씩 / 90°씩 / 부드럽게 | 30°씩 |
 | 이동 중 시야 가림 | 끔 / 약하게 / 보통 / 세게 | 보통 |
