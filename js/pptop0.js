@@ -1,0 +1,36 @@
+/* 잿빛 고리 · pptop0 — 윗옷들이 같이 쓰는 조각: 주머니·덮개·시보리 그림, 속티, 셔츠 깃, 안단, 늘어진 모자 */
+(function () {
+  'use strict';
+  const G = window.G, PP = G.PP, K = PP.kit, C_ = PP.cut, RG = G.RIG, H0 = K.H0, st = K.st, mix = K.mix, cl = K.cl, D = Math.PI / 180, TAU = Math.PI * 2;
+  const wear = C_.wear, easeArm = C_.easeArm;
+  /* ── 조각 그림 ── */
+  PP.layer('rib', 0.42, 0.02, (L) => L.ribs(0, 1, 92, 0.0007), [1, 0.25]);
+  PP.layer('plain', 1, 1, null, 0.25);
+  PP.layer('pocket', 0.15, 0.17, (L) => { L.rect(0.02, 0.02, 0.98, 0.98, { seam: false }); L.stitch([[0.03, 0.86], [0.97, 0.86]]); L.stitch([[0.03, 0.83], [0.97, 0.83]]); L.each((u, v, i) => { L.h[i] += 0.0016 * (PP.noise(u * 5 + 3, v * 4) - 0.5) * 2; }); }, 0.5);
+  PP.layer('flap', 0.14, 0.06, (L) => { L.rect(0.03, 0.06, 0.97, 0.99, { seam: false }); L.button(0.5, 0.3, 0.0065); }, [0.5, 0.25]);
+
+  PP.layer('teeT', 1.05, 0.66, (L) => { L.folds('tee', 1.1); for (const u of [0.25, 0.75]) L.seam([[u, 0], [u, 0.64]], { dx: 1, rows: [] }); L.stitch([[0, 0.03], [1, 0.03]]); L.stitch([[0, 0.037], [1, 0.037]]); });
+  PP.layer('hood', 0.9, 0.3, (L) => { L.folds('hoodie', 0.9, { v0: -0.3, v1: 1.2, du: 0.2 }); L.line([[0.5, 0], [0.5, 1]], { w: 0.004, h: -0.0016 }); L.stitch([[0.507, 0], [0.507, 1]]); L.stitch([[0, 0.34], [1, 0.34]]); }, [1, 0.5]);
+  const waist = (sex, y) => (sex ? 0.013 : 0.012) * Math.exp(-(((y - 0.21) / 0.095) ** 2));      // 허리 옆은 몸에서 떠서 곧게 떨어진다
+  const teeVol = (sex, e) => K.volume(sex, { trunk: wear(sex, (y) => [(mix(0.012, 0.02, st(0.3, 0.1, y)) + waist(sex, y)) * e, 0.008 * e, (0.01 + 0.5 * waist(sex, y)) * e], [sex ? 0.05 : 0.13, 0.03, 0.14]), arm: easeArm(sex, [[-0.05, 0.005], [0.05, 0.009], [0.12, 0.014], [0.2, 0.018], [0.6, 0.02]]), yoke: 0.006, bump: [[0.36, 32, 0.05, 22, sex ? 0.003 : 0.008]] });
+  function innerTee(C) {                                       // 열린 앞섶으로 보이는 속티
+    const V = C.tee || (C.tee = teeVol(C.sex, 0.62)), m = C.m, R = C.q ? 5 : 10, N = C.q ? 4 : 8, id = []; for (let i = 0; i <= R; i++) { const r = []; for (let j = 0; j <= N; j++) { const t = i / R, a = mix(-66, 66, j / N) * (1 - 0.34 * st(0.05, 0.4, t) * (1 - st(0.7, 0.95, t))) * D, p = C_.neckAt(C.sex, a, 0.014, 0.02).slice(), y = mix(-0.035, p[1] - H0, t), s = Math.sin(a), c = Math.cos(a), q = K.trunkR(V, Math.min(y, 0.44), s, c), w = st(0.4, 1, t), P = [mix(s * q, p[0], w), y + H0, mix(c * q, p[2], w)]; if (y > 0.3) K.project(V.top, P, 0, 0, 3); else if (y < 0.1 && PP.hipV[C.sex]) { const h = PP.hipV[C.sex].low; if (h(P[0], P[1] - H0, P[2]) < 0.0045) K.project(h, P, 0, 0.0045, 3); } r.push(m.cp(P[0], P[1], P[2], 0)); } id.push(r); }
+    m.patch({ R: R, C: N, wk: 'top', id: (i, j) => id[i][j], uv: (i, j) => [0.82 + (0.36 * j) / N, 0.02 + (0.93 * i) / R], lay: 'teeT', wv: 'jersey', a: 3, k: (i) => (i < R ? 0.55 : 0), ao: (i, j) => mix(0.62, 1, Math.sin((j / N) * Math.PI)) * (i === 0 ? 0.7 : 1), rough: 0.93 }); C_.neckRib(C, V, 0.014, 0.02, 0.0035, 0.006, { a: 3 }); C_.chestSkin(C, 0.008, 0.012);
+  }
+  function shirtCollar(C, o) {                                 // 셔츠 깃: 세운 몫(stand)에서 꺾여 내려오고 앞은 뾰족하다
+    const m = C.m, V = C.V, N = C.q ? 12 : 24, a0 = o.a0 * D, rows = [[0, 0], [0.002, 0.6], [0.007, 0.97], [0.0135, 1.0], [0.02, 0.72], [0, -1], [0, -2], [0, -3]], id = rows.map(() => []); C.collar = [m.P.length / 3, 0];
+    for (let j = 0; j <= N; j++) { const a = mix(a0, TAU - a0, j / N), f = Math.pow(Math.max(0, 1 - Math.max(0, Math.min(a, TAU - a) - a0) / 0.62), 1.35), nb = Math.min(1, Math.min(j, N - j) / 1.5), s = Math.sin(a), c = Math.cos(a), base = C_.neckAt(C.sex, a, o.e, o.drop).slice(), H = o.stand, dn = mix(o.fall, o.point, f), out = [s, c], tip = f * o.spread * (s > 0 ? 1 : -1);
+      rows.forEach((r, i) => { let p; if (i <= 4) p = [base[0] + out[0] * r[0], base[1] + H * r[1], base[2] + out[1] * r[0]]; else { const t = i === 5 ? 0.55 : 1, l = dn * t; p = [base[0] + out[0] * (0.022 + l * 0.55) + tip * t, base[1] + H * 0.72 - l * 0.9, base[2] + out[1] * (0.022 + l * 0.42)]; K.project(V.top, p, 0, i === 7 ? 0.002 : 0.009, i === 7 ? 3 : (V.top(p[0], p[1] - H0, p[2]) < 0.009 || t === 1 ? 3 : 0)); if (i === 7) { p[0] -= out[0] * 0.012; p[1] += 0.003; p[2] -= out[1] * 0.012; K.project(V.top, p, 0, 0.0005, 3); } } id[i].push(m.cp(p[0], p[1], p[2], 0)); }); }
+    m.patch({ R: 7, C: N, id: (i, j) => id[i][j], uv: (i, j) => [0.02 + (0.96 * j) / N, [0.02, 0.1, 0.2, 0.3, 0.45, 0.7, 0.98, 0.99][i]], lay: o.lay || 'collar', met: [0.46, 0.1], wv: o.wv || C.S.wv, a: o.a || 0, b: o.b || 5, rough: C.S.rough, flip: true, ao: (i) => [0.4, 0.6, 0.9, 1, 1, 1, 1, 0.4][i] }); C.collar[1] = m.P.length / 3; }
+  PP.layer('collar', 0.46, 0.1, (L) => { L.stitch([[0.03, 0.3], [0.03, 0.9], [0.97, 0.9], [0.97, 0.3]]); L.line([[0, 0.24], [1, 0.24]], { w: 0.004, h: 0.0008 }); }, [0.5, 0.25]);
+  function facing(C) {                                         // 앞섶 안단: 안으로 접힌 3 cm
+    const m = C.m, R = C.RR; for (const e of [0, 1]) { const col = e ? C.M : 0, d = e ? -1 : 1, a = [], b = []; for (let i = 0; i <= R; i++) { const c = C.at(i, col), n = C.at(i, col + d), P = m.P; let x = P[n * 3] - P[c * 3], y = 0, z = P[n * 3 + 2] - P[c * 3 + 2]; const l = Math.hypot(x, z) || 1; x /= l; z /= l; const nx = e ? z : -z, nz = e ? -x : x; a.push(m.dup(c, nx * -0.006 * 1, y, nz * -0.006)); b.push(m.dup(c, x * 0.035 + nx * -0.007, y, z * 0.035 + nz * -0.007)); }
+      const w = [(i) => C.at(i, col), (i) => a[i], (i) => b[i]]; m.patch({ R: R, C: 2, wk: 'top', id: (i, j) => w[j](i), uv: (i, j) => [j / 2, i / R], lay: 'flat', met: [0.04, 0.6], wv: C.S.wv, a: 0, k: 0, ao: (i, j) => [0.95, 0.6, 0.25][j], flip: !e }); } }
+  function hoodDown(C, o) {
+    const m = C.m, V = C.V, N = C.q ? 16 : 30, id = [], prof = [[0, -0.006], [-0.001, 0.5], [0.006, 0.95], [0.32, 1.1], [0.7, 0.86], [0.98, 0.25], [1.02, -0.45], [0.8, -0.8], [0.3, -1.02], [0.12, -1]], R = prof.length - 1, vv = [0.02, 0.12, 0.24, 0.34, 0.45, 0.58, 0.72, 0.86, 0.97, 0.99];
+    for (let i = 0; i <= R; i++) { const r = []; for (let j = 0; j < N; j++) { const a = (j / N) * TAU, b = (1 - Math.cos(a)) / 2, s = Math.sin(a), c = Math.cos(a), base = C_.neckAt(C.sex, a, o.e, o.drop).slice(), hu = mix(0.016, 0.052, st(0.02, 0.5, b)) , ow = mix(0.017, 0.062, st(0.05, 0.95, b)), dn = mix(0.012, 0.05, st(0, 0.55, b)) + 0.105 * st(0.72, 1, b), q = prof[i], wv = 1 + 0.12 * Math.sin(a * 5 + i) * (i > 2 ? 1 : 0), O = q[0] < 0.01 ? q[0] : q[0] * ow * wv, h = q[1] < 0 ? q[1] * (i ? dn : 1) : q[1] * hu;
+      const lean = i > 4 ? (i - 4) * 0.004 * b : 0, p = [base[0] + s * (O + lean), base[1] + h, base[2] + c * (O + lean) - (b > 0.5 && i > 4 ? 0.006 * (b - 0.5) : 0)]; if (i > 1) { const d = V.top(p[0], p[1] - H0, p[2]), min = i >= 8 ? 0.001 : 0.004 + 0.012 * b * (i > 4 && i < 8 ? 1 : 0); if (d < min || i >= 8) K.project(V.top, p, 0, min, 3); } r.push(m.cp(p[0], p[1], p[2], 0)); } id.push(r); }
+    m.patch({ R: R, C: N, id: (i, j) => id[i][j % N], uv: (i, j) => [j / N, vv[i]], lay: 'hood', met: [0.7, 0.26], wv: o.wv || C.S.wv, a: o.a || 0, b: 5, rough: C.S.rough, k: 0, flip: true, ao: (i, j) => [0.35, 0.5, 0.8, 1, 1, 1, 0.95, 0.8, 0.55, 0.45][i] });
+  }
+  PP.cut.top = { waist: waist, teeVol: teeVol, innerTee: innerTee, shirtCollar: shirtCollar, facing: facing, hoodDown: hoodDown };
+})();

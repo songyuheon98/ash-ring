@@ -1,0 +1,503 @@
+/* 경기 중 화면 표시. 왼쪽 위 지도와 분대, 가운데 위 나침반과 구역, 오른쪽 위 점수와 처치 소식, 왼쪽 아래 몸 상태, 오른쪽 아래 무기.
+   글자는 다섯 크기(--t1~--t5)만 쓰고, 간격은 .3·.5·.7rem. 가운데 것들은 두 더미(.ustack 위, .lstack 아래)에 쌓아서 서로 겹치지 않는다 */
+:root{--num:'Martian Mono','Gothic A1','Malgun Gothic',Consolas,sans-serif}   /* 숫자 글꼴에는 한글이 없다: 한글은 본문 글꼴로 이어 쓴다 */
+#hud,#wheel,#inv{--t1:max(.74rem,12px);--t2:max(.84rem,13px);--t3:1rem;--t4:1.35rem;--t5:2.1rem;--dim:rgba(238,243,241,.9);--line:rgba(238,243,241,.2);--pane:rgba(10,18,22,var(--pa,.78));
+  --halo:0 0 3px rgba(10,18,22,.95),0 1px 8px rgba(10,18,22,.85)}
+#hud{--pt:calc(env(safe-area-inset-top,0px) + .75rem);--pb:calc(env(safe-area-inset-bottom,0px) + .75rem);--pl:max(1rem,env(safe-area-inset-left,0px));--pr:max(1rem,env(safe-area-inset-right,0px));
+  position:fixed;inset:0;pointer-events:none;color:var(--hud);font-size:var(--t2);line-height:1.35;font-variant-numeric:tabular-nums}
+.h-top,.h-bottom{position:absolute;left:var(--pl);right:var(--pr);display:grid;gap:.75rem}
+.h-top{top:var(--pt);grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start}
+.h-bottom{bottom:var(--pb);grid-template-columns:auto auto;justify-content:space-between;align-items:end}
+.plate{background:var(--pane)}
+#hud kbd,#wheel kbd{display:inline-block;font-family:var(--num);font-size:max(.78em,.69rem,11px);font-weight:700;line-height:1.45;padding:0 .38em;border:1px solid rgba(238,243,241,.6);border-radius:.18rem;color:var(--hud);background:#0c1418;text-shadow:none;white-space:nowrap}
+
+/* 왼쪽 위 */
+.mapbox{position:relative;display:flex;flex-direction:column;gap:.3rem;width:11rem;justify-self:start}
+#mini{width:100%;height:auto;aspect-ratio:1;display:block;border:2px solid rgba(238,243,241,.85);background:var(--chart);box-shadow:0 .3rem 1rem rgba(0,0,0,.3)}
+.where{margin:0;padding:.12rem .5rem;font-size:var(--t1);display:flex;gap:.5rem;align-items:baseline;min-width:0;background:var(--pane)}
+.where b{font-family:var(--num);color:var(--amber)}
+.where span{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where i{margin-left:auto;padding-left:.5rem;font-style:normal;font-family:var(--num);color:var(--dim)}
+/* 분대 판: 그림(서 있음·기절·쓰러짐·교전·치료·차), 이름, 거리와 방탄 단계, 체력 */
+#squadList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem;font-size:var(--t1)}
+#squadList li{display:grid;grid-template-columns:.95rem minmax(0,1fr) auto;gap:.12rem .35rem;align-items:center;padding:.22rem .5rem .3rem .4rem;background:var(--pane);border-left:3px solid #7cc0ff}
+#squadList span{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#squadList .sic svg{display:block;width:.95rem;height:.95rem}
+#squadList .sic.q{opacity:.45}
+#squadList b{display:flex;gap:.35rem;align-items:center;font-weight:700}
+#squadList em{font-style:normal;font-family:var(--num);font-size:max(.7rem,11.5px);color:var(--dim)}
+#squadList .sg{display:inline-flex;align-items:center;font-family:var(--num);font-size:max(.7rem,11.5px)}
+#squadList .sg i{display:flex}
+#squadList .sg svg{width:.8rem;height:.8rem}
+#squadList .shp{grid-column:1/-1;height:.24rem;background:rgba(238,243,241,.18)}
+#squadList .shp u{display:block;height:100%;background:var(--hud)}
+#squadList li.down{border-left-color:var(--danger)}
+#squadList li.down b,#squadList li.down .sic{color:var(--bad-soft)}
+#squadList li.down .shp u{background:repeating-linear-gradient(90deg,var(--danger) 0 6px,transparent 6px 9px)}
+#squadList li.out{opacity:.5;border-left-color:rgba(238,243,241,.35)}
+#hud #squadList li .sqx,#hud #squadList li .sqx:empty{display:block;min-height:1.25em;font-size:max(.7rem,11.5px)}   /* 둘째 줄은 비어 있어도 자리를 지킨다(판의 높이가 바뀌지 않게) */
+
+/* 가운데 위 */
+.h-mid{display:flex;flex-direction:column;align-items:center;gap:.35rem;width:min(34rem,46vw)}
+#compass{width:100%;height:auto;aspect-ratio:840/72;display:block}
+#zoneBox{padding:.18rem .8rem .3rem;display:flex;flex-direction:column;gap:.2rem;align-items:center;min-width:9.5rem;background:var(--pane)}
+#zoneTxt{font-family:var(--num);font-size:var(--t1);font-weight:600;white-space:nowrap}
+.zbar{display:block;width:100%;height:.18rem;background:rgba(238,243,241,.22)}
+.zbar b{display:block;height:100%;width:0;background:var(--hud)}
+#zoneBox.hot{background:rgba(176,52,20,.9)}
+#zoneBox.out{outline:2px solid var(--hud);outline-offset:1px}
+.ustack{display:flex;flex-direction:column;align-items:center;gap:.4rem;width:max-content;max-width:min(94vw,44rem);margin-top:.15rem}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem}
+.chips:not(:has(p:not([hidden]))){display:none}
+.chip{margin:0;display:flex;align-items:center;gap:.4rem;padding:.2rem .7rem .2rem .45rem;background:var(--pane);border-left:3px solid var(--hud);font-size:var(--t2);font-weight:700;white-space:nowrap}
+.chip svg{width:1.15rem;height:1.15rem}
+.chip b{font-size:var(--t1);font-weight:700;color:var(--dim)}
+.chip.hot{background:var(--hud);color:var(--ink);border-left-color:var(--ember)}
+.chip.hot b{color:var(--ink)}
+.alerts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:.25rem}
+.alerts:empty{display:none}
+.alerts li{display:flex;align-items:center;gap:.5rem;max-width:100%;box-sizing:border-box;padding:.28rem .9rem .28rem .6rem;background:var(--pane);border-left:3px solid var(--amber);font-size:var(--t2);animation:slidein .22s ease-out}
+.alerts li svg{flex:none;width:1.2rem;height:1.2rem;color:var(--amber)}
+.alerts b{font-size:var(--t3);font-weight:800;white-space:nowrap}
+.alerts span{font-weight:600;color:var(--dim)}
+.alerts li+li{border-left-style:dashed}
+@keyframes slidein{from{opacity:0;transform:translateY(-.4rem)}}
+#banner{text-align:center;opacity:0;transform:translateY(.4rem);transition:opacity .3s,transform .3s;text-shadow:var(--halo);margin-top:.9rem}
+#banner.on{opacity:1;transform:none}
+#banner b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,4.6vw,3.2rem);line-height:1.05}
+#banner span{display:block;margin-top:.3rem;font-size:var(--t3);font-weight:700}
+#downBox{display:flex;flex-direction:column;align-items:center;gap:.4rem;text-align:center;text-shadow:var(--halo)}
+#downBox b{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,4vw,2.6rem);color:var(--bad-soft);line-height:1}
+#downBox span,#revBox span{font-size:var(--t2);font-weight:700}
+#revBox{display:flex;flex-direction:column;align-items:center;gap:.3rem;padding:.3rem .8rem .4rem;background:var(--pane);text-shadow:var(--halo)}
+.dbar{display:block;width:min(16rem,60vw);height:.5rem;background:rgba(10,18,22,.6);border:1px solid rgba(238,243,241,.5)}
+.dbar u{display:block;height:100%;background:var(--danger)}
+#revBox .dbar u{background:var(--ok)}
+
+/* 오른쪽 위: 점수와 처치 소식 */
+.h-right{display:flex;flex-direction:column;align-items:flex-end;gap:.4rem;min-width:0;justify-self:end}
+.score{display:flex;background:var(--pane)}
+.score p{margin:0;padding:.2rem .7rem;display:flex;align-items:baseline;gap:.35rem}
+.score p+p{border-left:1px solid var(--line)}
+.score b{font-family:var(--num);font-size:var(--t3);font-weight:700}
+.score span{font-size:var(--t1);font-weight:700;color:var(--dim);white-space:nowrap}
+#feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:.2rem;font-size:var(--t1);font-weight:700;max-width:min(100%,26rem)}
+#feed li{display:flex;align-items:center;gap:.45rem;padding:.16rem .55rem;max-width:100%;box-sizing:border-box;background:var(--pane);border-right:3px solid transparent;transition:opacity .45s}
+#feed li span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#feed li.kill,#feed li.knock{border-right-color:var(--amber);background:rgba(10,18,22,.82);font-size:var(--t2)}
+#feed li.dead{border-right-color:var(--danger);border-right-style:double;border-right-width:5px;font-size:var(--t2)}
+#feed li.bye{opacity:0}
+#feed .fw{flex:none;font-style:normal;display:inline-flex}
+#feed .fw svg{display:block;width:3rem;height:1.05rem}
+#feed .fw.kn svg{width:.85rem;height:.85rem}
+#feed .mt::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:.35em;border-radius:50%;background:var(--steel);box-shadow:0 0 0 1px var(--hud);vertical-align:.1em}
+
+/* 조준선 */
+#cross{position:fixed;left:50%;top:50%;width:0;height:0;--gap:7px;--k:1;--w:2px;--c:var(--hud)}      /* --k 크기, --w 굵기, --c 색(설정). 어두운 테두리가 있어 눈밭과 하늘에서도 보인다 */
+#cross i,#cross u{position:absolute;background:var(--c);box-shadow:0 0 0 1px rgba(10,18,22,.72)}
+#cross i:nth-child(1){width:var(--w);height:calc(8px*var(--k));left:calc(var(--w)/-2);top:calc(-8px*var(--k) - var(--gap))}
+#cross i:nth-child(2){width:var(--w);height:calc(8px*var(--k));left:calc(var(--w)/-2);top:var(--gap)}
+#cross i:nth-child(3){height:var(--w);width:calc(8px*var(--k));top:calc(var(--w)/-2);left:calc(-8px*var(--k) - var(--gap))}
+#cross i:nth-child(4){height:var(--w);width:calc(8px*var(--k));top:calc(var(--w)/-2);left:var(--gap)}
+#cross u{display:block;width:var(--w);height:var(--w);left:calc(var(--w)/-2);top:calc(var(--w)/-2);border-radius:50%}
+#cross[data-shape=open] u{display:none}
+#cross[data-shape=dot] i{display:none}
+#cross[data-shape=dot] u{--d:calc(2px*var(--k) + 1.5*var(--w));width:var(--d);height:var(--d);left:calc(var(--d)/-2);top:calc(var(--d)/-2)}
+#cross[data-shape=ring] i{display:none}
+#cross[data-shape=ring]::after{content:"";position:absolute;inset:calc(-1*var(--gap) - 3px*var(--k));border:var(--w) solid var(--c);border-radius:50%;box-shadow:0 0 0 1px rgba(10,18,22,.72),inset 0 0 0 1px rgba(10,18,22,.72)}
+/* 명중 표시: 색 말고 모양으로 갈린다. 몸은 작은 X, 팔다리는 바깥쪽 짧은 눈금, 머리는 굵은 X와 위쪽 마름모, 방탄 파손은 갈라진 방패, 처치는 큰 X와 고리 */
+.hmk{position:fixed;left:50%;top:50%;width:0;height:0}
+.hmk span{position:absolute;left:-2.25rem;top:-2.25rem;width:4.5rem;height:4.5rem;opacity:0;color:var(--hud);will-change:opacity,transform}
+.hmk svg{display:block;width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hmk .mh{color:var(--amber)}.hmk .ma{color:#cfe6ff}.hmk .mk{color:var(--danger)}
+/* 맞은 방향: 가운데를 두른 조각과 바깥을 가리키는 세모. 많이 다칠수록 넓고 굵다 */
+.darc{position:fixed;left:50%;top:50%;width:19rem;height:19rem;margin:-9.5rem 0 0 -9.5rem;opacity:0;color:var(--foe);will-change:opacity,transform}
+#hud.down .darc{width:13rem;height:13rem;margin:-6.5rem 0 0 -6.5rem}      /* 기절했을 때: 위쪽의 '기절했다' 글을 가리지 않게 */
+.darc svg{display:block;width:100%;height:100%}
+.darc circle{fill:none;stroke:currentColor}
+.darc circle.dk{stroke:rgba(10,18,22,.75)}
+.darc path{fill:currentColor;stroke:rgba(10,18,22,.75);stroke-width:1.5;paint-order:stroke}
+/* 가장자리: 체력이 적을 때 천천히 어두워졌다 옅어진다. 방탄이 부서지면 한 번 번쩍인다. 불 위에 있으면 빗금 진 테가 둘린다. 섬광에는 화면이 옅게 덮인다 */
+.lowv,.edgef,.burnv,.blindv{position:fixed;inset:0;z-index:-1;opacity:0}
+.lowv{background:radial-gradient(ellipse at center,rgba(70,14,4,0) 52%,rgba(92,20,4,.5) 82%,rgba(40,6,2,.82) 100%);transition:opacity .4s}
+#hud.lowhp .lowv{opacity:.7;animation:lowpulse 1.8s ease-in-out infinite}
+@keyframes lowpulse{0%,100%{opacity:.5}50%{opacity:.95}}
+.edgef{box-shadow:inset 0 0 0 .35rem rgba(226,241,255,.95),inset 0 0 5.5rem rgba(170,210,255,.7)}
+.burnv{border:.55rem solid;border-image:repeating-linear-gradient(115deg,#ffb347 0 .8rem,rgba(120,30,6,.85) .8rem 1.6rem) 12;box-shadow:inset 0 0 6rem rgba(242,84,45,.6);transition:opacity .2s}
+.burnv.on{opacity:.85}
+.blindv{background:radial-gradient(circle at center,#eef1ec 30%,#cfd6d2 100%)}
+#hud.down::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,rgba(60,8,4,0) 42%,rgba(90,14,8,.6) 100%)}
+
+/* 아래 더미: 조준선 아래에서 화면 끝까지. 처치 확인은 자리가 정해져 있고 나머지는 그 밑으로 쌓인다 */
+.lstack{position:fixed;left:50%;top:calc(50% + 4.2rem);bottom:var(--pb);transform:translateX(-50%);width:max-content;max-width:min(92vw,40rem);display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.lgap{flex:1 1 0;min-height:0}
+.klane{flex:none;height:3.3rem;display:flex;align-items:flex-start;justify-content:center}
+#killCard{opacity:0;display:grid;justify-items:center;gap:.1rem;text-align:center;white-space:nowrap;line-height:1.25;text-shadow:var(--halo)}
+#killCard b{font-size:var(--t3);font-weight:800;padding:0 .7rem;border-inline:3px solid var(--amber)}
+#killCard span{font-size:var(--t1);font-weight:700}
+#killCard i{font-style:normal;font-family:var(--num);font-size:var(--t1);font-weight:700;padding:0 .5rem;background:var(--hud);color:var(--ink);text-shadow:none}
+#killCard span:empty,#killCard i:empty{display:none}
+#hint{margin:0;padding:.24rem .8rem;font-size:var(--t2);font-weight:700;white-space:nowrap;background:var(--pane)}
+#hint:empty{display:none}
+#hint kbd{margin-right:.1rem}
+/* 무기 바꾸기: 막대는 바꿀 총, 세로 금은 지금 총 */
+#swapBox{padding:.4rem .8rem .45rem;background:rgba(10,18,22,.78);border-top:2px solid var(--amber);min-width:15.5rem}
+#swapBox p{margin:0;display:flex;align-items:center;gap:.45rem;font-size:var(--t2);font-weight:700;white-space:nowrap}
+#swapBox p b{font-size:var(--t3);font-weight:800;margin-left:.2rem}
+#swapBox p i{font-style:normal;color:var(--amber)}
+#swapBox p span{color:var(--dim)}
+.cmp{margin-top:.35rem;display:grid;gap:.15rem}
+.cmp>div{display:grid;grid-template-columns:3.1rem minmax(5rem,1fr) 2.6rem 3.2rem;gap:.5rem;align-items:center;font-size:var(--t1);font-weight:700}
+.cmp>div>span:first-child{color:var(--dim)}
+.cbar{position:relative;height:.42rem;background:rgba(238,243,241,.18)}
+.cbar i{display:block;height:100%;background:var(--hud)}
+.cbar u{position:absolute;top:-.18rem;bottom:-.18rem;width:2px;margin-left:-1px;background:var(--amber);box-shadow:0 0 0 1px #0c1418}
+.cmp b{font-family:var(--num);text-align:right}
+.cmp em{font-style:normal;font-family:var(--num);font-size:max(.7rem,11.5px);color:var(--dim)}
+.cmp em.up{color:var(--hud)}
+#swapBox.slim .cmp{display:none}
+/* 줍기·짧은 알림 */
+.notes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:.2rem;font-size:var(--t2);font-weight:700}
+.notes:empty{display:none}
+.notes li{display:flex;align-items:center;gap:.4rem;padding:.14rem .7rem;background:var(--pane);white-space:nowrap;transition:opacity .35s;animation:slidein .16s ease-out}
+.notes i{display:inline-flex}
+.notes svg{width:1.05rem;height:1.05rem}
+.notes li.bad{background:var(--hud);color:var(--ink)}
+.notes li.bye{opacity:0}
+/* 치료는 고리, 재장전은 가는 막대 */
+#castBox{display:flex;align-items:center;gap:.6rem;white-space:nowrap}
+#castBox.heal{padding:.25rem .9rem .25rem .3rem;background:rgba(10,18,22,.72);border-radius:2.2rem}
+#castBox.heal .castb{display:none}
+.castr{position:relative;width:2.9rem;height:2.9rem;flex:none}
+.castr>svg{display:block;width:100%;height:100%;transform:rotate(-90deg);fill:none}
+.castr .bg{stroke:rgba(238,243,241,.22);stroke-width:4}
+.castr .fg{stroke:var(--hud);stroke-width:5}
+.castr span{position:absolute;inset:.75rem}
+.castr span svg{display:block;width:100%;height:100%}
+.castt{display:grid;grid-template-columns:auto auto;gap:.05rem .6rem;align-items:baseline}
+.castt b{font-size:var(--t2);font-weight:800}
+.castt i{font-style:normal;font-family:var(--num);font-size:var(--t2);font-weight:700;min-width:3.2em;text-align:right}
+.castt em{grid-column:1/-1;font-style:normal;font-size:var(--t1);font-weight:700;color:var(--dim)}
+#castBox.load{flex-direction:column-reverse;gap:.15rem;text-shadow:var(--halo)}
+#castBox.load .castr,#castBox.load em{display:none}
+#castBox.load .castt b,#castBox.load .castt i{font-size:var(--t1);min-width:0}
+.castb{width:7rem;height:.26rem;background:rgba(10,18,22,.65);box-shadow:0 0 0 1px rgba(238,243,241,.35)}
+.castb i{display:block;height:100%;width:0;background:var(--hud)}
+/* 근처 물자: 저절로 집는 것은 밝고 왼쪽에 굵은 띠, 집지 않는 것은 흐리고 띠가 점선 */
+#nearLoot{list-style:none;margin:0;padding:0;position:fixed;left:calc(50% + 11rem);top:43%;width:16rem;display:grid;gap:.2rem;font-size:var(--t1)}
+#nearLoot li{display:grid;grid-template-columns:1.2rem auto minmax(0,1fr);gap:.45rem;align-items:center;padding:.16rem .55rem;background:var(--pane);border-left:3px dashed rgba(238,243,241,.6);color:var(--dim);width:fit-content;max-width:100%;box-sizing:border-box}
+#nearLoot li.take{color:var(--hud);background:rgba(10,18,22,.78);border-left:3px solid var(--hud)}
+#nearLoot span svg{display:block;width:1.2rem;height:1.2rem}
+#nearLoot b{font-size:var(--t2);font-weight:800;white-space:nowrap}
+#nearLoot i{font-style:normal;font-weight:600;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nearLoot i:empty{display:none}
+
+/* 비행선·강하 계기, 차 계기 */
+.bpanel{display:grid;justify-items:center}
+.fly,.drv{background:var(--pane)}
+.fly{padding:.5rem .9rem .55rem;display:grid;gap:.4rem;justify-items:center;min-width:19rem}
+.fgo{margin:0;font-size:var(--t3);font-weight:800;color:var(--dim);white-space:nowrap}
+.fgo.go{color:var(--hud)}
+.fgo.go kbd{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+.fpath{position:relative;width:100%;height:1.5rem}
+.fpath::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:repeating-linear-gradient(90deg,rgba(238,243,241,.55) 0 .35rem,transparent .35rem .6rem)}
+.fl{position:absolute;top:50%;height:.5rem;margin-top:-.25rem;background:rgba(238,243,241,.5)}
+.fc{position:absolute;top:.2rem;bottom:.2rem;width:2px;margin-left:-1px;background:var(--amber)}
+.fs{position:absolute;top:50%;width:1.7rem;height:1.7rem;margin:-.85rem 0 0 -.85rem;transition:left .1s linear;filter:drop-shadow(0 0 2px #0c1418)}
+.fs svg{display:block;width:100%;height:100%;transform:scaleX(1)}
+.prow{display:flex;gap:1.2rem}
+.pn{display:grid;justify-items:center;line-height:1.25}
+.pn b{font-family:var(--num);font-size:var(--t3);font-weight:700;white-space:nowrap}
+.pn i{font-style:normal;font-size:var(--t1);font-weight:700;color:var(--dim);white-space:nowrap}
+.fwho{margin:0;font-size:var(--t1);font-weight:700;color:var(--dim);max-width:24rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.drv{padding:.4rem 1rem .45rem;display:flex;align-items:center;gap:1.1rem}
+.dsp{margin:0;display:grid;justify-items:end;line-height:1.05;min-width:4.2rem}
+.dsp b{font-family:var(--num);font-size:var(--t5);font-weight:700}
+.dsp i{font-style:normal;font-size:var(--t1);font-weight:700;color:var(--dim)}
+.dbars{display:grid;gap:.22rem;width:11rem}
+.dbars p{margin:0}
+.dbars>p:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;font-size:var(--t2)}
+.dbars>p:first-child span{font-size:var(--t1);font-weight:700;color:var(--dim)}
+.dbr{display:grid;grid-template-columns:1.1rem minmax(0,1fr) 2.7rem;gap:.45rem;align-items:center}
+.dbr svg{display:block;width:1.1rem;height:1.1rem}
+.dbr span{height:.42rem;background:rgba(238,243,241,.2)}
+.dbr i{display:block;height:100%;background:var(--hud)}
+.dbr em{font-style:normal;font-family:var(--num);font-size:var(--t1);text-align:right}
+.dbr.low{color:var(--bad-soft)}
+.dbr.low i{background:repeating-linear-gradient(115deg,var(--danger) 0 .3rem,rgba(10,18,22,.4) .3rem .45rem)}
+
+/* 왼쪽 아래: 몸 상태. 다치지도 닳지도 않았으면 흐려진다 */
+.vitals{width:18.5rem;box-sizing:border-box;padding:.5rem .65rem .55rem;display:flex;flex-direction:column;gap:.38rem;background:var(--pane);transition:background .6s}
+.vitals.hurt{box-shadow:0 0 0 2px var(--danger)}
+.hprow,.itcs,.wslots li{transition:opacity .5s}
+.gear{display:flex;gap:.9rem}
+.gear:not(:has(.gearc:not([hidden]))){display:none}
+.gearc{display:flex;align-items:center;gap:.4rem}
+.gic{position:relative;flex:none;width:1.5rem;height:1.5rem}
+.gic>span:first-child svg{display:block;width:1.5rem;height:1.5rem}
+.glv{position:absolute;right:-.3rem;bottom:-.2rem;min-width:.85rem;padding:0 .12rem;box-sizing:border-box;text-align:center;font-family:var(--num);font-size:max(.7rem,11.5px);line-height:1.15;background:var(--hud);color:var(--ink)}
+.gcrk{position:absolute;inset:-.1rem;display:none}
+.gcrk path{fill:none;stroke:#0c1418;stroke-width:3.2;stroke-linejoin:miter}
+.gearc.broke .gcrk{display:block}
+.gearc.broke{outline:2px dashed var(--hud);outline-offset:3px}
+.gearc .gbar{width:3.1rem;height:.32rem;background:rgba(238,243,241,.2)}      /* .gearc 안에서만: 결과 창과 전적의 피해 막대도 .gbar라는 이름을 쓴다(style.css) */
+.gearc .gbar i{display:block;height:100%;width:0;background:var(--steel)}
+.gearc.worn .gbar{outline:1px solid var(--hud);outline-offset:1px}
+.gearc.broke .gbar{display:none}
+.gnum{font-family:var(--num);font-size:var(--t1);font-weight:600;white-space:nowrap}
+.hprow{display:grid;grid-template-columns:1.6rem minmax(0,1fr) 2.5rem;gap:.5rem;align-items:center}
+.stance{display:block;transition:transform .15s}
+.stance svg{display:block;width:1.6rem;height:1.6rem}
+.stance.idle{opacity:.5}
+.hpbars{display:grid;gap:.22rem}
+.hpn{font-family:var(--num);font-size:var(--t4);font-weight:700;line-height:1;text-align:right}
+.bar{position:relative;height:.95rem;background:rgba(238,243,241,.18);overflow:hidden;-webkit-mask:repeating-linear-gradient(90deg,#000 0 calc(25% - 2px),transparent calc(25% - 2px) 25%);mask:repeating-linear-gradient(90deg,#000 0 calc(25% - 2px),transparent calc(25% - 2px) 25%)}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:100%;background:var(--hud);transition:width .15s}
+.bar i.ghost{background:repeating-linear-gradient(115deg,var(--hud) 0 2px,rgba(238,243,241,.25) 2px 5px)}
+.bar.hp i.mid{background:var(--warn)}
+.bar.hp i.low{background:var(--danger);animation:lowhp .8s steps(2,jump-none) infinite}
+@keyframes lowhp{50%{opacity:.5}}
+.bbar{position:relative;height:.34rem;background:rgba(238,243,241,.18)}
+.bbar i{display:block;position:relative;height:100%;width:0;overflow:hidden;background:var(--amber);transition:width .15s}
+.bbar i::after{content:"";position:absolute;inset:0 0 0 -1rem;opacity:0;background:repeating-linear-gradient(115deg,rgba(10,18,22,.55) 0 .25rem,transparent .25rem .5rem);background-size:1rem 100%}
+.bbar.run i::after{opacity:1;animation:bstrun .7s linear infinite}
+@keyframes bstrun{to{transform:translateX(1rem)}}
+.bbar u{position:absolute;left:60%;top:-.12rem;bottom:-.12rem;width:2px;margin-left:-1px;background:rgba(238,243,241,.75)}
+.bbar.hi u{background:var(--ink);box-shadow:0 0 0 1px var(--hud)}
+.fbar{display:flex;align-items:center;gap:.45rem;font-size:max(.7rem,11.5px);font-weight:700;line-height:1;color:var(--dim)}
+.fbar em{flex:1;height:.26rem;background:rgba(238,243,241,.18)}
+.fbar i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--hud) 0 .3rem,transparent .3rem .4rem)}
+.istrip{display:flex;gap:.4rem;justify-content:space-between}
+.istrip:not(:has(.itcs:not([hidden]))){display:none}
+.itcs{display:flex;align-items:center;gap:.04rem;min-width:0}
+.itcs.dim{opacity:.5}
+.gkey{margin-right:.15rem}
+.itc{position:relative;display:flex;align-items:center;gap:.1rem;height:1.6rem;box-sizing:border-box;padding:.05rem .16rem 0 .1rem;border-bottom:2px solid transparent}      /* 수는 그림 옆에 적는다: 두 자리가 되어도 그림에 닿지 않는다 */
+.itc svg{display:block;flex:none;width:1.15rem;height:1.15rem}
+.itc b{font-family:var(--num);font-size:var(--t1);font-weight:700;line-height:1}
+#hud .itc kbd{display:none}
+.itc.off{opacity:.34}
+.itc.sel{background:var(--hud);color:var(--ink);border-bottom-color:var(--amber)}
+
+/* 오른쪽 아래: 든 무기 한 줄, 탄약 한 줄, 네 칸 */
+.weapon{width:19rem;box-sizing:border-box;padding:.5rem .65rem .55rem;display:flex;flex-direction:column;gap:.3rem;align-items:stretch;background:var(--pane)}
+.wtop{margin:0;display:flex;align-items:center;justify-content:flex-end;gap:.55rem;min-height:1.35rem}
+.wname{font-size:var(--t3);font-weight:800;white-space:nowrap}
+.wmode{display:flex;align-items:center;gap:.35rem;font-size:var(--t1);font-weight:700;color:var(--dim);white-space:nowrap}
+.mg{display:inline-flex;gap:2px}
+.mg u{width:3px;height:.6rem;background:var(--hud)}
+.attrow{display:flex;gap:.2rem;margin-right:auto}
+.attrow svg{display:block;width:1.15rem;height:1.15rem;opacity:.85}
+.ammo{margin:0;display:flex;align-items:baseline;justify-content:flex-end;gap:.5rem;font-family:var(--num);line-height:1}
+.ammo>b{font-size:var(--t5);font-weight:700}
+.ammo>b.empty{color:var(--danger)}
+.ammo>b.low{animation:maglow 1s steps(1,end) infinite}
+@keyframes maglow{0%{opacity:1}60%{opacity:.35}}
+.ares{font-size:var(--t3);font-weight:600;color:var(--dim)}
+.ares::before{content:"/ "}
+.atype{display:inline-flex;align-items:center;gap:.25rem;align-self:center;font-family:var(--body);font-size:var(--t1);font-weight:700;color:var(--dim);white-space:nowrap}
+.atype svg{width:1.1rem;height:1.1rem;color:var(--hud)}
+.atype i{font-style:normal}
+.wlow{margin-right:auto;align-self:center;font-style:normal;font-family:var(--body);font-size:var(--t1);font-weight:800;line-height:1.35;padding:.08rem .45rem;background:var(--hud);color:var(--ink);white-space:nowrap}
+.wlow:empty{display:none}
+.mbar{display:block;height:.22rem;background:rgba(238,243,241,.2)}
+.mbar i{display:block;height:100%;margin-left:auto;width:0;background:var(--hud)}
+.mbar i.low{background:repeating-linear-gradient(90deg,var(--danger) 0 .3rem,transparent .3rem .45rem)}
+.mbar i.re{margin-left:0;background:repeating-linear-gradient(115deg,var(--amber) 0 .3rem,rgba(226,181,60,.4) .3rem .5rem)}
+.wslots{list-style:none;margin:.15rem 0 0;padding:0;display:grid;grid-template-columns:1.3fr 1.3fr 1fr 1fr;gap:.25rem}
+.wslots li{position:relative;height:2.15rem;display:grid;place-items:center;background:rgba(10,18,22,.45);border:1px solid rgba(238,243,241,.22);min-width:0}
+.wslots .gunsv{display:block;width:3.5rem;height:1.5rem;margin-top:.3rem}
+.wslots li:nth-child(n+3) .gunsv{width:2.7rem}
+.wslots li>kbd{position:absolute;left:0;top:0;font-size:max(.7rem,11.5px);line-height:1.3;border:0;border-radius:0;background:none;color:var(--dim)}
+.wslots li>b{position:absolute;right:.25rem;top:.1rem;font-family:var(--num);font-size:max(.7rem,11.5px);font-weight:600;color:var(--dim)}
+.wslots li.none{border-style:dashed;background:none}
+.wslots li.cur{background:var(--hud);color:var(--ink);border-color:var(--hud);box-shadow:inset 0 -3px 0 var(--amber)}
+.wslots li.cur>kbd{color:var(--ink)}
+.wslots.dim li.have{opacity:.62}
+.wslots.dim li.none{opacity:.3}
+.gunsv .gc{fill:rgba(10,18,22,.62)}
+.gunsv .ga{fill:var(--ember)}
+.wslots li.cur .gc{fill:rgba(238,243,241,.6)}
+/* 다른 파일이 그리는 표시와 자리 맞추기: 던지기 쪽지는 아래 더미 안에, 비행 표시(#fl)가 떠 있으면 알림은 항로 막대 밑으로 */
+#hud .lstack #thInfo{position:static;transform:none;font-size:var(--t1);line-height:1.45;text-shadow:var(--halo)}
+#hud .lstack #thInfo b{font-size:var(--t3);letter-spacing:0}#hud .lstack #thInfo small{font-size:var(--t1)}
+#hud.flx.ride .ustack{margin-top:4.4rem}
+#hud.flx .weapon,#hud.flx .vitals{opacity:.3;transition:opacity .4s}
+/* 가방·돌림판·큰 지도·비행선: 그때 쓸모없는 것은 비켜 준다 */
+#hud.bag>.h-top,#hud.bag>.h-bottom,#hud.bag>.lstack,#hud.bag>#nearLoot,#hud.bag>#touch{visibility:hidden}
+#hud.ride .weapon,#hud.ride .vitals{opacity:.25;transition:opacity .4s}#hud.down .weapon{opacity:0;transition:opacity .4s}
+#hud.wheelman .weapon{opacity:0;transition:opacity .4s}      /* 운전하는 동안에는 쏠 수 없다: 속도와 연료만 남긴다 */
+#hud.down #nearLoot,#hud.ride #nearLoot,#hud.down .istrip{visibility:hidden}
+/* 큰 지도가 구역 시계를 가리므로 무기판 위로 옮긴다 */
+@media (min-width:1000px){#hud.bigm #zoneBox{position:fixed;right:var(--pr);bottom:calc(var(--pb) + 9.6rem)}}
+#hud.wheel #nearLoot,#hud.wheel .lstack{visibility:hidden}
+#hud.bigm .lstack,#hud.bigm #nearLoot,#hud.bigm .ustack{visibility:hidden}
+#hud.won>*{visibility:hidden}
+
+/* 돌림판 */
+#wheel{position:fixed;inset:0;display:grid;place-items:center;color:var(--hud);background:radial-gradient(circle at center,rgba(10,18,22,.5) 0,rgba(10,18,22,.42) 14rem,rgba(10,18,22,0) 24rem);touch-action:none;user-select:none;-webkit-user-select:none}
+.wring{position:relative;width:min(23rem,88vh);aspect-ratio:1;font-size:min(1rem,3.9vh)}
+.wsvg svg{position:absolute;inset:0;width:100%;height:100%}
+.wsvg path{fill:rgba(10,18,22,.78);stroke:rgba(238,243,241,.3);stroke-width:1.4}
+.wsvg path.no{fill:rgba(10,18,22,.5);stroke-dasharray:5 5}
+.wsvg path.on{fill:var(--hud);stroke:var(--hud)}
+.wsvg .wtick{fill:var(--amber);stroke:#0c1418}
+.wl{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:.1em;pointer-events:none;text-align:center;white-space:nowrap}
+.wl svg{width:2em;height:2em}
+.wl img{display:block;width:2.2em;height:2.2em}
+.wl b{font-size:.86em;font-weight:800;max-width:6em;white-space:normal;word-break:keep-all;line-height:1.2}
+.wl span{font-family:var(--num);font-size:.72em;font-weight:700;color:var(--dim)}
+.wl.on,.wl.on span{color:var(--ink)}
+.wl.no{opacity:.45}
+.wmid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:9em;display:grid;justify-items:center;gap:.25em;text-align:center;text-shadow:var(--halo);line-height:1.3}
+.wmid b{font-size:1.05em;font-weight:800}
+.wmid span{font-size:.76em;font-weight:700;word-break:keep-all}
+.wmid i{font-style:normal;font-size:.72em;font-weight:700;color:var(--dim)}
+.wmid i:empty,.wmid span:empty{display:none}
+
+/* 터치 단추: 오른손 자리에 한 격자. 발사는 크고 둥글게, 나머지는 그림과 이름 */
+#touch{display:none;position:fixed;right:var(--pr);bottom:var(--pb);pointer-events:auto;--tb:calc(3.1rem*var(--touch,1));grid-template-columns:repeat(4,var(--tb));grid-auto-rows:var(--tb);gap:.35rem;
+  grid-template-areas:"ping bag map use" "nade kind rel aim" "med low fire fire" "swap jump fire fire"}
+@media (pointer:coarse){#touch{display:grid}}
+#touch .trow{display:contents}
+#touch button{box-sizing:border-box;min-width:0;padding:0;border-radius:.6rem;border:1px solid rgba(238,243,241,.5);background:rgba(10,18,22,.55);color:var(--hud);font-size:max(.7rem,11.5px);font-weight:800;line-height:1.15;display:grid;place-content:center;justify-items:center;gap:.1rem;touch-action:none;user-select:none;-webkit-user-select:none}
+#touch button svg{width:1.35rem;height:1.35rem}
+#touch button{white-space:nowrap;letter-spacing:-.04em}
+#touch button:active,#touch button.on{background:var(--hud);color:var(--ink)}
+#touch button.off{opacity:.4}
+#touch button.lit{border:2px solid var(--amber)}
+#touch #tFire{grid-area:fire;border-radius:50%;border:2px solid #fff;background:rgba(242,84,45,.86);color:#fff;font-size:1rem}
+#touch #tFire:active{background:#fff;color:#8a2408}
+
+/* 큰 지도·점수판·관전 */
+#bigmap,#board{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;padding:16px}
+.boardin{background:rgba(10,18,22,.84);border:1px solid rgba(238,243,241,.25);color:var(--hud);padding:16px 20px;width:min(28.75rem,100%);max-height:80vh;overflow:auto;backdrop-filter:blur(6px)}
+.boardin h2{margin:0 0 8px;font-family:var(--num);font-size:.72rem;letter-spacing:.12em;color:rgba(238,243,241,.7)}
+.boardin table{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.boardin th{font-size:.66rem;letter-spacing:.1em;text-align:left;color:rgba(238,243,241,.6);padding:2px 6px;border-bottom:1px solid rgba(238,243,241,.25)}
+.boardin td{padding:3px 6px}
+.boardin tr.me td{color:var(--amber);font-weight:800}
+.boardin tr.dead td{opacity:.45}
+.boardin td:last-child,.boardin th:last-child{text-align:right}
+#spec{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%);display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;
+  background:var(--chart);color:var(--ink);padding:10px 12px;box-shadow:0 12px 40px rgba(0,0,0,.45);max-width:calc(100% - 32px)}
+#spec p{margin:0 6px;display:flex;flex-direction:column;align-items:center;min-width:110px}
+#spec span{font-family:var(--num);font-size:.66rem;letter-spacing:.1em;color:var(--ink-soft)}
+#spec b{font-size:1.05rem}
+#spec .btn{padding:.5em .9em;font-size:.88rem}
+#bigmap canvas{width:min(78vmin,620px);height:auto;aspect-ratio:1;border:3px solid var(--hud);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+/* 큰 지도 아래의 표식 설명: 표식을 색이 아니라 모양으로 읽게 했으므로 뜻을 바로 곁에 적어 둔다 */
+.bigbox{display:flex;flex-direction:column;align-items:center;gap:6px}
+.maplegend{list-style:none;margin:0;padding:5px 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:3px 14px;width:calc(min(78vmin,620px) + 6px);box-sizing:border-box;background:var(--shade);border:1px solid rgba(238,243,241,.16);color:var(--hud);font-size:.72rem;font-weight:700;backdrop-filter:blur(5px)}
+.maplegend li{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.maplegend svg{flex:none;width:14px;height:14px;stroke:#eef3f1;stroke-width:1.3;stroke-linejoin:round}
+.maplegend .lg-storm{fill:rgba(242,84,45,.45)}.maplegend .lg-next{fill:none;stroke-width:1.8;stroke-dasharray:3 2.2}
+.boardin tr.sq td{padding-top:9px;font-family:var(--num);font-size:.66rem;letter-spacing:.1em;color:rgba(238,243,241,.6);border-bottom:1px solid rgba(238,243,241,.18)}
+.boardin tr.sq.mine td{color:#7cc0ff}
+.boardin tr.down td:nth-child(2){color:var(--bad-soft)}
+
+/* deck roster (waiting room / practice range): replaces the score and feed column */
+#room{position:fixed;right:max(16px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 12px);width:min(18.5rem,48vw);display:flex;flex-direction:column;gap:8px;
+  background:rgba(10,18,22,.8);border:1px solid rgba(238,243,241,.22);color:var(--hud);padding:12px 14px;backdrop-filter:blur(6px)}
+#room .eyebrow{color:var(--amber)}
+#roomList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px;font-size:.84rem;max-height:max(32vh,calc(100vh - 19rem));overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(238,243,241,.4) transparent}
+#roomList:empty{display:none}
+#roomList li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:3px 7px;background:rgba(238,243,241,.08);border-left:3px solid rgba(238,243,241,.35)}
+#roomList li.ok{border-left-color:var(--ok)}
+#roomList li.me{color:var(--amber);font-weight:800}
+#roomList li span{min-width:0;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+#roomList li.tut.ok{padding-block:1px;opacity:.72;font-size:.76rem}      /* 훈련 과정에서 마친 일은 접어 둔다 */
+#roomList li b{font-family:var(--num);font-size:max(.7rem,11.5px);font-weight:600;white-space:nowrap}
+#roomState{margin:0;font-size:.82rem;font-weight:700;line-height:1.45}
+#room .btn{padding:.45em .8em;font-size:.84rem;border-color:var(--hud);color:var(--hud)}
+#room .btn.primary{border-color:var(--ember)}
+#room .fine{color:rgba(238,243,241,.72);font-size:.72rem;margin:0}
+#hud.inroom .h-right,#hud.inroom #zoneBox{visibility:hidden}
+
+/* sniper scope (PC): the whole screen becomes the eyepiece — black mask with a round window, mil-dot reticle, range readout */
+#scope{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 0,transparent 43.5vmin,rgba(0,0,0,.94) 45vmin,#000 47vmin)}
+#scope svg{position:absolute;left:50%;top:50%;width:90vmin;height:90vmin;transform:translate(-50%,-50%)}
+#scope p{position:absolute;left:50%;top:calc(50% + 31vmin);transform:translateX(-50%);margin:0;padding:1px 9px;font-family:var(--num);font-size:.8rem;font-variant-numeric:tabular-nums;color:#0c1114;background:rgba(238,243,241,.6)}
+
+/* ── 화면 크기에 맞추기 ── */
+/* 넓지 않은 창: 두 판을 조금 줄이고, 근처 물자는 조준선에 더 가까이 */
+@media (max-width:1100px){.vitals{width:15.5rem}.itc{padding-inline:.04rem .08rem}.itc svg{width:1.05rem;height:1.05rem}.gkey{margin-right:.05rem}.weapon{width:16.5rem}.wslots .gunsv{width:2.9rem}.wslots li:nth-child(n+3) .gunsv{width:2.3rem}#nearLoot{left:calc(50% + 7rem);width:12rem}.h-mid{width:min(30rem,44vw)}}
+/* 낮은 화면: 가운데 자리를 아낀다(자리 수는 hud.js의 fit과 같게) */
+@media (max-height:640px){.lstack{top:calc(50% + 3.6rem);gap:.3rem}.klane{height:2.9rem}.fwho{display:none}.fly{gap:.25rem;padding-block:.35rem}#banner{margin-top:.3rem}#banner b{font-size:1.8rem}}
+/* 터치: 무기판은 단추 격자의 왼쪽에. 칸과 물품은 눌러 쓴다 */
+@media (pointer:coarse){.h-bottom{right:calc(var(--pr) + 2rem + 4*3.1rem*var(--touch,1))}.itc,.wslots li.have,#swapBox,.fgo{pointer-events:auto;touch-action:none}.wslots li{height:2.5rem}#hud .wslots li>kbd,#hud .gkey{display:none}.istrip{gap:.2rem}.itc{height:2.1rem;padding-top:.3rem}
+  #nearLoot{left:auto;right:calc(50% + 5.5rem);justify-items:end;width:11rem}#touch.lie #tSwap{display:none}}
+/* 눕힌 휴대폰: 아래 두 판을 납작하게 하고, 처치 확인은 조준선 위로 옮긴다. 비행선·차에 탄 동안에는 무기판이 자리를 내준다 */
+@media (max-height:480px),(max-width:620px) and (orientation:portrait){#hud{--pt:calc(env(safe-area-inset-top,0px) + .4rem);--pb:calc(env(safe-area-inset-bottom,0px) + .5rem)}
+  .mapbox{width:7.2rem;gap:.2rem}#mini{border-width:1px}.where{padding-inline:.35rem}.where i{display:none}#squadList li{padding:.12rem .35rem .2rem .3rem}
+  .score p{padding:.12rem .42rem;gap:.2rem}.score b{font-size:var(--t2)}.score span{white-space:nowrap}#feed li:nth-last-child(n+3){display:none}#feed{gap:.12rem}
+  #zoneBox{padding:.08rem .6rem .2rem;gap:.1rem}.h-mid{gap:.2rem}.ustack{gap:.2rem;margin-top:0}.alerts li{padding:.12rem .7rem .12rem .5rem}.alerts li+li{display:none}.alerts b{font-size:var(--t2)}#banner{margin-top:.1rem}#banner b{font-size:1.4rem}#banner span{margin-top:0;font-size:var(--t2)}
+  .lstack{top:calc(50% + 1.7rem);bottom:calc(var(--pb) + 5.3rem);gap:.2rem;max-width:21rem}.klane{position:fixed;left:50%;top:-5.6rem;transform:translateX(-50%);height:2.2rem}#killCard span{display:none}
+  .vitals{width:13.5rem;padding:.3rem .45rem .35rem;gap:.2rem;min-height:4.9rem;justify-content:flex-end}.gear{gap:.6rem}.gic,.gic>span:first-child svg{width:1.2rem;height:1.2rem}.gearc .gbar{width:2rem}.hprow{grid-template-columns:1.2rem minmax(0,1fr) 2.1rem;gap:.35rem}.stance svg{width:1.2rem;height:1.2rem}.hpn{font-size:var(--t3)}.bar{height:.7rem}.itc{padding-inline:.06rem;min-width:1.66rem;justify-content:center}.itc svg{width:1rem;height:1rem}.gkey{margin-right:.05rem}.istrip{gap:.2rem}.itcs{gap:.02rem}
+  .weapon{width:14.2rem;padding:.3rem .45rem .35rem;gap:.2rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;min-height:4.9rem}.attrow,.atype i,.wmode span,.wmode kbd{display:none}.wtop{min-height:0;justify-content:flex-start;gap:.35rem}.wname{font-size:var(--t2);overflow:hidden;text-overflow:ellipsis}
+  .ammo{gap:.3rem}.ammo>b{font-size:1.35rem}.ares{font-size:var(--t2)}.wlow{display:none}.mbar,.wslots{grid-column:1/-1}.wslots{margin:0}.wslots li{height:2.2rem}.wslots .gunsv{width:2.6rem}.wslots li:nth-child(n+3) .gunsv{width:2rem}
+  .castr{width:1.9rem;height:1.9rem}.castr span{inset:.5rem}#castBox.heal{padding:.12rem .7rem .12rem .15rem}.castt em{display:none}.drv{padding:.2rem .7rem;gap:.7rem}.dsp b{font-size:1.4rem}.dbars{width:8rem;gap:.1rem}.dbars>p:first-child span{display:none}.fly{min-width:0;padding:.25rem .7rem}.prow{gap:.8rem}.pn b{font-size:var(--t2)}
+  #swapBox{min-width:0;padding:.2rem .6rem}#swapBox p b{font-size:var(--t2)}#nearLoot{width:8.8rem;top:33%}#nearLoot i,#nearLoot li:nth-child(n+4){display:none}#hint{padding:.12rem .6rem}
+  #hud.ride .h-bottom,#hud.car .weapon,#hud.wheel .weapon,#hud.wheel .ustack,#hud.wheel #zoneBox{visibility:hidden}#hud.ride .lstack{bottom:var(--pb)}#hud.car .lstack{bottom:var(--pb)}#downBox{gap:.15rem}#downBox b{font-size:1.4rem}#downBox span{max-width:17rem}#hud.down .klane,#hud:has(#banner.on) .klane,#hud:has(#banner.on) #nearLoot{visibility:hidden}}
+@media (pointer:coarse) and (max-height:480px),(pointer:coarse) and (max-width:620px) and (orientation:portrait){#touch{--tb:calc(2.9rem*var(--touch,1));gap:.3rem}.h-bottom{right:calc(var(--pr) + 1.4rem + 4*2.9rem*var(--touch,1));gap:.4rem}.gear{display:none}.score{margin-right:0}}
+/* 세로로 든 휴대폰: 나침반은 지도 밑의 한 줄로, 아래 두 판은 단추 격자 위로. 큰 글자(1.3배)는 자리가 모자라 경기 중에는 1.1배까지만 키운다(html.ingame은 hud.js) */
+@media (max-width:620px) and (orientation:portrait){html.ingame{font-size:calc(clamp(16px,calc(.4vw + .35vh + 7.5px),20px)*min(var(--ui,1),1.1))}.h-top{grid-template-columns:auto minmax(0,1fr);gap:.4rem}.h-mid{grid-column:1/-1;grid-row:2;width:100%}.where i{display:none}
+  .h-bottom{gap:.35rem;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.h-bottom{align-items:end}.vitals,.weapon{width:auto;min-width:0}.weapon{gap:.12rem .3rem}.wtop,.ammo{grid-column:1/-1}.wname{flex:1}.score p{padding-inline:.34rem}.istrip{flex-wrap:wrap}.itc svg{width:1rem;height:1rem}.istrip{gap:.1rem}.itcs{gap:0}.wslots .gunsv{width:2.1rem}.wslots li:nth-child(n+3) .gunsv{width:1.6rem}.wslots li>b{display:none}
+  .klane{top:-6rem}#nearLoot{left:var(--pl);right:auto;justify-items:start;top:auto;bottom:calc(50% + 4.1rem)}#nearLoot li:nth-child(n+3){display:none}#hint{white-space:normal;text-align:center}}
+@media (max-width:620px) and (orientation:portrait) and (pointer:coarse){.h-bottom{right:var(--pr);bottom:calc(var(--pb) + 13.1rem)}.lstack{bottom:calc(var(--pb) + 19.9rem)}#hud.ride .lstack{bottom:calc(var(--pb) + 13.1rem)}#hud.car .lstack{bottom:calc(var(--pb) + 19.9rem)}#hud.car:not(.wheelman) .weapon{visibility:visible}
+  #hud.wheelman .lstack{left:auto;right:var(--pr);transform:none;align-items:flex-end;bottom:calc(var(--pb) + 13.1rem)}#hud.wheelman .drv{padding:.2rem .5rem;gap:.45rem}#hud.wheelman .dsp{min-width:2.9rem}#hud.wheelman .dbars{width:5.8rem}}      /* 운전할 때: 계기는 무기판이 있던 자리에 */
+@media (max-height:520px) and (min-aspect-ratio:8/5){html.ingame{font-size:calc(13.5px*min(var(--ui,1),1.18))}}      /* 눕힌 휴대폰의 큰 글자: 분대 판이 아래 판에 닿지 않는 만큼만 */
+/* 비행 중 터치: 쓸 수 있는 단추(핑·배낭·지도)만 아래에 남기고, 두 판은 비행 계기에 자리를 내준다 */
+@media (pointer:coarse){#hud.flx #touch{grid-template-areas:"ping bag map";grid-template-columns:repeat(3,2.9rem)}#hud.flx #touch button:not([data-wheel=ping]):not(#tInv):not(#tMap){display:none}#hud.flx .h-bottom{visibility:hidden}#hud.flx .fl-go{bottom:calc(var(--pb) + 3.6rem)}}
+@media (max-width:620px) and (orientation:portrait){#hud.flx .fl-route{top:calc(var(--pt) + 22rem);width:80vw}#hud.flx .fl-go{bottom:20%}#hud.flx.ride .ustack{margin-top:0}}
+/* 좁은 창의 대기실·훈련장: 오른쪽 안내판이 가운데 알림과 나침반을 가리지 않게 */
+@media (max-width:760px){#hud.inroom #compass{visibility:hidden}#hud.inroom .ustack{position:fixed;left:50%;top:46%;transform:translateX(-50%)}#roomList{max-height:24vh}}
+/* 터치 대기실: 글쇠 안내를 빼고, 눕힌 휴대폰에서는 목록 옆에 단추를 놓아 오른쪽 아래 터치 단추를 덮지 않는다 */
+@media (pointer:coarse){#roomKeys{display:none}}
+@media (pointer:coarse) and (max-height:520px) and (min-aspect-ratio:8/5){
+  #room{display:grid;grid-template-columns:minmax(0,1fr) 8.2rem;grid-template-rows:auto auto minmax(0,1fr);gap:4px 10px;width:min(29rem,49vw);max-height:calc(100vh - 14.8rem);box-sizing:border-box;padding:8px 10px}
+  #room .eyebrow{grid-column:1/-1}
+  #roomList{grid-column:1;grid-row:2/span 2;max-height:none;min-height:0}
+  #room .btn{width:100%;margin:0 0 5px}
+  #hud.inroom .ustack{position:fixed;left:32vw;top:3.9rem;transform:translateX(-50%);width:36vw}      /* 알림은 지도와 대기실 판 사이에 */
+}
+/* ── 차분한 화면 ── 할 일이 없는 표시는 판을 거두고 글씨만 남기거나(rest) 아예 사라진다. 글씨에는 늘 어두운 테가 있어 판이 없어도 흰 하늘에서 읽힌다. 설정 '쓰지 않는 표시 흐리게'를 끄거나 '뚜렷한 화면'을 켜면 그대로 있다 */
+.score,.where,.weapon,.vitals,#zoneBox,.wxchip,.prow,.drv{text-shadow:0 0 2px rgba(10,18,22,.9),0 1px 3px rgba(10,18,22,.7)}
+.wslots li.cur,.itc.sel,.glv,.wlow{text-shadow:none}
+.score,#zoneBox,.where,.weapon,.vitals{transition:background .6s,border-color .6s}
+/* 판을 거둔 글씨는 1px 테를 네 방향으로 둘러 흰 하늘에서도 읽힌다 */
+:is(.score.rest,#zoneBox.rest,.vitals.calm,.weapon.rest){text-shadow:-1px -1px 1px #0a1216,1px -1px 1px #0a1216,-1px 1px 1px #0a1216,1px 1px 1px #0a1216,0 0 4px rgba(10,18,22,.8)}
+:is(.score.rest,#zoneBox.rest,.vitals.calm,.weapon.rest) svg{filter:drop-shadow(0 0 1px #0a1216)}
+.score.rest,#zoneBox.rest,.vitals.calm{background:rgba(10,18,22,calc(var(--pa,.78)*.45))}
+/* 가운데 큰 알림: 흰 구름 앞에서도 읽히게 옆으로 옅어지는 어두운 띠를 깐다 */
+#banner,#downBox{padding:.15rem 2.6rem .3rem;background:linear-gradient(90deg,rgba(10,18,22,0),rgba(10,18,22,.62) 20% 80%,rgba(10,18,22,0));word-break:keep-all;text-wrap:balance}
+.score.rest p+p{border-color:transparent}
+#zoneBox.rest .zbar{display:none}
+.vitals.calm .bar{height:.62rem}.vitals.calm .hpn{font-size:var(--t3)}
+.wtop{transition:opacity .5s}.weapon.rest .wtop{opacity:0;height:0;min-height:0;margin-bottom:-.3rem;overflow:hidden}
+.weapon.rest{background:rgba(10,18,22,calc(var(--pa,.78)*.6))}
+.mapbox .wxchip{position:absolute;right:3px;top:calc(11rem - 1.85rem);background:var(--pane);border-radius:0;font-size:var(--t1);transition:opacity .8s}
+.mapbox .wxchip.rest{opacity:0}
+/* 다른 파일의 하는 중 막대(금고·깡통, 봉화)도 아래 더미의 한 자리에 */
+#hud .lstack #workBar,#hud .lstack #firebar{position:static;transform:none;background:var(--pane);border-radius:0;font-size:var(--t2)}
+/* 뚜렷한 화면: 판은 거의 까맣고 흰 테를 두른다. 흐린 글씨가 없다 */
+html.hicon :is(#hud,#wheel,#inv){--dim:#fff;--line:rgba(255,255,255,.6);--hud:#fff}
+html.hicon :is(.score,#zoneBox,.where,.weapon,.vitals,.drv,.fly,#hint,.notes li,.alerts li,.chip,#feed li,#squadList li,#swapBox,#nearLoot li,#castBox.heal,.wxchip){outline:1px solid rgba(255,255,255,.75);outline-offset:-1px}
+html.hicon :is(#hud,#wheel) kbd{background:#fff;color:#0c1418;border-color:#fff}
+html.hicon #hud .wslots li>kbd{background:none;color:#fff}html.hicon #hud .wslots li.cur>kbd{color:#0c1418}
+html.hicon :is(.wslots li,.itc,.itcs,.stance,.sic){opacity:1!important}
+html.hicon #compass{background:linear-gradient(90deg,transparent,rgba(10,18,22,.75) 14% 86%,transparent)}
+/* 훈련 과정: 낮은 화면에서는 끝낸 것을 감추고 다음 할 일 셋만 */
+@media (max-height:560px),(max-width:620px) and (orientation:portrait){#roomList li.tut.ok,#roomList li.tut:not(.ok)~li.tut:not(.ok)~li.tut:not(.ok)~li.tut:not(.ok){display:none}.mapbox .wxchip{top:calc(7.2rem - 1.7rem)}}
+@media (max-height:480px){.vitals.calm .bar{height:.5rem}.weapon.rest .wtop{opacity:1;height:auto;margin:0}}
+@media (prefers-reduced-motion:reduce){#banner,.bar i,.bbar i,.lowv,.vitals,.hprow,.itcs,.stance{transition:none}.bar.hp i.low,.ammo>b.low,.bbar.run i::after,#hud.lowhp .lowv,.alerts li,.notes li{animation:none}}
+/* 휴대폰: 맞은 쪽 표시는 소리 고리 안쪽에. 분대원의 먼 거리는 둘째 줄 오른쪽에 두어 이름이 잘리지 않게 */
+@media (max-height:480px),(max-width:620px) and (orientation:portrait){.darc,#hud.down .darc{width:11rem;height:11rem;margin:-5.5rem 0 0 -5.5rem}#squadList li{position:relative}#squadList li em{position:absolute;right:.35rem;bottom:.22rem;line-height:1.25}#squadList li:has(em:not(:empty)) .sqx{padding-right:3.4em}.notes li:nth-last-child(n+3){display:none}}
+/* 터치: 차 안과 기절했을 때는 쓸 수 있는 단추만 */
+#touch .tcar{display:none}
+@media (pointer:coarse){#hud.car #touch .tcar{display:grid}
+  #hud.wheelman #touch{grid-template-areas:"ping bag map use" ". . seat view" ". . med horn" ". . brk brk"}#hud.wheelman #touch button:not(.tcar,.t-ping,.t-bag,.t-map,.t-use,.t-med){display:none}
+  #hud.car:not(.wheelman) #touch{grid-template-areas:"ping bag map use" "nade kind rel aim" "med seat fire fire" "view . fire fire"}#hud.car:not(.wheelman) #touch :is(.t-low,.t-swap,.t-jump,.t-horn,.t-brk){display:none}
+  #hud.down #touch button:not(.t-ping,.t-map){display:none}}
+/* 관전: 이름판이 떠 있으면 알림 줄은 그 위로 올린다 */
+#spec:has(.nmspec:not([hidden])) .sp-say{bottom:calc(100% + 18px + min(21rem,80vw)*.22)}

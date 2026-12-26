@@ -1,0 +1,12 @@
+# 줄 끝은 어디서나 LF
+* text=auto eol=lf
+*.jpg binary
+
+# 그림과 그물을 담은 자료 파일: 차이 보기와 언어 통계에서 뺀다
+js/pfrf*.js -diff linguist-generated
+js/pfrp*.js -diff linguist-generated
+js/ppbodyf.js -diff linguist-generated
+js/pfdata.js -diff linguist-generated
+js/pfrmesh.js -diff linguist-generated
+js/pfrh1.js -diff linguist-generated
+js/pfrlong.js -diff linguist-generated

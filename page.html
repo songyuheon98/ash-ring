@@ -1,0 +1,295 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>잿빛 고리</title>
+<meta name="description" content="잿빛 고리 — 브라우저와 VR 헤드셋(메타 퀘스트 3)에서 하는 배틀로얄 1인칭 슈팅 게임. 재오름 섬에 내려 총·방탄조끼·회복 물품을 줍고, 좁혀 오는 재 폭풍과 화산탄 낙하 구역을 피해 마지막까지 살아남는다. 마흔일곱 봇과 겨루는 개인전·분대전·둘이서·재기전, 훈련장, 캐릭터 꾸미기, 전적이 있다. battle royale, FPS, WebXR, VR game, three.js.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gasoek+One&family=Gothic+A1:wght@500;600;700;800&family=Martian+Mono:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hud.css">
+
+<div id="loading" role="status">
+  <div class="ld-in">
+    <div class="ld-isle" aria-hidden="true"></div>
+    <div class="ld-body">
+      <p class="ld-name">잿빛 고리</p>
+      <p class="ld-step" id="ldStep">섬을 준비하는 중</p>
+      <div class="ld-bar" role="progressbar" aria-label="불러오기" aria-valuemin="0" aria-valuemax="100"><i id="ldBar"></i></div>
+      <div class="ld-tips" id="ldTips"></div>
+      <div id="ldFail" hidden><b>게임을 시작하지 못했습니다</b><p id="ldWhy"></p><button type="button" class="btn" id="ldRetry">다시 불러오기</button></div>
+    </div>
+  </div>
+</div>
+
+<canvas id="view" aria-label="재오름 섬 3D 화면"></canvas>
+
+<div id="scope" hidden>
+  <svg viewBox="-50 -50 100 100" aria-hidden="true">
+    <g stroke="#0c1114" fill="none"><path stroke-width=".3" d="M-48 0H-5M5 0H48M0-48V-5M0 5V48"/><path stroke-width="1.2" d="M-48 0H-31M31 0H48M0 31V48"/></g>
+    <g fill="#0c1114"><circle cx="-10" r=".55"/><circle cx="-15" r=".55"/><circle cx="-20" r=".55"/><circle cx="-25" r=".55"/><circle cx="10" r=".55"/><circle cx="15" r=".55"/><circle cx="20" r=".55"/><circle cx="25" r=".55"/>
+      <circle cy="10" r=".55"/><circle cy="15" r=".55"/><circle cy="20" r=".55"/><circle cy="25" r=".55"/><circle cy="-10" r=".55"/><circle cy="-15" r=".55"/></g>
+    <circle r=".5" fill="#f2542d"/>
+  </svg>
+  <p id="scopeRange"></p>
+</div>
+
+<div id="hud" hidden>
+  <div class="h-top">
+    <div class="mapbox">
+      <canvas id="mini" width="352" height="352" aria-label="미니맵"></canvas>
+      <p class="where"><b id="gridRef">C3</b><span id="placeName"></span><i id="clock" title="지금 시각"></i></p>
+      <ul id="squadList" aria-label="우리 분대" hidden></ul>
+    </div>
+    <div class="h-mid">
+      <canvas id="compass" width="840" height="60" aria-label="나침반"></canvas>
+      <div id="zoneBox"><span id="zoneTxt"></span><i class="zbar"><b id="zoneBar"></b></i></div>
+    </div>
+    <div class="h-right">
+      <div class="score">
+        <p id="sqCount" hidden><b id="squads">6</b><span>분대</span></p>
+        <p><b id="alive">16</b><span>생존</span></p>
+        <p><b id="kills">0</b><span>처치</span></p>
+      </div>
+      <ul id="feed" aria-live="polite"></ul>
+    </div>
+  </div>
+
+  <div id="banner" aria-live="polite"><b></b><span></span></div>
+  <div id="cross"><i></i><i></i><i></i><i></i><u></u></div>
+  <p id="hint"></p>
+  <div id="downBox" hidden><b>기절했다</b><i class="dbar"><u id="downBar"></u></i><span id="downTxt"></span></div>
+  <div id="revBox" hidden><span id="revTxt"></span><i class="dbar"><u id="revBar"></u></i></div>
+
+  <div class="h-bottom">
+    <div class="vitals plate">
+      <div class="vrow"><span class="lbl">체력</span><div class="bar hp"><i id="hpBar"></i></div><b id="hpTxt">100</b></div>
+      <div class="vrow"><span class="lbl">방탄</span><div class="bar ar"><i id="arBar"></i></div><b id="arTxt">0</b></div>
+      <div class="vrow"><span class="lbl">추진</span><div class="bar fu"><i id="fuBar"></i></div><b id="fuTxt">100</b></div>
+      <div class="vrow"><span class="lbl">구급</span><div id="meds" class="pips"></div></div>
+      <div class="vrow"><span class="lbl">투척</span><div id="nades" class="pips"></div></div>
+    </div>
+    <div class="weapon plate">
+      <ol id="slots"></ol>
+      <canvas id="wicon" width="300" height="96" aria-hidden="true"></canvas>
+      <p class="wmeta"><span id="wname">권총</span><span id="wmode">단발</span></p>
+      <p class="ammo"><b id="ammoMag">12</b><span id="ammoRes">36</span></p>
+      <div id="magPips" aria-hidden="true"></div>
+      <i class="rbar"><b id="reloadBar"></b></i>
+    </div>
+  </div>
+
+  <div id="touch">
+    <div class="trow"><button id="tMap" type="button">지도</button><button id="tMed" type="button">치료</button><button id="tSwap" type="button">무기</button><button id="tReload" type="button">장전</button><button id="tNade" type="button">투척</button></div>
+    <button id="tFire" type="button">발사</button>
+  </div>
+</div>
+<div id="bigmap" hidden><div class="bigbox"><canvas id="big" width="800" height="800" aria-label="섬 전체 지도"></canvas>
+<ul class="maplegend" aria-label="지도 표식">
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" class="lg-mate"/></svg>분대원</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.4 2h5.2v5.4H18v5.2h-5.4V18H7.4v-5.4H2V7.4h5.4z" class="lg-down"/></svg>기절</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4h15L10 17.5z" class="lg-foe"/></svg>적 발견</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l8.5 15.5h-17z" class="lg-foe"/><path d="M10 7.5v5M10 15v.4" class="lg-bang"/></svg>적 핑</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l7 8.5-7 8.5-7-8.5z" class="lg-go"/></svg>이리로</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3" width="15" height="14" fill="#fff" stroke="#0c1418" stroke-width="2"/><path d="M2.5 8.5h15M10 8.5v4" stroke="#0c1418" stroke-width="2.4"/></svg>물자 핑</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" class="lg-storm"/><path d="M2 10l8-8M2 18L18 2M10 18l8-8" class="lg-hatch"/></svg>폭풍</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="lg-next"/></svg>다음 안전 구역</li>
+</ul></div></div>
+
+<div id="board" hidden>
+  <div class="boardin">
+    <h2>점수판</h2>
+    <table><thead><tr><th>이름</th><th>상태</th><th>처치</th></tr></thead><tbody id="boardBody"></tbody></table>
+  </div>
+</div>
+<div id="spec" hidden>
+  <button type="button" class="btn" id="specPrev">이전</button>
+  <p><span>관전 중</span><b id="specName"></b></p>
+  <button type="button" class="btn" id="specNext">다음</button>
+  <button type="button" class="btn primary" id="specEnd">결과 보기</button>
+</div>
+
+<aside id="room" hidden>
+  <p class="eyebrow" id="roomKicker">출격 대기실</p>
+  <ul id="roomList"></ul>
+  <p id="roomState"></p>
+  <div class="go"><button class="btn primary" id="btnReady" type="button">준비</button><button class="btn" id="btnMode" type="button" hidden>방식</button><button class="btn" id="btnLeave" type="button">개인 대기실</button></div>
+  <p class="fine" id="roomKeys">Enter 준비 · Esc 메뉴</p>
+</aside>
+
+<section id="pause" hidden aria-labelledby="pauseTitle">
+  <div class="menu sheet">
+    <header class="ps-head">
+      <div><h2 id="pauseTitle">잠깐 멈춤</h2><p class="fine" id="pauseNote"></p></div>
+      <div class="go">
+        <button class="btn primary" id="btnResume" type="button">계속하기</button>
+        <button class="btn" id="btnQuit" type="button">개인 대기실로</button>
+      </div>
+    </header>
+    <div class="optHost"></div>
+  </div>
+</section>
+
+<main id="title" data-tab="Go">
+  <header class="lb-top">
+    <h1>잿빛 고리</h1>
+    <div class="tabs lb-nav" role="tablist" aria-label="대기실 메뉴">
+      <button type="button" role="tab" id="tabGo" aria-selected="true" aria-controls="paneGo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5C4 5.9 7.6 3.5 12 3.5s8 2.4 8 6zM4 9.5l8 11 8-11M9 9.5l3 11 3-11"/></svg><span>출격</span></button>
+      <button type="button" role="tab" id="tabLook" aria-selected="false" aria-controls="paneLook" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4 3 7.2l1.9 4L7 10.3V20h10v-9.7l2.1.9 1.9-4L15.5 4c-.6 1.7-1.9 2.6-3.5 2.600S9.1 5.7 8.5 4z"/></svg><span>꾸미기</span></button>
+      <button type="button" role="tab" id="tabStats" aria-selected="false" aria-controls="paneStats" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11h4v9M10 20V4h4v16M16 20v-6h4v6M2.5 20h19"/></svg><span>전적</span></button>
+      <button type="button" role="tab" id="tabMap" aria-selected="false" aria-controls="paneMap" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20zM9 4v13.500M15 6.500V20"/></svg><span>섬 지도</span></button>
+      <button type="button" role="tab" id="tabOpts" aria-selected="false" aria-controls="paneOpts" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg><span>설정</span></button>
+      <button type="button" role="tab" id="tabHelp" aria-selected="false" aria-controls="paneHelp" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.500h6.500L12 6l1.5-1.500H20V19h-6.500L12 20.5 10.5 19H4zM12 6v14.5"/></svg><span>도움말</span></button>
+    </div>
+    <button type="button" class="lb-me" id="meChip" aria-label="내 전적 보기">
+      <b class="lv" id="meLv">1</b>
+      <span class="who"><strong id="meName"></strong><i class="xp"><u id="meXp"></u></i><small id="meXpTxt"></small></span>
+    </button>
+  </header>
+  <div class="lb-stage" id="lbStage"><p>끌어서 캐릭터 돌려 보기</p></div>
+  <aside class="lb-news" id="lbNews" aria-label="소식과 요령"></aside>
+  <section class="lb-panel sheet" aria-label="대기실 메뉴">
+    <div class="pane gopane" id="paneGo" role="tabpanel" aria-labelledby="tabGo">
+      <div class="modes" role="group" aria-label="경기 방식">
+        <button type="button" class="mcard" id="modeSquad" aria-pressed="true">
+          <svg viewBox="0 0 120 58" aria-hidden="true"><circle class="mc-ring" cx="60" cy="31" r="25"/><path class="mc-land" d="M27 44c8-7 17-5 25-8s15-2 21 1 13 2 20 7"/><g class="mc-man"><path d="M60 17.500a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM53.5 41v-8.500c0-3 2.5-5 6.5-5s6.5 2 6.5 5V41z"/><path d="M44 22.500a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.800zM38.5 43v-7.500c0-2.6 2.1-4.3 5.5-4.300s5.5 1.7 5.5 4.300V43z"/><path d="M76 22.500a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.800zM70.5 43v-7.500c0-2.6 2.1-4.3 5.5-4.300s5.5 1.7 5.5 4.300V43z"/></g></svg>
+          <b>분대전</b><span id="mcSquad">넷이 한 분대</span></button>
+        <button type="button" class="mcard" id="modeSolo" aria-pressed="false">
+          <svg viewBox="0 0 120 58" aria-hidden="true"><circle class="mc-ring" cx="60" cy="31" r="25"/><path class="mc-land" d="M27 44c8-7 17-5 25-8s15-2 21 1 13 2 20 7"/><g class="mc-man"><path d="M60 17.500a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM53.5 41v-8.500c0-3 2.5-5 6.5-5s6.5 2 6.5 5V41z"/></g></svg>
+          <b>개인전</b><span id="mcSolo">저마다 혼자</span></button>
+      </div>
+      <p class="sr" id="modeNote" aria-live="polite"></p>
+      <button class="launch" id="btnPC" type="button"><span class="ln-go">출격</span><span class="ln-tk"><b id="lnMode"></b><small id="lnSub"></small><kbd>Enter</kbd></span></button>
+      <div class="quick">
+        <button class="qbtn" id="btnRange" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/><path d="M12 1.500v4M12 18.500v4M1.5 12h4M18.5 12h4"/></svg><span><b>훈련장</b><small>쏘기 연습</small></span></button>
+        <button class="qbtn" id="btnRoom" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19.500c0-4 2.2-6.3 5.5-6.300s5.5 2.3 5.5 6.300M14.5 14c3.7-1.2 7 .9 7 5.5"/></svg><span><b>출격 대기실</b><small>여럿이 함께</small></span></button>
+        <button class="qbtn" id="btnVR" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v8.500h-5.500L12 13.700l-3.5 2.800H3zM6 8V6h12v2"/></svg><span><b>VR로 시작</b><small>퀘스트 3 · 3S</small></span></button>
+      </div>
+      <div class="status">
+        <p id="netStatus">멀티플레이 서버를 찾는 중…</p>
+        <ul id="netPeers"></ul>
+        <p id="vrNote">VR 헤드셋을 찾는 중…</p>
+      </div>
+      <section class="daily" aria-labelledby="dailyT">
+        <header><h2 id="dailyT">오늘의 임무</h2><p id="dailyLeft"></p></header>
+        <ul id="missions"></ul>
+      </section>
+      <button type="button" class="reward" id="nextReward" aria-label="다음 레벨 보상 보기"></button>
+    </div>
+    <div class="pane look" id="paneLook" role="tabpanel" aria-labelledby="tabLook" hidden>
+      <label class="opt"><span>이름</span><input id="netName" type="text" maxlength="16" autocomplete="off" placeholder="다른 사람에게 보일 이름"></label>
+      <div class="seg" id="lookSeg" role="group" aria-label="꾸밀 곳"></div>
+      <div id="lookRows"></div>
+      <div class="go"><button class="btn" id="btnLookRand" type="button">무작위로 차려입기</button></div>
+      <p class="fine">고른 차림새는 이 브라우저에 저장되고, 함께 하는 사람들에게도 그대로 보입니다.</p>
+    </div>
+    <div class="pane wide" id="paneStats" role="tabpanel" aria-labelledby="tabStats" hidden></div>
+    <div class="pane wide mappane" id="paneMap" role="tabpanel" aria-labelledby="tabMap" hidden>
+      <div class="mp-map"><canvas id="chart" width="960" height="960" role="img" aria-label="재오름 섬 지도"></canvas><i id="mpMark" hidden></i></div>
+      <div class="mp-side">
+        <h2>재오름 섬 해도</h2>
+        <p class="fine" id="mapCap"></p>
+        <ul id="mapPlaces" aria-label="섬의 장소"></ul>
+      </div>
+    </div>
+    <div class="pane wide optHost" id="paneOpts" role="tabpanel" aria-labelledby="tabOpts" hidden></div>
+    <div class="pane wide" id="paneHelp" role="tabpanel" aria-labelledby="tabHelp" hidden></div>
+  </section>
+</main>
+
+<section id="over" hidden aria-labelledby="overTitle">
+  <div class="rp sheet" id="rp">
+    <div class="rp-rail">
+      <div class="rp-top">
+        <div class="rp-place" id="rpPlace"></div>
+        <div class="rp-head">
+          <h2 id="overTitle">쓰러졌다</h2>
+          <p id="overKicker">경기 결과</p>
+        </div>
+      </div>
+      <dl class="rp-big" id="rpBig"></dl>
+      <div class="rp-xp" id="rpXp"></div>
+      <div class="go rp-go">
+        <button class="btn primary" id="btnAgain" type="button">다시 하기</button>
+        <button class="btn" id="btnSpec" type="button">관전</button>
+        <button class="btn" id="btnHome" type="button">개인 대기실</button>
+      </div>
+    </div>
+    <div class="rp-more" id="rpMore"></div>
+  </div>
+  <div hidden><p id="overRank"></p><dl id="overStats"></dl><div id="overGain"><b id="ovLv"></b><strong id="ovXpTxt"></strong><u id="ovXp"></u></div></div>
+</section>
+
+<script src="js/boot.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.149.0/three.min.js"></script>
+<script src="js/core.js"></script><script src="js/looks.js"></script><script src="js/opts.js"></script><script src="js/keys.js"></script><script src="js/modes.js"></script><script src="js/profile.js"></script><script src="js/medals.js"></script><script src="js/audio.js"></script><script src="js/foley.js"></script><script src="js/foley2.js"></script><script src="js/foley3.js"></script><script src="js/acou.js"></script><script src="js/acou2.js"></script><script src="js/score.js"></script><script src="js/isle.js"></script><script src="js/world.js"></script><script src="js/roads.js"></script><script src="js/paths.js"></script><script src="js/terrain.js"></script><script src="js/wild1.js"></script>
+<script src="js/tex.js"></script><script src="js/tex2.js"></script><script src="js/tex3.js"></script><script src="js/inlight.js"></script><script src="js/farshade.js"></script><script src="js/fastdraw.js"></script><script src="js/render.js"></script><script src="js/water.js"></script><script src="js/env2.js"></script>
+<script src="js/build.js"></script><script src="js/collide.js"></script><script src="js/kitmesh.js"></script><script src="js/move3d.js"></script><script src="js/flight.js"></script><script src="js/flight2.js"></script><script src="js/flightui.js"></script><script src="js/places1.js"></script><script src="js/places2.js"></script>
+<script src="js/places3.js"></script><script src="js/places4.js"></script><script src="js/places5.js"></script><script src="js/places6.js"></script><script src="js/places7.js"></script><script src="js/furni.js"></script><script src="js/rooms.js"></script><script src="js/halls.js"></script><script src="js/places8.js"></script><script src="js/places9.js"></script><script src="js/kit.js"></script><script src="js/doors.js"></script><script src="js/doorsnd.js"></script><script src="js/places8b.js"></script><script src="js/places80.js"></script><script src="js/places81.js"></script><script src="js/places82.js"></script><script src="js/places83.js"></script><script src="js/places1t.js"></script><script src="js/places1a.js"></script><script src="js/places1b.js"></script><script src="js/places1c.js"></script><script src="js/places2a.js"></script><script src="js/places2b.js"></script><script src="js/places2c.js"></script><script src="js/places16.js"></script><script src="js/places16a.js"></script><script src="js/places16b.js"></script><script src="js/places16c.js"></script><script src="js/places16d.js"></script><script src="js/places14.js"></script><script src="js/places12.js"></script><script src="js/places12b.js"></script><script src="js/places12c.js"></script><script src="js/places11.js"></script><script src="js/places11a.js"></script><script src="js/places11b.js"></script><script src="js/places11c.js"></script><script src="js/places10.js"></script><script src="js/places10b.js"></script><script src="js/places10c.js"></script><script src="js/places10d.js"></script><script src="js/places15.js"></script><script src="js/places15a.js"></script><script src="js/places15b.js"></script><script src="js/places15c.js"></script><script src="js/kitlook.js"></script><script src="js/places13.js"></script><script src="js/places13a.js"></script><script src="js/places13b.js"></script><script src="js/places13c.js"></script><script src="js/places13d.js"></script><script src="js/wildkit.js"></script><script src="js/wild2.js"></script><script src="js/wild3.js"></script><script src="js/wild4.js"></script><script src="js/signs.js"></script><script src="js/pics.js"></script><script src="js/dress.js"></script><script src="js/lamp.js"></script><script src="js/staticlod.js"></script>
+<script src="js/flora.js"></script><script src="js/flora2.js"></script><script src="js/flora3.js"></script><script src="js/flora4.js"></script><script src="js/flora5.js"></script><script src="js/quality.js"></script><script src="js/grass.js"></script><script src="js/model.js"></script><script src="js/pprig.js"></script><script src="js/pmcore.js"></script><script src="js/pmhook.js"></script><script src="js/ppbody0.js"></script><script src="js/ppbodyf.js"></script><script src="js/ppbody1.js"></script><script src="js/ppbody2.js"></script><script src="js/pparm.js"></script><script src="js/pphand.js"></script><script src="js/pptop0.js"></script><script src="js/pptop1.js"></script><script src="js/pptop2.js"></script><script src="js/pptop3.js"></script><script src="js/pptop4.js"></script><script src="js/pplow0.js"></script><script src="js/pplow1.js"></script><script src="js/pplow2.js"></script><script src="js/pplow3.js"></script><script src="js/pplow4.js"></script><script src="js/ppbody9.js"></script><script src="js/ppgear.js"></script><script src="js/ppgear1.js"></script><script src="js/ppfar.js"></script><script src="js/pfdata.js"></script><script src="js/pfskin.js"></script><script src="js/pflife.js"></script><script src="js/pfhead.js"></script><script src="js/pfcast.js"></script><script src="js/pfhtex.js"></script><script src="js/pfhgen.js"></script><script src="js/pfhstyle.js"></script><script src="js/pfhmen.js"></script><script src="js/pfhwomen.js"></script><script src="js/pfhat.js"></script><script src="js/pfcut.js"></script><script src="js/pfmarks.js"></script>
+<script src="js/pfrmesh.js"></script>
+<script src="js/pfrhead.js"></script>
+<script src="js/pfrskin.js"></script>
+<script src="js/pfreyes.js"></script>
+<script src="js/pfrh1.js"></script>
+<script src="js/pfrhair.js"></script>
+<script src="js/pfrf00.js"></script>
+<script src="js/pfrf01.js"></script>
+<script src="js/pfrf02.js"></script>
+<script src="js/pfrf03.js"></script>
+<script src="js/pfrf04.js"></script>
+<script src="js/pfrf05.js"></script>
+<script src="js/pfrf06.js"></script>
+<script src="js/pfrf07.js"></script>
+<script src="js/pfrf08.js"></script>
+<script src="js/pfrf09.js"></script>
+<script src="js/pfrf10.js"></script>
+<script src="js/pfrf11.js"></script>
+<script src="js/pfrf12.js"></script>
+<script src="js/pfrf13.js"></script>
+<script src="js/pfrf14.js"></script>
+<script src="js/pfrf15.js"></script>
+<script src="js/pfrf16.js"></script>
+<script src="js/pfrf17.js"></script>
+<script src="js/pfrf18.js"></script>
+<script src="js/pfrf19.js"></script>
+<script src="js/pfrf20.js"></script>
+<script src="js/pfrf21.js"></script>
+<script src="js/pfrf22.js"></script>
+<script src="js/pfrf23.js"></script>
+<script src="js/pfrf24.js"></script>
+<script src="js/pfrf25.js"></script>
+<script src="js/pfrf26.js"></script>
+<script src="js/pfrf27.js"></script>
+<script src="js/pfrphoto.js"></script>
+<script src="js/pfrlong.js"></script>
+<script src="js/pfrp00.js"></script>
+<script src="js/pfrp01.js"></script>
+<script src="js/pfrp02.js"></script>
+<script src="js/pfrp03.js"></script>
+<script src="js/pfrp04.js"></script>
+<script src="js/pfrp05.js"></script>
+<script src="js/pfrp06.js"></script>
+<script src="js/pfrp07.js"></script>
+<script src="js/pfrp08.js"></script>
+<script src="js/pfrp09.js"></script>
+<script src="js/pfrp10.js"></script>
+<script src="js/pfrp11.js"></script>
+<script src="js/pfrp12.js"></script>
+<script src="js/pfrp13.js"></script>
+<script src="js/pfrp14.js"></script>
+<script src="js/pfrp15.js"></script>
+<script src="js/pfrp16.js"></script>
+<script src="js/pfrp17.js"></script>
+<script src="js/pfrp18.js"></script>
+<script src="js/pfrp19.js"></script>
+<script src="js/pfrp20.js"></script>
+<script src="js/pfrp21.js"></script>
+<script src="js/pfrp22.js"></script>
+<script src="js/pfrp23.js"></script>
+<script src="js/pfrp24.js"></script>
+<script src="js/pfrp25.js"></script>
+<script src="js/pfrp26.js"></script>
+<script src="js/pfrp27.js"></script><script src="js/pmpeople.js"></script><script src="js/pmgait.js"></script><script src="js/pmacts.js"></script><script src="js/pmacts2.js"></script><script src="js/pmreact.js"></script><script src="js/pmfall.js"></script><script src="js/pmprops.js"></script><script src="js/pmarms.js"></script><script src="js/pmflow.js"></script><script src="js/pmavatar.js"></script><script src="js/pmlay.js"></script><script src="js/vehicle.js"></script><script src="js/vehicle2.js"></script><script src="js/vehicle3.js"></script><script src="js/vehicle4.js"></script><script src="js/items.js"></script><script src="js/lootlod.js"></script><script src="js/combat.js"></script><script src="js/fx.js"></script>
+<script src="js/bots.js"></script><script src="js/nav.js"></script><script src="js/nav2.js"></script><script src="js/botai.js"></script><script src="js/botmove.js"></script><script src="js/botsense.js"></script><script src="js/botfight.js"></script><script src="js/bottact.js"></script><script src="js/botloot.js"></script><script src="js/botdrive.js"></script><script src="js/zone.js"></script><script src="js/map.js"></script><script src="js/mapdraw.js"></script><script src="js/pins.js"></script><script src="js/mapbig.js"></script><script src="js/wild6.js"></script>
+<script src="js/player.js"></script><script src="js/hitvol.js"></script><script src="js/pmhit.js"></script><script src="js/pierce.js"></script><script src="js/shoot.js"></script><script src="js/hitfeel.js"></script><script src="js/mantle.js"></script><script src="js/gunparts.js"></script><script src="js/arms.js"></script><script src="js/gunatt.js"></script><script src="js/arsenal.js"></script><script src="js/gunfp.js"></script><script src="js/gunset1.js"></script><script src="js/gunset2.js"></script><script src="js/gunclip.js"></script><script src="js/gunfx.js"></script><script src="js/gunhold.js"></script><script src="js/gunkit.js"></script><script src="js/gun.js"></script><script src="js/scope.js"></script><script src="js/inspect.js"></script><script src="js/gunthird.js"></script><script src="js/desk.js"></script><script src="js/xr.js"></script><script src="js/xrbind.js"></script><script src="js/xrfeel.js"></script><script src="js/xrride.js"></script>
+<script src="js/xrui.js"></script><script src="js/xrhud.js"></script><script src="js/xrmenu.js"></script><script src="js/xrtab.js"></script><script src="js/xrbag.js"></script><script src="js/xrwheel.js"></script><script src="js/xrguide.js"></script><script src="js/net.js"></script><script src="js/netcode.js"></script><script src="js/net2.js"></script><script src="js/net3.js"></script><script src="js/net4.js"></script><script src="js/netvr.js"></script><script src="js/squad.js"></script><script src="js/sqtalk.js"></script><script src="js/rally.js"></script><script src="js/vrbody.js"></script><script src="js/xrglove.js"></script><script src="js/pparms.js"></script><script src="js/xrhands.js"></script><script src="js/xrload.js"></script><script src="js/xrprops.js"></script><script src="js/wild5.js"></script>
+<script src="js/ship.js"></script><script src="js/lobby.js"></script><script src="js/range.js"></script><script src="js/room.js"></script><script src="js/vfx.js"></script><script src="js/smoke.js"></script><script src="js/burn.js"></script><script src="js/flash.js"></script><script src="js/boom.js"></script><script src="js/nademodel.js"></script><script src="js/nade.js"></script><script src="js/heal.js"></script><script src="js/barrage.js"></script><script src="js/airdrop.js"></script><script src="js/cans.js"></script><script src="js/flare.js"></script><script src="js/vault.js"></script><script src="js/ambient.js"></script><script src="js/birds.js"></script><script src="js/alive.js"></script><script src="js/beastgeo.js"></script><script src="js/beasts.js"></script><script src="js/alive2.js"></script><script src="js/placesnd.js"></script><script src="js/fx2.js"></script><script src="js/fx3.js"></script><script src="js/collect.js"></script><script src="js/skinart.js"></script><script src="js/skins.js"></script><script src="js/charm.js"></script><script src="js/emote.js"></script><script src="js/spray.js"></script><script src="js/glass.js"></script><script src="js/breakfx.js"></script><script src="js/breakit.js"></script><script src="js/breaksnd.js"></script>
+<script src="js/spec.js"></script><script src="js/recap.js"></script><script src="js/hudicons.js"></script><script src="js/hud.js"></script><script src="js/hudnav.js"></script><script src="js/wheel.js"></script><script src="js/lootui.js"></script><script src="js/inv.js"></script><script src="js/menu.js"></script><script src="js/hearsee.js"></script><script src="js/lobbyui.js"></script><script src="js/records.js"></script><script src="js/report.js"></script><script src="js/reportui.js"></script><script src="js/emoteui.js"></script><script src="js/dancesnd.js"></script><script src="js/social.js"></script><script src="js/banner.js"></script><script src="js/skinui.js"></script><script src="js/xrcol.js"></script><script src="js/help.js"></script><script src="js/coach.js"></script><script src="js/post.js"></script><script src="js/weather.js"></script><script src="js/wet.js"></script><script src="js/batch.js"></script><script src="js/warm.js"></script><script src="js/finale.js"></script><script src="js/finale2.js"></script><script src="js/main.js"></script>
