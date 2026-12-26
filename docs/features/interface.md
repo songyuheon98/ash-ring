@@ -172,7 +172,7 @@
 - 발사 단추를 누른 채 밀면 쏘면서 조준을 옮긴다.
 - 오른쪽 아래에 가로 4칸, 세로 4칸의 단추 격자가 있다. 발사가 2×2칸이다. 칸 하나는 3.1rem(휴대폰 2.9rem)이고 '단추 크기' 설정(80~130 %)을 따른다.
 
-| &numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;단&NoBreak;추&nbsp;격&NoBreak;자&NoBreak;(&NoBreak;한&numsp;&numsp; 줄&NoBreak;씩&NoBreak;) |
+| &numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;단&NoBreak;추&nbsp;격&NoBreak;자&NoBreak;(&NoBreak;한&numsp;&numsp;<br>줄&NoBreak;씩&NoBreak;) |
 |---|---|
 | 걸을 때 | 핑·배낭·지도·사용 / 투척·종류·장전·조준 / 치료·앉기·발사·발사 / 눕기·점프·발사·발사 |
 | 운전할 때 | 핑·배낭·지도·사용(차) / 자리·시점 / 치료·경적 / 손브레이크 |
@@ -410,7 +410,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 무엇이 언제 숨는가
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;숨&NoBreak;거&NoBreak;나&nbsp;흐&NoBreak;려&NoBreak;지&NoBreak;는&numsp; 것 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;때&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;숨&NoBreak;거&NoBreak;나&nbsp;흐&NoBreak;려&NoBreak;지&NoBreak;는&numsp;<br>것 |
 |---|---|
 | 배낭을 열었을 때 | 위·아래 판, 아래 더미, 가까운 물자, 터치 단추 |
 | 돌림판이 떴을 때 | 가까운 물자, 아래 더미. 작은 화면에서는 무기, 위 더미, 구역도 |
@@ -610,7 +610,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 - 진행 막대는 지난번에 불러오는 데 걸린 시간에 맞춰 찬다. 첫 방문은 6초로 어림하고, 저장된 값은 0.5초를 넘을 때만 쓰며 40초에서 자른다.
 - 요령 10가지 가운데 4가지를 아무 데서나 시작해 차례로 보여 준다. 하나에 5초씩, 20초에 한 바퀴 돈다.
 
-| 번&NoBreak;호 | &numsp;불&NoBreak;러&NoBreak;오&NoBreak;는&nbsp;동&NoBreak;안&numsp;&numsp; 나&NoBreak;오&NoBreak;는&nbsp;요&NoBreak;령 |
+| 번&NoBreak;호 | &numsp;불&NoBreak;러&NoBreak;오&NoBreak;는&nbsp;동&NoBreak;안&numsp;&numsp;<br>나&NoBreak;오&NoBreak;는&nbsp;요&NoBreak;령 |
 |---|---|
 | 1 | 지도에서 점선 원이 다음 안전 구역이다. 폭풍이 움직이기 전에 미리 들어간다 |
 | 2 | 달리면 발소리가 멀리 간다. 집 가까이에서는 걷는다 |
@@ -682,7 +682,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 처음 겪는 순간에 카드 한 장이 뜬다. 16가지다.
 
-| 순&NoBreak;서 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;제&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;사&NoBreak;라&NoBreak;지&NoBreak;는&nbsp;때&NoBreak;(&NoBreak;해&NoBreak;냈&NoBreak;을&numsp; 때&NoBreak;) |
+| 순&NoBreak;서 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;제&NoBreak;목&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;사&NoBreak;라&NoBreak;지&NoBreak;는&nbsp;때&NoBreak;(&NoBreak;해&NoBreak;냈&NoBreak;을&numsp;<br>때&NoBreak;) |
 |---|---|---|---|
 | 1 | 기절했습니다 | 기절했을 때 | 9초가 지나면 |
 | 2 | 내려가는 중입니다 | 강하하거나 활강할 때 | 땅에 내리면 |
@@ -716,7 +716,7 @@ VR 메뉴에서는 같은 설정을 다섯 갈래(편안함, 조작, 글자 · �
 
 ### 원칙
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;원&NoBreak;칙&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;게&NoBreak;임&NoBreak;에&NoBreak;서&nbsp;지&NoBreak;키&NoBreak;는&numsp; 방&NoBreak;법 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;원&NoBreak;칙&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;게&NoBreak;임&NoBreak;에&NoBreak;서&nbsp;지&NoBreak;키&NoBreak;는&numsp;<br>방&NoBreak;법 |
 |---|---|
 | 뜻을 색만으로 나타내지 않는다 | 색은 모양, 글자, 무늬, 자리와 늘 함께 쓴다. [파일 지도](../structure.md)에 지켜야 할 규칙으로 적혀 있다 |
 | 적록을 가르는 데 기대지 않는다 | 기본 색이 파랑과 노랑 계열이고 밝기 차이가 크다. 좋음과 나쁨은 ▲▼, 위험은 빗금이나 세모로 나눈다 |

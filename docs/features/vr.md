@@ -82,7 +82,7 @@
 
 ### 걷는 동안
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 배&NoBreak;치&nbsp;0&nbsp;'&NoBreak;기&NoBreak;본&NoBreak;'&nbsp;(&NoBreak;스&NoBreak;틱&NoBreak;을&numsp; 눌&NoBreak;러&nbsp;점&NoBreak;프&NoBreak;) | 배&NoBreak;치&nbsp;1&nbsp;'&NoBreak;점&NoBreak;프&nbsp;단&NoBreak;추&NoBreak;' &numsp;(&NoBreak;아&NoBreak;래&nbsp;단&NoBreak;추&NoBreak;로&nbsp;점&NoBreak;프&NoBreak;)&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 배&NoBreak;치&nbsp;0&nbsp;'&NoBreak;기&NoBreak;본&NoBreak;'&nbsp;(&NoBreak;스&NoBreak;틱&NoBreak;을&numsp;<br>눌&NoBreak;러&nbsp;점&NoBreak;프&NoBreak;) | 배&NoBreak;치&nbsp;1&nbsp;'&NoBreak;점&NoBreak;프&nbsp;단&NoBreak;추&NoBreak;'<br>&numsp;(&NoBreak;아&NoBreak;래&nbsp;단&NoBreak;추&NoBreak;로&nbsp;점&NoBreak;프&NoBreak;)&numsp;&numsp; |
 |---|---|---|
 | 걷기 | 왼손 스틱 | 같다 |
 | 돌기 | 오른손 스틱 좌우 | 같다 |
@@ -111,7 +111,7 @@
 
 ### 차에서
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;는&nbsp;사&NoBreak;람&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 얻&NoBreak;어&nbsp;탄&nbsp;사&NoBreak;람&NoBreak;(&NoBreak;배&NoBreak;치&nbsp;0&nbsp;/&numsp; 배&NoBreak;치&nbsp;1) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;동&NoBreak;작&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;모&NoBreak;는&nbsp;사&NoBreak;람&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 얻&NoBreak;어&nbsp;탄&nbsp;사&NoBreak;람&NoBreak;(&NoBreak;배&NoBreak;치&nbsp;0&nbsp;/&numsp;<br>배&NoBreak;치&nbsp;1) |
 |---|---|---|
 | 핸들 | 두 손 그립으로 핸들을 쥐고 돌린다. 왼손 스틱 좌우로도 꺾는다 | – |
 | 가속 | 오른손 방아쇠(당긴 만큼, 최소 15%). 왼손 스틱 앞으로도 된다 | – |
@@ -393,7 +393,7 @@
 
 VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총, 물자, 동료, 차)에 붙어 있거나, 고개를 천천히 뒤따라오는 자리에 뜬다. 조준하는 가운데는 비워 둔다. 글자 크기는 각도로 정한다(1.0 = 1도, 글자 크기 설정을 곱한다).
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;표&NoBreak;시&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;언&NoBreak;제&NoBreak;,&nbsp;어&NoBreak;디&NoBreak;에&NoBreak;,&numsp;&numsp; 무&NoBreak;엇&NoBreak;이 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;표&NoBreak;시&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;언&NoBreak;제&NoBreak;,&nbsp;어&NoBreak;디&NoBreak;에&NoBreak;,&numsp;&numsp;<br>무&NoBreak;엇&NoBreak;이 |
 |---|---|
 | 탄약 패널 | 총몸 옆 92×40 mm. 남은 탄(25% 아래면 '!'), 예비 탄, 발사 방식(탄 모양 1개·3개·5개와 글자). 총을 눈에 가까이 대면 크기를 줄여 앞을 가리지 않고, 겨누는 동안에는 남은 탄 숫자만 아래에 남았다가 0.3초 뒤 돌아온다 |
 | 빈 탄창 | '빈 탄창'과 깜빡이는 그림, 남은 예비 탄 |
@@ -666,7 +666,7 @@ VR에는 화면에 붙은 표시(HUD)가 없다. 모든 표시는 물건 곁(총
 
 **화질 단계**
 
-| 단&NoBreak;계 | 그&NoBreak;림&NoBreak;자 | 그&NoBreak;림&NoBreak;자&NoBreak;를&nbsp;다&NoBreak;시&nbsp;그&NoBreak;리&NoBreak;는&numsp; 틈 | 풀&NoBreak;의&nbsp;양 | 해&NoBreak;상&NoBreak;도&nbsp;배&NoBreak;율 | 나&NoBreak;무&NoBreak;를&nbsp;간&NoBreak;단&NoBreak;한 &numsp;모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;꾸&NoBreak;는&nbsp;때&numsp; |
+| 단&NoBreak;계 | 그&NoBreak;림&NoBreak;자 | 그&NoBreak;림&NoBreak;자&NoBreak;를&nbsp;다&NoBreak;시&nbsp;그&NoBreak;리&NoBreak;는&numsp;<br>틈 | 풀&NoBreak;의&nbsp;양 | 해&NoBreak;상&NoBreak;도&nbsp;배&NoBreak;율 | 나&NoBreak;무&NoBreak;를&nbsp;간&NoBreak;단&NoBreak;한<br>&numsp;모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;꾸&NoBreak;는&nbsp;때&numsp; |
 |---:|---|---|---:|---:|---:|
 | 0 | 켬 | PC는 매 프레임, 헤드셋은 한 프레임씩 건너뛴다 | 1.0 | 1.0 | 1.0배 |
 | 1 | 켬 | 한 프레임씩 건너뛴다 | 0.6 | 0.9 | 1.1배 일찍 |

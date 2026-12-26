@@ -16,7 +16,7 @@
 - 16비트 정수로 두면 PC에서 38.30 MB, 헤드셋에서 31.17 MB다.
 - 그 가운데 이음매 없이 반복되는 소리(루프)가 43개, 방의 울림 자료가 3개, 스테레오가 50개다.
 
-| &numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp; | 이&NoBreak;름 수 | 변&NoBreak;주&nbsp;PC&nbsp;/&numsp; 헤&NoBreak;드&NoBreak;셋 | 길&NoBreak;이&nbsp;PC&nbsp;/ &numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(&NoBreak;초&NoBreak;)&numsp;&numsp; | 16&NoBreak;비&NoBreak;트&nbsp;크&NoBreak;기 PC&nbsp;/ &numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(MB)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;담&NoBreak;은&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;파&NoBreak;일&numsp;&numsp;&numsp; | 이&NoBreak;름 수 | 변&NoBreak;주&nbsp;PC&nbsp;/&numsp;<br>헤&NoBreak;드&NoBreak;셋 | 길&NoBreak;이&nbsp;PC&nbsp;/<br>&numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(&NoBreak;초&NoBreak;)&numsp;&numsp; | 16&NoBreak;비&NoBreak;트&nbsp;크&NoBreak;기<br>PC&nbsp;/<br>&numsp;헤&NoBreak;드&NoBreak;셋&NoBreak;(MB)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;담&NoBreak;은&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- | --- | --- | --- |
 | foley.js | 74 | 240 / 220 | 131.8 / 109.7 | 9.83 / 7.37 | 총성, 메아리, 탄 스침, 폭발, 귀울림, 방 울림 자료 |
 | foley2.js | 121 | 370 / 315 | 194.6 / 176.6 | 13.12 / 10.46 | 발소리, 탄착, 탄피, 장전, 물건, 회복, 메뉴, 천둥, 새 |
@@ -173,7 +173,7 @@
 
 아래 표들의 '절반 / 끝'은 크기가 절반이 되는 거리와 더는 들리지 않는 거리다.
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;절&NoBreak;반&NoBreak;이&nbsp;되&NoBreak;는&nbsp;거&NoBreak;리&nbsp;/&numsp;&numsp; 끝&NoBreak;(m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;&numsp;소&NoBreak;리&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;절&NoBreak;반&NoBreak;이&nbsp;되&NoBreak;는&nbsp;거&NoBreak;리&nbsp;/&numsp;&numsp;<br>끝&NoBreak;(m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- | --- |
 | 탄이 박힘 | 7 / 70 | 바닥 재질 9가지(풀, 흙, 모래, 돌, 나무, 쇠, 유리, 물, 천)마다 다르다 |
 | 도탄 | 9 / 40 | 돌과 쇠에서 40 m 안일 때 16% |
@@ -379,7 +379,7 @@
 - 방의 울림은 셋이다: 방(0.35초), 좁은 콘크리트 방(0.9초), 큰 홀(1.7초). 60 dB 잦아드는 시간이다.
 - 벽 너머의 소리는 재질마다 다르게 깎인다.
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;재&NoBreak;질&numsp;&numsp;&numsp;&numsp;&numsp; | 깎&NoBreak;는&nbsp;크&NoBreak;기&NoBreak;(dB) | &numsp;&numsp;남&NoBreak;는&nbsp;높&NoBreak;은&nbsp;소&NoBreak;리&NoBreak;의&numsp;&numsp; 끝&NoBreak;(Hz) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;재&NoBreak;질&numsp;&numsp;&numsp;&numsp;&numsp; | 깎&NoBreak;는&nbsp;크&NoBreak;기&NoBreak;(dB) | &numsp;&numsp;남&NoBreak;는&nbsp;높&NoBreak;은&nbsp;소&NoBreak;리&NoBreak;의&numsp;&numsp;<br>끝&NoBreak;(Hz) |
 | --- | --- | --- |
 | 나무 | 9 | 1,700 |
 | 유리 | 5 | 4,200 |
@@ -766,7 +766,7 @@
 5. 방탄을 한 번만 셈하고 실제 피해, 부서진 방탄구, 결과를 `hres`로 답한다.
 6. 쏜 쪽은 미리 셈한 값과의 차이만큼 기록을 고치고, 방탄구가 부서진 것을 몰랐으면 그때 알린다.
 
-| &numsp;그&NoBreak;럴&NoBreak;듯&NoBreak;한&NoBreak;지&nbsp;보&NoBreak;는&numsp; 것 | &numsp;&numsp;&numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;그&NoBreak;럴&NoBreak;듯&NoBreak;한&NoBreak;지&nbsp;보&NoBreak;는&numsp;<br>것 | &numsp;&numsp;&numsp;&numsp;&numsp;한&NoBreak;도&numsp;&numsp;&numsp;&numsp;&numsp; |
 | --- | --- |
 | 한 발의 피해 | 그 총의 피해 × 알 수 × 부위 배율 × 1.5 × 묶은 수(4까지) + 6 |
 | 거리 | 그 총의 사거리(없으면 900 m) + 60 m |

@@ -60,7 +60,7 @@
 
 판마다 봇에게 성격을 하나씩 뽑아 준다(여덟 칸 가운데 하나).
 
-| 성&NoBreak;격 | 비&NoBreak;율 | 공&NoBreak;격&NoBreak;성&nbsp;aggr | &numsp;원&NoBreak;으&NoBreak;로&nbsp;미&NoBreak;리&nbsp;떠&NoBreak;나&NoBreak;는&numsp; 때&nbsp;early&NoBreak;(&NoBreak;초&NoBreak;) | 잔&NoBreak;꾀&nbsp;wit | 물&NoBreak;자&nbsp;욕&NoBreak;심&nbsp;greed | &numsp;&numsp;&numsp;&numsp;&numsp;다&NoBreak;른&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| 성&NoBreak;격 | 비&NoBreak;율 | 공&NoBreak;격&NoBreak;성&nbsp;aggr | &numsp;원&NoBreak;으&NoBreak;로&nbsp;미&NoBreak;리&nbsp;떠&NoBreak;나&NoBreak;는&numsp;<br>때&nbsp;early&NoBreak;(&NoBreak;초&NoBreak;) | 잔&NoBreak;꾀&nbsp;wit | 물&NoBreak;자&nbsp;욕&NoBreak;심&nbsp;greed | &numsp;&numsp;&numsp;&numsp;&numsp;다&NoBreak;른&nbsp;점&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|
 | 대담 | 2/8 | 0.72~0.98 | 6~20 | 0~1 | 0.5~0.7 | 밀어붙인다. 쓰러진 적을 30 m까지 마저 쏜다. 13 m 안의 싸움에서는 엄폐하지 않는다 |
 | 신중 | 2/8 | 0.14~0.34 | 26~52 | 0.55~1 | 0.5~1 | 한 엄폐에서 34초까지 버티고(다른 성격은 24초), 숨은 채 놓친 상대를 11초 기다린다(다른 성격은 7초) |
@@ -210,7 +210,7 @@
 
 ### 점사와 제압 사격
 
-| 거&NoBreak;리&NoBreak;·&NoBreak;총&numsp; | 한&nbsp;점&NoBreak;사&NoBreak;(&NoBreak;발&NoBreak;) | 점&NoBreak;사&nbsp;사&NoBreak;이&nbsp;쉼&NoBreak;(&NoBreak;초&NoBreak;, &numsp;세&NoBreak;기&NoBreak;의&nbsp;rest&NoBreak;를&nbsp;곱&NoBreak;함&NoBreak;)&numsp; |
+| 거&NoBreak;리&NoBreak;·&NoBreak;총&numsp; | 한&nbsp;점&NoBreak;사&NoBreak;(&NoBreak;발&NoBreak;) | 점&NoBreak;사&nbsp;사&NoBreak;이&nbsp;쉼&NoBreak;(&NoBreak;초&NoBreak;,<br>&numsp;세&NoBreak;기&NoBreak;의&nbsp;rest&NoBreak;를&nbsp;곱&NoBreak;함&NoBreak;)&numsp; |
 |---|---|---|
 | 13 m 안 | 6~12 | 0.25~0.65 |
 | 중간 | 3~6 | 0.5~1.2 |
@@ -381,7 +381,7 @@
 - 가리킨 것을 700 m까지 알아보고 종류를 정한다. 1.1초 안에 두 번 찍으면 위험 표시가 된다. 표식은 넷까지 보인다.
 - 돌림판의 짧은 말은 여덟 칸이다: 적이 있다, 저기를 공격, 따라와, 탄약이 필요해, 고마워, 치료가 필요해, 여기를 지켜, 위험하다.
 
-| &numsp;&numsp;내&nbsp;핑&NoBreak;·&NoBreak;말&numsp;&numsp;&numsp; | 분&NoBreak;대&NoBreak;원&nbsp;봇&NoBreak;이&nbsp;하&NoBreak;는&numsp; 일 |
+| &numsp;&numsp;내&nbsp;핑&NoBreak;·&NoBreak;말&numsp;&numsp;&numsp; | 분&NoBreak;대&NoBreak;원&nbsp;봇&NoBreak;이&nbsp;하&NoBreak;는&numsp;<br>일 |
 |---|---|
 | 적 발견 | 그 적을 함께 노리고 'N m'라고 답한다 |
 | 저기를 공격 | 그 자리 45 m 안의 적을 노리고, 3.5 m씩 벌려 16초 머문다 |
@@ -426,7 +426,7 @@
 
 번개전의 폭풍은 다섯 단계다:
 
-| 단&NoBreak;계 | 기&NoBreak;다&NoBreak;림&NoBreak;(&NoBreak;초&NoBreak;) | 줄&NoBreak;어&NoBreak;듦&NoBreak;(&NoBreak;초&NoBreak;) | &numsp;&numsp;&numsp;&numsp;줄&NoBreak;어&NoBreak;든&nbsp;뒤&NoBreak;의&numsp;&numsp;&numsp;&numsp; 반&NoBreak;지&NoBreak;름&NoBreak;(m) | 초&NoBreak;당&nbsp;피&NoBreak;해 |
+| 단&NoBreak;계 | 기&NoBreak;다&NoBreak;림&NoBreak;(&NoBreak;초&NoBreak;) | 줄&NoBreak;어&NoBreak;듦&NoBreak;(&NoBreak;초&NoBreak;) | &numsp;&numsp;&numsp;&numsp;줄&NoBreak;어&NoBreak;든&nbsp;뒤&NoBreak;의&numsp;&numsp;&numsp;&numsp;<br>반&NoBreak;지&NoBreak;름&NoBreak;(m) | 초&NoBreak;당&nbsp;피&NoBreak;해 |
 |---|---|---|---|---|
 | 1 | 70 | 48 | 230 | 1.2 |
 | 2 | 52 | 38 | 120 | 2.4 |
@@ -913,7 +913,7 @@
 
 ## 다른 사람에게 보내는 것
 
-| &numsp;&numsp;&numsp;&numsp;꾸&NoBreak;러&NoBreak;미&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;간&NoBreak;격&numsp; | &numsp;받&NoBreak;는&nbsp;쪽&NoBreak;이&nbsp;확&NoBreak;인&NoBreak;하&NoBreak;는&numsp; 것 |
+| &numsp;&numsp;&numsp;&numsp;꾸&NoBreak;러&NoBreak;미&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;내&NoBreak;용&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;간&NoBreak;격&numsp; | &numsp;받&NoBreak;는&nbsp;쪽&NoBreak;이&nbsp;확&NoBreak;인&NoBreak;하&NoBreak;는&numsp;<br>것 |
 |---|---|---|---|
 | `cos` 꾸밈 | k 총 마감, c 장식 고리, b 이름판, v 우승 몸짓, h 칭호, l 레벨 | 0.5초 | 길이 260·12·40·12·12자까지, 총 14개까지, 목록에 있는 id만, 레벨 0~99의 정수 |
 | `emote` 몸짓 | i 몸짓 id, y 방향 | 0.25초 | 8자까지, −20~20의 수, 목록에 있는 id만. 빈 id는 그침 |

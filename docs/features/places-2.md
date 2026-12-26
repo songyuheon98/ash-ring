@@ -30,7 +30,7 @@
 - **물자 등급**: 큰 지도에 마름모 셋으로 나오고, 찬 마름모의 수가 등급이다. 1은 적음, 2는 보통, 3은 많음이다. 장소의 등급과 따로, 물자 자리 하나하나에도 등급(1 보통, 2 좋음, 3 아주 좋음)이 있어서 높은 곳이나 숨은 곳에 더 좋은 물자가 놓인다.
 - **닿는 길**: 너비 6 m 큰길은 차가 다니는 자갈길이고, 너비 2.6 m 오솔길은 풀이 벗겨진 흙길이다. 열여덟 곳 가운데 열네 곳에 큰길이 닿는다.
 
-| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | 지&NoBreak;도 칸 | &numsp;&numsp;&numsp;한&NoBreak;가&NoBreak;운&NoBreak;데&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp; | 터 반&NoBreak;지&NoBreak;름 | 터&nbsp;높&NoBreak;이 | &numsp;물&NoBreak;자&numsp;&numsp; 등&NoBreak;급 | &numsp;&numsp;닿&NoBreak;는&nbsp;길&numsp;&numsp; | &numsp;짓&NoBreak;는&nbsp;파&NoBreak;일&numsp;&numsp; |
+| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | 지&NoBreak;도 칸 | &numsp;&numsp;&numsp;한&NoBreak;가&NoBreak;운&NoBreak;데&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp; | 터 반&NoBreak;지&NoBreak;름 | 터&nbsp;높&NoBreak;이 | &numsp;물&NoBreak;자&numsp;&numsp;<br>등&NoBreak;급 | &numsp;&numsp;닿&NoBreak;는&nbsp;길&numsp;&numsp; | &numsp;짓&NoBreak;는&nbsp;파&NoBreak;일&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 언덕 아파트 | G5 | 동 115 m, 북 235 m | 38 m | 12.3 m | 2 (보통) | 큰길, 오솔길 | [places12.js](../../js/places12.js) |
 | 송신탑 | H4 | 동 262 m, 북 520 m | 16 m | 49.9 m | 2 (보통) | 큰길 | [places12b.js](../../js/places12b.js) |
@@ -53,7 +53,7 @@
 
 장소마다 짓는 것의 수다. 가장 높은 물자 자리의 높이는 장소의 터에서 쟀다. 건물은 층이나 방이 있는 집과 넓은 홑채를 센 것이다. 냉각탑, 가마, 온실, 헛간처럼 손으로 지은 것은 장소별 설명에 따로 적었다.
 
-| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | &numsp;방&numsp; | 집 안 계&NoBreak;단 | 물&NoBreak;자 자&NoBreak;리 | 보&NoBreak;통&nbsp;/&nbsp;좋&NoBreak;음&nbsp;/&numsp; 아&NoBreak;주&nbsp;좋&NoBreak;음 | 차 자&NoBreak;리 | &numsp;가&NoBreak;장&numsp; 높&NoBreak;은 물&NoBreak;자 자&NoBreak;리 | &numsp;충&NoBreak;돌&numsp; 상&NoBreak;자 |
+| &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;건&NoBreak;물&numsp;&numsp;&numsp; | &numsp;방&numsp; | 집 안 계&NoBreak;단 | 물&NoBreak;자 자&NoBreak;리 | 보&NoBreak;통&nbsp;/&nbsp;좋&NoBreak;음&nbsp;/&numsp;<br>아&NoBreak;주&nbsp;좋&NoBreak;음 | 차 자&NoBreak;리 | &numsp;가&NoBreak;장&numsp;<br>높&NoBreak;은<br>물&NoBreak;자<br>자&NoBreak;리 | &numsp;충&NoBreak;돌&numsp;<br>상&NoBreak;자 |
 |---|---|---|---|---|---|---|---|---|
 | 언덕 아파트 | 7 | 43 | 17 | 32 | 23 / 5 / 4 | 2 | 12.0 m | 1,213 |
 | 송신탑 | 2 | 4 | 2 | 23 | 13 / 6 / 4 | 2 | 19.6 m | 349 |
@@ -570,7 +570,7 @@
 
 방 435칸에 가구를 코드로 들인다. 쓰임새마다 차림이 다르고, 같은 쓰임새라도 방의 자리에서 나온 난수로 배치가 달라진다. 모든 기기에서 같은 방이 나온다.
 
-| &numsp;&numsp;&numsp;쓰&NoBreak;임&NoBreak;새&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;벽&NoBreak;과&nbsp;바&NoBreak;닥&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;들&NoBreak;이&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 넓&NoBreak;은&nbsp;방&NoBreak;(52&nbsp;m² &numsp;넘&NoBreak;음&NoBreak;)&NoBreak;에&nbsp;더&NoBreak;하&NoBreak;는&nbsp;것&numsp;&numsp; |
+| &numsp;&numsp;&numsp;쓰&NoBreak;임&NoBreak;새&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;벽&NoBreak;과&nbsp;바&NoBreak;닥&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;들&NoBreak;이&NoBreak;는&nbsp;것&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 넓&NoBreak;은&nbsp;방&NoBreak;(52&nbsp;m²<br>&numsp;넘&NoBreak;음&NoBreak;)&NoBreak;에&nbsp;더&NoBreak;하&NoBreak;는&nbsp;것&numsp;&numsp; |
 |---|---|---|---|
 | 살림집 `home` | 벽지, 마루 | 1층 부엌(조리대, 냉장고, 식탁과 걸상), 소파·TV·깔개. 위층은 어른 방, 아이들 방(이층 침대, 지구본, 섬 지도), 온돌방(요, 병풍, 자개장, 방석) 가운데 하나 | 칸막이벽 하나에서 셋 |
 | 사무실 `office` | 회벽, 체크 바닥 | 책상 하나에서 일곱, 흰 칠판, 서류장, 복사기, 정수기, 회의 탁자 | 기둥, 책상 섬 |

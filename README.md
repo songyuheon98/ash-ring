@@ -540,7 +540,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 총 11종과 손도끼의 제원</b></summary>
 
-| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | 탄&NoBreak;약 | &numsp;발&NoBreak;사&numsp; 방&NoBreak;식 | &numsp;피&NoBreak;해&numsp; | 분&NoBreak;당&nbsp;발 수 | 탄&NoBreak;창&NoBreak;(&NoBreak;대&NoBreak;용량&NoBreak;) | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/&nbsp;탄&NoBreak;이&numsp; 남&NoBreak;은&nbsp;총&NoBreak;) | &numsp;총&NoBreak;구&numsp; 속&NoBreak;도 | 사&NoBreak;거&numsp;&ZeroWidthSpace;리 |
+| &numsp;&numsp;이&NoBreak;름&numsp;&numsp; | 탄&NoBreak;약 | &numsp;발&NoBreak;사&numsp;<br>방&NoBreak;식 | &numsp;피&NoBreak;해&numsp; | 분&NoBreak;당&nbsp;발 수 | 탄&NoBreak;창&NoBreak;(&NoBreak;대&NoBreak;용량&NoBreak;) | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/&nbsp;탄&NoBreak;이&numsp;<br>남&NoBreak;은&nbsp;총&NoBreak;) | &numsp;총&NoBreak;구&numsp;<br>속&NoBreak;도 | 사&NoBreak;거&numsp;&ZeroWidthSpace;리 |
 |---|---|---|---|---|---|---|---|---|
 | 권총 | 소구경 | 단발 | 25 | 340 | 12(16) | 1.20 / 1.03초 | 380 m/s | 100 m |
 | 리볼버 | 대구경 | 단발 | 60 | 150 | 6 | 2.30 / 1.98 | 440 | 140 |
@@ -951,7 +951,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 거리마다 그리는 양</b></summary>
 
-| &numsp;&numsp;&numsp;모&NoBreak;습&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 옷&nbsp;입&NoBreak;은&nbsp;몸&NoBreak;의&nbsp;삼&NoBreak;각&NoBreak;형&nbsp;/&numsp; 그&NoBreak;리&NoBreak;기&nbsp;호&NoBreak;출 |
+| &numsp;&numsp;&numsp;모&NoBreak;습&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;곳&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 옷&nbsp;입&NoBreak;은&nbsp;몸&NoBreak;의&nbsp;삼&NoBreak;각&NoBreak;형&nbsp;/&numsp;<br>그&NoBreak;리&NoBreak;기&nbsp;호&NoBreak;출 |
 |---|---|---|
 | 자세한 모습 | PC 14 m 안, 8명까지 | 13,900~18,100 / 2 |
 | 줄인 모습 | PC 110 m 안, 24명까지. 헤드셋 3.2 m 안, 2명까지 | 5,200~6,800 / 2 |
@@ -1232,7 +1232,7 @@ flowchart TB
 
 <details><summary><b>펼치기: 총마다의 재장전(오른손잡이)</b></summary>
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;장&NoBreak;전&nbsp;단&NoBreak;추&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;왼&NoBreak;손&NoBreak;으&NoBreak;로&nbsp;허&NoBreak;리&NoBreak;에&NoBreak;서&numsp;&numsp; 꺼&NoBreak;내 | &numsp;&numsp;약&NoBreak;실&NoBreak;이&nbsp;비&NoBreak;었&NoBreak;으&NoBreak;면&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;총&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;장&NoBreak;전&nbsp;단&NoBreak;추&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;왼&NoBreak;손&NoBreak;으&NoBreak;로&nbsp;허&NoBreak;리&NoBreak;에&NoBreak;서&numsp;&numsp;<br>꺼&NoBreak;내 | &numsp;&numsp;약&NoBreak;실&NoBreak;이&nbsp;비&NoBreak;었&NoBreak;으&NoBreak;면&numsp;&numsp; |
 |---|---|---|---|
 | 탄창을 쓰는 긴 총 | 탄창이 떨어진다 | 새 탄창을 밀어 넣는다 | 장전 손잡이를 뒤로 당긴다 |
 | 권총 | 탄창이 떨어진다 | 새 탄창을 밀어 넣는다 | 슬라이드를 뒤로 당긴다 |
@@ -1405,7 +1405,7 @@ flowchart TB
     I --> D["dev/bundle.py<br/>다른 곳에 올릴 묶음"]
     J --> D
   end
-  ALL ~~~ Z[" "]
+  ALL ~~~ Z[" <br/> <br/> "]
   style ALL fill:none,stroke:none
   style Z fill:none,stroke:none
 ```

@@ -27,7 +27,7 @@
 
 ### 기본 제원
 
-| 이&NoBreak;름 | 칸 | 탄약 | 발&NoBreak;사 방&NoBreak;식&NoBreak;(&NoBreak;맨&numsp; 앞&NoBreak;이 처&NoBreak;음&NoBreak;) | 한&nbsp;발 피&NoBreak;해 | &numsp;분&NoBreak;당&nbsp;발&nbsp;수&numsp;&numsp; | 탄창 | 대&NoBreak;용량 탄&NoBreak;창 | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/ 탄&NoBreak;이&nbsp;남&NoBreak;은&nbsp;총&NoBreak;) | 사&NoBreak;거&NoBreak;리&numsp; | 산&numsp;&ZeroWidthSpace;탄 알 |
+| 이&NoBreak;름 | 칸 | 탄약 | 발&NoBreak;사<br>방&NoBreak;식&NoBreak;(&NoBreak;맨&numsp;<br>앞&NoBreak;이<br>처&NoBreak;음&NoBreak;) | 한&nbsp;발 피&NoBreak;해 | &numsp;분&NoBreak;당&nbsp;발&nbsp;수&numsp;&numsp; | 탄창 | 대&NoBreak;용량 탄&NoBreak;창 | 재&NoBreak;장&NoBreak;전&NoBreak;(&NoBreak;빈&nbsp;총&nbsp;/ 탄&NoBreak;이&nbsp;남&NoBreak;은&nbsp;총&NoBreak;) | 사&NoBreak;거&NoBreak;리&numsp; | 산&numsp;&ZeroWidthSpace;탄<br>알 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 권총 | 보조 | 소구경 | 단발 | 25 | 340 | 12 | 16 | 1.20 / 1.03초 | 100 m | 1 |
 | 리볼버 | 보조 | 대구경 | 단발 | 60 | 150 | 6 | 없음 | 2.30 / 1.98초 | 140 m | 1 |
@@ -48,7 +48,7 @@
 
 ### 총구 속도와 거리에 따른 피해
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;총&NoBreak;구&numsp;&numsp; 속&NoBreak;도 | 공&NoBreak;기 저&NoBreak;항&NoBreak;(1 m&NoBreak;마&NoBreak;다&NoBreak;) | 조&NoBreak;준&NoBreak;경 없&NoBreak;을 때 영&NoBreak;점 | 피&NoBreak;해&NoBreak;가 줄&NoBreak;기&nbsp;시&NoBreak;작 | 다 줄&NoBreak;어&NoBreak;드&NoBreak;는 거&NoBreak;리 | 그&NoBreak;때&numsp; 남&NoBreak;는 비&NoBreak;율 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;총&NoBreak;구&numsp;&numsp;<br>속&NoBreak;도 | 공&NoBreak;기 저&NoBreak;항&NoBreak;(1 m&NoBreak;마&NoBreak;다&NoBreak;) | 조&NoBreak;준&NoBreak;경 없&NoBreak;을 때 영&NoBreak;점 | 피&NoBreak;해&NoBreak;가 줄&NoBreak;기&nbsp;시&NoBreak;작 | 다 줄&NoBreak;어&NoBreak;드&NoBreak;는 거&NoBreak;리 | 그&NoBreak;때&numsp;<br>남&NoBreak;는<br>비&NoBreak;율 |
 |---|---|---|---|---|---|---|
 | 권총 | 380 m/s | 0.0024 | 50 m | 25 m | 70 m | 55% |
 | 리볼버 | 440 | 0.0019 | 50 | 32 | 95 | 60% |
@@ -86,7 +86,7 @@
 
 기본 퍼짐은 라디안이다. 도(°)로 적은 것은 셈한 값이고, 서서 멈춘 자세다.
 
-| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;기&NoBreak;본&numsp; 퍼&NoBreak;짐 | 그&NoBreak;냥 쏠&nbsp;때 | 조&NoBreak;준&NoBreak;할&nbsp;때 &numsp;배&NoBreak;율&NoBreak;(PC&nbsp;/&numsp; VR&nbsp;두&nbsp;손&NoBreak;) | 조&NoBreak;준&numsp; | &numsp;조&NoBreak;준&NoBreak;한&nbsp;첫&numsp; 발&NoBreak;(&NoBreak;배&NoBreak;율&NoBreak;) | 조&NoBreak;준&NoBreak;하&NoBreak;고 다 벌&NoBreak;어&NoBreak;졌&NoBreak;을 때 | 한&nbsp;발&NoBreak;에 벌&NoBreak;어&NoBreak;지&NoBreak;는 정&NoBreak;도 | 다 벌&NoBreak;어&NoBreak;지&NoBreak;면 더&NoBreak;해&NoBreak;지&NoBreak;는 몫 |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;기&NoBreak;본&numsp;<br>퍼&NoBreak;짐 | 그&NoBreak;냥 쏠&nbsp;때 | 조&NoBreak;준&NoBreak;할&nbsp;때<br>&numsp;배&NoBreak;율&NoBreak;(PC&nbsp;/&numsp;<br>VR&nbsp;두&nbsp;손&NoBreak;) | 조&NoBreak;준&numsp; | &numsp;조&NoBreak;준&NoBreak;한&nbsp;첫&numsp;<br>발&NoBreak;(&NoBreak;배&NoBreak;율&NoBreak;) | 조&NoBreak;준&NoBreak;하&NoBreak;고 다 벌&NoBreak;어&NoBreak;졌&NoBreak;을 때 | 한&nbsp;발&NoBreak;에 벌&NoBreak;어&NoBreak;지&NoBreak;는 정&NoBreak;도 | 다 벌&NoBreak;어&NoBreak;지&NoBreak;면 더&NoBreak;해&NoBreak;지&NoBreak;는 몫 |
 |---|---|---|---|---|---|---|---|---|
 | 권총 | 0.012 | 0.69° | 0.45 / 0.5 | 0.31° | 0.22° (0.7) | 0.84° | 0.34 | +170% |
 | 리볼버 | 0.0095 | 0.54° | 0.45 / 0.5 | 0.25° | 0.13° (0.55) | 0.88° | 0.8 | +260% |
@@ -102,7 +102,7 @@
 
 ### 총마다 다른 반동
 
-| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 반&NoBreak;동 계&NoBreak;수 | 한&nbsp;발&NoBreak;에 들&NoBreak;리&NoBreak;는 각&NoBreak;(&NoBreak;서&NoBreak;서&nbsp;/ &numsp;조&NoBreak;준&NoBreak;,&nbsp;셈&NoBreak;한&numsp; 값&NoBreak;) | 좌&NoBreak;우 흔&NoBreak;들&NoBreak;림 배&NoBreak;율 | 위&NoBreak;로 무&NoBreak;늬&nbsp;/ 옆&nbsp;무&NoBreak;늬&numsp; 길&NoBreak;이 | 돌&NoBreak;아&NoBreak;오&NoBreak;는 빠&NoBreak;르&NoBreak;기 | &numsp;진&NoBreak;동&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;성&NoBreak;격&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 반&NoBreak;동 계&NoBreak;수 | 한&nbsp;발&NoBreak;에<br>들&NoBreak;리&NoBreak;는<br>각&NoBreak;(&NoBreak;서&NoBreak;서&nbsp;/<br>&numsp;조&NoBreak;준&NoBreak;,&nbsp;셈&NoBreak;한&numsp;<br>값&NoBreak;) | 좌&NoBreak;우 흔&NoBreak;들&NoBreak;림 배&NoBreak;율 | 위&NoBreak;로<br>무&NoBreak;늬&nbsp;/<br>옆&nbsp;무&NoBreak;늬&numsp;<br>길&NoBreak;이 | 돌&NoBreak;아&NoBreak;오&NoBreak;는 빠&NoBreak;르&NoBreak;기 | &numsp;진&NoBreak;동&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;성&NoBreak;격&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 권총 | 0.5 | 0.77° / 0.54° | 1 | 3 / 7발 | 13 | 35 ms | – |
 | 리볼버 | 1.15 | 2.37° / 1.66° | 1 | 2 / 6 | 8.5 | 90 | 손목이 번쩍 들리고, 다 돌아온 다음에 쏴야 맞는다 |
@@ -118,7 +118,7 @@
 
 ### 꺼내기와 조준과 걸음
 
-| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 꺼&NoBreak;내&nbsp;드&NoBreak;는&nbsp;시&NoBreak;간 | 조&NoBreak;준&NoBreak;이&nbsp;붙&NoBreak;는 &numsp;&numsp;&numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(1&NoBreak;초&NoBreak;당&NoBreak;)&numsp;&numsp;&numsp; | &numsp;들&NoBreak;고&nbsp;걷&NoBreak;는&nbsp;속&NoBreak;도&nbsp;배&NoBreak;율&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&nbsp;밖&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | 꺼&NoBreak;내&nbsp;드&NoBreak;는&nbsp;시&NoBreak;간 | 조&NoBreak;준&NoBreak;이&nbsp;붙&NoBreak;는<br>&numsp;&numsp;&numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(1&NoBreak;초&NoBreak;당&NoBreak;)&numsp;&numsp;&numsp; | &numsp;들&NoBreak;고&nbsp;걷&NoBreak;는&nbsp;속&NoBreak;도&nbsp;배&NoBreak;율&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&nbsp;밖&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 권총 | 0.28초 | 21 | 1.00 | – |
 | 리볼버 | 0.36 | 17 | 1.00 | 부착물을 달 수 없다 |
@@ -142,7 +142,7 @@
 
 셈한 값이다. 체력 100인 상대를 피해가 줄지 않는 거리에서 같은 부위만 맞혔을 때다. 방탄은 새것이고 산탄은 8알이 모두 맞은 것으로 쳤다. 시간은 첫 발부터 마지막 발까지다.
 
-| &numsp;이&NoBreak;름&numsp; | &numsp;가&NoBreak;슴&numsp; 맨&NoBreak;몸 | 가&NoBreak;슴 조&NoBreak;끼&nbsp;1&numsp; | 가&NoBreak;슴 조&NoBreak;끼&nbsp;2&numsp; | 가&NoBreak;슴 조&NoBreak;끼&nbsp;3&numsp; | &numsp;머&NoBreak;리&numsp; 맨&NoBreak;몸 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;1 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;2 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;3 | 허&NoBreak;벅&NoBreak;지 |
+| &numsp;이&NoBreak;름&numsp; | &numsp;가&NoBreak;슴&numsp;<br>맨&NoBreak;몸 | 가&NoBreak;슴<br>조&NoBreak;끼&nbsp;1&numsp; | 가&NoBreak;슴<br>조&NoBreak;끼&nbsp;2&numsp; | 가&NoBreak;슴<br>조&NoBreak;끼&nbsp;3&numsp; | &numsp;머&NoBreak;리&numsp;<br>맨&NoBreak;몸 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;1 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;2 | 머&NoBreak;리 방&NoBreak;탄&NoBreak;모&nbsp;3 | 허&NoBreak;벅&NoBreak;지 |
 |---|---|---|---|---|---|---|---|---|---|
 | 권총 | 4발 0.53초 | 6발 0.88초 | 7발 1.06초 | 8발 1.24초 | 2발 0.18초 | 3발 0.35초 | 4발 0.53초 | 4발 0.53초 | 6발 0.88초 |
 | 리볼버 | 2 · 0.40 | 3 · 0.80 | 3 · 0.80 | 4 · 1.20 | 1 · 0 | 2 · 0.40 | 2 · 0.40 | 2 · 0.40 | 3 · 0.80 |
@@ -163,7 +163,7 @@
 
 희귀도 등급은 따로 없다. 물자 무리의 비중, 값어치, 빛기둥이 보이는 거리가 그 구실을 한다.
 
-| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;물&NoBreak;자&nbsp;무&NoBreak;리&nbsp;가&NoBreak;운&NoBreak;데&numsp;&numsp; 비&NoBreak;중 | 한&nbsp;판&NoBreak;에&nbsp;놓&NoBreak;이&NoBreak;는 수&NoBreak;(&NoBreak;물&NoBreak;자&nbsp;자&NoBreak;리 1,465&NoBreak;곳&NoBreak;일&nbsp;때&nbsp;셈&NoBreak;한&nbsp;값&NoBreak;) | 무&NoBreak;리&NoBreak;의&nbsp;값&NoBreak;어&NoBreak;치 | 빛&NoBreak;기&NoBreak;둥&NoBreak;이&nbsp;보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
+| &numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;물&NoBreak;자&nbsp;무&NoBreak;리&nbsp;가&NoBreak;운&NoBreak;데&numsp;&numsp;<br>비&NoBreak;중 | 한&nbsp;판&NoBreak;에&nbsp;놓&NoBreak;이&NoBreak;는 수&NoBreak;(&NoBreak;물&NoBreak;자&nbsp;자&NoBreak;리 1,465&NoBreak;곳&NoBreak;일&nbsp;때&nbsp;셈&NoBreak;한&nbsp;값&NoBreak;) | 무&NoBreak;리&NoBreak;의&nbsp;값&NoBreak;어&NoBreak;치 | 빛&NoBreak;기&NoBreak;둥&NoBreak;이&nbsp;보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
 |---|---|---|---|---|
 | 기관단총 | 9.4% | 약 102 | 0.6 | 130 m |
 | 돌격소총 | 7.3% | 약 80 | 1.1 | 130 m |
@@ -385,7 +385,7 @@
 
 ## 퍼짐을 바꾸는 것
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;퍼&NoBreak;짐&NoBreak;에&nbsp;미&NoBreak;치&NoBreak;는&numsp;&numsp; 영&NoBreak;향 |
+| &numsp;&numsp;&numsp;&numsp;&numsp;무&NoBreak;엇&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;퍼&NoBreak;짐&NoBreak;에&nbsp;미&NoBreak;치&NoBreak;는&numsp;&numsp;<br>영&NoBreak;향 |
 |---|---|
 | 걷기 | 최대 +15%(3.6 m/s까지 비례) |
 | 달리기 | 3.8 m/s부터 6.0 m/s까지 +50%가 더해진다 |
@@ -488,7 +488,7 @@
 
 ## 투척물 4종
 
-| 이&numsp;&ZeroWidthSpace;름 | &numsp;&numsp;&numsp;터&NoBreak;지&NoBreak;는&nbsp;때&numsp;&numsp;&numsp; | 던&NoBreak;지&NoBreak;는 &numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(+&numsp; 위&NoBreak;로&NoBreak;) | 살&NoBreak;짝&numsp; 던&NoBreak;질 때 | 떨&NoBreak;어&NoBreak;지&NoBreak;는 가&NoBreak;속&NoBreak;도 | 튀&NoBreak;는&numsp; 정&NoBreak;도 | 미&NoBreak;치&NoBreak;는&nbsp;범&NoBreak;위&numsp; | &numsp;&numsp;효&NoBreak;과&NoBreak;와&nbsp;시&NoBreak;간&numsp;&numsp;&numsp; |
+| 이&numsp;&ZeroWidthSpace;름 | &numsp;&numsp;&numsp;터&NoBreak;지&NoBreak;는&nbsp;때&numsp;&numsp;&numsp; | 던&NoBreak;지&NoBreak;는<br>&numsp;빠&NoBreak;르&NoBreak;기&NoBreak;(+&numsp;<br>위&NoBreak;로&NoBreak;) | 살&NoBreak;짝&numsp;<br>던&NoBreak;질<br>때 | 떨&NoBreak;어&NoBreak;지&NoBreak;는 가&NoBreak;속&NoBreak;도 | 튀&NoBreak;는&numsp;<br>정&NoBreak;도 | 미&NoBreak;치&NoBreak;는&nbsp;범&NoBreak;위&numsp; | &numsp;&numsp;효&NoBreak;과&NoBreak;와&nbsp;시&NoBreak;간&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|---|---|
 | 수류탄 | 핀을 뽑고 3.2초 | 초속 17 m + 3.6 | 7 + 2.6 | 13 m/s² | 0.38 | 8.5 m | 최대 115 |
 | 연막탄 | 4.2초. 1.1초가 지나고 멈춰 있으면 바로 | 15.5 + 3.7 | 6.4 + 2.5 | 13.5 | 0.26 | 연기 덩이 17개가 이루는 구름 | 1.5초 동안 퍼지고 18.5초에 다 사라진다 |
@@ -558,7 +558,7 @@
 
 - 세기는 `(1 − 거리/26)^0.75`에 바라보는 방향의 배율(0.16~1)과 1.2를 곱한 값이다(최대 1). 1.5 m 안이면 등을 돌려도 온전히 받는다. 연기 너머는 0.35배, 벽 뒤는 받지 않는다.
 
-| 거&NoBreak;리&NoBreak;(&NoBreak;셈&NoBreak;한&nbsp;값&NoBreak;) | &numsp;&numsp;바&NoBreak;라&NoBreak;볼&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp; 눈&NoBreak;부&NoBreak;신&nbsp;시&NoBreak;간 | &numsp;&numsp;등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp; 시&NoBreak;간 | 봇&NoBreak;이&nbsp;못&nbsp;보&NoBreak;는 &numsp;&numsp;시&NoBreak;간&NoBreak;(&NoBreak;바&NoBreak;라&NoBreak;볼&nbsp;때&nbsp;/&numsp;&numsp; 등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;) |
+| 거&NoBreak;리&NoBreak;(&NoBreak;셈&NoBreak;한&nbsp;값&NoBreak;) | &numsp;&numsp;바&NoBreak;라&NoBreak;볼&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp;<br>눈&NoBreak;부&NoBreak;신&nbsp;시&NoBreak;간 | &numsp;&numsp;등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;:&nbsp;세&NoBreak;기&nbsp;/&numsp;&numsp;<br>시&NoBreak;간 | 봇&NoBreak;이&nbsp;못&nbsp;보&NoBreak;는<br>&numsp;&numsp;시&NoBreak;간&NoBreak;(&NoBreak;바&NoBreak;라&NoBreak;볼&nbsp;때&nbsp;/&numsp;&numsp;<br>등&NoBreak;졌&NoBreak;을&nbsp;때&NoBreak;) |
 |---|---|---|---|
 | 2 m | 1.00 / 5.0초 | 0.18 / 1.4초 | 4.0 / 2.4초 |
 | 5 m | 1.00 / 5.0 | 0.16 / 1.2 | 4.0 / 2.4 |

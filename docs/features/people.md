@@ -261,7 +261,7 @@
 
 ### 아래옷 14벌
 
-| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;천&numsp;&numsp;&numsp; | &numsp;&numsp;밑&NoBreak;단&NoBreak;(&NoBreak;엉&NoBreak;덩&NoBreak;이&nbsp;관&NoBreak;절&numsp;&numsp; 아&NoBreak;래&NoBreak;,&nbsp;m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;천&numsp;&numsp;&numsp; | &numsp;&numsp;밑&NoBreak;단&NoBreak;(&NoBreak;엉&NoBreak;덩&NoBreak;이&nbsp;관&NoBreak;절&numsp;&numsp;<br>아&NoBreak;래&NoBreak;,&nbsp;m) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 0 | 긴 바지 | 능직 | 0.856 | 곧은 통, 신발 등에 걸리는 꺾임 6 mm |
 | 1 | 반바지와 양말 | 능직 | 0.375 | 줄 둘이 든 골지 양말 |
@@ -311,7 +311,7 @@
 
 ### 체형과 키
 
-| 체형 | 어&NoBreak;깨&NoBreak;·가&NoBreak;슴 옆 | 가&NoBreak;슴&numsp; 앞&NoBreak;뒤 | 허&NoBreak;리&numsp; 옆 | 배&nbsp;앞 | 등&NoBreak;허&numsp;&ZeroWidthSpace;리 뒤 | 골&NoBreak;반&numsp; 옆 | 엉&NoBreak;덩&numsp;&ZeroWidthSpace;이 뒤 | 위&NoBreak;팔&numsp; | 아&NoBreak;래&numsp;&ZeroWidthSpace;팔 | 허&NoBreak;벅&numsp;&ZeroWidthSpace;지 | 종&NoBreak;아&numsp;&ZeroWidthSpace;리 | 키 배&NoBreak;율 | 맞&numsp;&ZeroWidthSpace;는 몸 굵&ZeroWidthSpace;기 |
+| 체형 | 어&NoBreak;깨&NoBreak;·가&NoBreak;슴 옆 | 가&NoBreak;슴&numsp;<br>앞&NoBreak;뒤 | 허&NoBreak;리&numsp;<br>옆 | 배&nbsp;앞 | 등&NoBreak;허&numsp;&ZeroWidthSpace;리<br>뒤 | 골&NoBreak;반&numsp;<br>옆 | 엉&NoBreak;덩&numsp;&ZeroWidthSpace;이<br>뒤 | 위&NoBreak;팔&numsp; | 아&NoBreak;래&numsp;&ZeroWidthSpace;팔 | 허&NoBreak;벅&numsp;&ZeroWidthSpace;지 | 종&NoBreak;아&numsp;&ZeroWidthSpace;리 | 키 배&NoBreak;율 | 맞&numsp;&ZeroWidthSpace;는<br>몸<br>굵&ZeroWidthSpace;기 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 보통 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
 | 마른 | −4% | −6% | −8% | −8% | −7% | −6% | −8% | −10% | −8% | −10% | −8% | 1.012 | 0.93 |
@@ -425,7 +425,7 @@
 
 ### 서기, 걷기, 뛰기, 앉기
 
-| 걷&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp; 있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
+| 걷&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp;<br>있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
 |---|---|---|---|
 | 0.2 | 0.55 | 0.70 | 0.10 |
 | 0.7 | 0.72 | 0.655 | 0.22 |
@@ -433,7 +433,7 @@
 | 2.0 | 1.18 | 0.575 | 0.44 |
 | 2.6 | 1.40 | 0.55 | 0.47 |
 
-| 뛰&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp; 있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
+| 뛰&NoBreak;기&nbsp;빠&NoBreak;르&NoBreak;기&NoBreak;(m&NoBreak;/&NoBreak;s) | 1&NoBreak;초&nbsp;바&NoBreak;퀴&nbsp;수 | 디&NoBreak;딘&nbsp;몫 | 디&NoBreak;딜&nbsp;때&nbsp;발&NoBreak;이&nbsp;몸&nbsp;앞&NoBreak;에&numsp;<br>있&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(m) |
 |---|---|---|---|
 | 1.8 | 1.26 | 0.37 | 0.19 |
 | 2.4 | 1.32 | 0.34 | 0.24 |
@@ -782,7 +782,7 @@
 | 끈 | 56 | 90 |
 | 장신구 | 40 | 80 |
 
-| 삼&NoBreak;각&NoBreak;형&nbsp;/&nbsp;그&NoBreak;리&NoBreak;기&numsp; 호&NoBreak;출 | &numsp;&numsp;&numsp;&numsp;자&NoBreak;세&NoBreak;한&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;줄&NoBreak;인&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;먼&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;가&NoBreak;운&NoBreak;데&nbsp;벌 |
+| 삼&NoBreak;각&NoBreak;형&nbsp;/&nbsp;그&NoBreak;리&NoBreak;기&numsp;<br>호&NoBreak;출 | &numsp;&numsp;&numsp;&numsp;자&NoBreak;세&NoBreak;한&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;줄&NoBreak;인&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;먼&nbsp;벌&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 헤&NoBreak;드&NoBreak;셋&nbsp;가&NoBreak;운&NoBreak;데&nbsp;벌 |
 |---|---|---|---|---|
 | 몸 | 13,900~18,100 / 2 | 5,200~6,800 / 2 | 1,150~1,300 / 1(머리까지) | 5,100~5,900 / 1 |
 | 머리와 머리카락 | 12,600~18,000 / 4~5 | 4,600~5,900 / 3~5 | | |

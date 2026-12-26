@@ -67,7 +67,7 @@
 
 땅빛, 나무, 풀, 소리, 새가 모두 이 구분을 함께 쓴다.
 
-| &numsp;&numsp;풍&NoBreak;경&numsp;&numsp; | 이&NoBreak;름&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;인&NoBreak;가&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;물&nbsp;위&nbsp;땅&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp; 차&NoBreak;지&NoBreak;하&NoBreak;는&nbsp;몫 |
+| &numsp;&numsp;풍&NoBreak;경&numsp;&numsp; | 이&NoBreak;름&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;인&NoBreak;가&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;물&nbsp;위&nbsp;땅&NoBreak;에&NoBreak;서&numsp;&numsp;&numsp;&numsp;<br>차&NoBreak;지&NoBreak;하&NoBreak;는&nbsp;몫 |
 |---|---|---|---|
 | 솔숲 | pine | 북쪽(±130 m로 흔들리는 경계)이거나 잡음이 0.6을 넘는 곳 | 48.0% |
 | 풀밭 | meadow | 나머지 | 22.9% |
@@ -343,7 +343,7 @@
 
 실제 판의 하늘은 아래 [날씨와 시각](#날씨와-시각)을 따른다. 대기실과 연습장, 시험에서는 고정된 하늘 여덟 가지를 쓴다.
 
-| 번&NoBreak;호 | &numsp;&numsp;&numsp;하&NoBreak;늘&numsp;&numsp;&numsp; | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp; 끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을 곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| 번&NoBreak;호 | &numsp;&numsp;&numsp;하&NoBreak;늘&numsp;&numsp;&numsp; | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp;<br>끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을<br>곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 0 | 맑은 낮 | 80~460 | |
 | 1 | 해 질 녘 | 70~440 | |
@@ -425,7 +425,7 @@
 
 날씨 13가지
 
-| &numsp;&numsp;날&NoBreak;씨&numsp;&numsp; | &numsp;비&numsp; | 바&NoBreak;람 | 돌&NoBreak;풍 | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp; 끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을 곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;날&NoBreak;씨&numsp;&numsp; | &numsp;비&numsp; | 바&NoBreak;람 | 돌&NoBreak;풍 | 안&NoBreak;개&NoBreak;의&nbsp;가&NoBreak;까&NoBreak;운&nbsp;끝&NoBreak;~&NoBreak;먼&numsp;<br>끝&NoBreak;(m,&nbsp;기&NoBreak;기&nbsp;배&NoBreak;율&NoBreak;을<br>곱&NoBreak;하&NoBreak;기&nbsp;전&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;특&NoBreak;징&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 맑음 | 0 | 0.25 | 0.2 | 그 시각의 하늘 그대로 | |
 | 옅은 구름 | 0 | 0.36 | 0.2 | 그 시각의 하늘에 가깝다 | 새털구름 |
@@ -512,7 +512,7 @@
 
 큰 나무 13가지
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp; | 키&nbsp;m&numsp; | 수&NoBreak;관 반&NoBreak;지&NoBreak;름 m | 삼&NoBreak;각&NoBreak;형 수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp; 중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&nbsp;서&NoBreak;나&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp;&numsp; | 키&nbsp;m&numsp; | 수&NoBreak;관 반&NoBreak;지&NoBreak;름 m | 삼&NoBreak;각&NoBreak;형<br>수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp;<br>중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&nbsp;서&NoBreak;나&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|---|
 | 숲속 키 큰 솔 | pine1 | 9.6 | 2.35 | 722 / 188 | 솔숲 안쪽. 아래 줄기가 훤하다 |
 | 들에서 자란 솔 | pine2 | 8 | 2.5 | 822 / 220 | 숲 가장자리와 방풍림. 밑가지까지 넓다 |
@@ -529,7 +529,7 @@
 
 작은 것과 낮은 것
 
-| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;키&nbsp;m&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;삼&NoBreak;각&NoBreak;형&nbsp;수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp;&numsp; 중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;비&NoBreak;고&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;이&NoBreak;름&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;코&NoBreak;드&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;키&nbsp;m&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;삼&NoBreak;각&NoBreak;형&nbsp;수&NoBreak;(&NoBreak;가&NoBreak;까&NoBreak;이&nbsp;/&numsp;&numsp;<br>중&NoBreak;간&NoBreak;) | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;비&NoBreak;고&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|---|
 | 어린 솔 | pineS | 2.2 | 398 / 116 | 솔숲의 덤불 자리 |
 | 동백 | camellia | 3.1 | 642 / 54 | 붉은 꽃에 노란 술 |
@@ -616,7 +616,7 @@
 
 ### 새
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리 PC&NoBreak;(&NoBreak;헤&NoBreak;드&NoBreak;셋&NoBreak;은&nbsp;0.62&NoBreak;배&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
+| &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;갈&NoBreak;래&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리<br>PC&NoBreak;(&NoBreak;헤&NoBreak;드&NoBreak;셋&NoBreak;은&nbsp;0.62&NoBreak;배&NoBreak;)&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;하&NoBreak;는&nbsp;일&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; |
 |---|---|---|---|
 | 까마귀 떼 | 190 m | 들판의 맨땅 | 쪼고, 깡충거리고, 돌아서다가 놀라면 한꺼번에 날아오른다 |
 | 물가에 앉은 갈매기 떼 | 190 m | 해발 1.7 m 아래의 모래밭 | 까마귀와 같다 |
@@ -638,7 +638,7 @@
 
 ### 짐승과 물가의 작은 생물
 
-| &numsp;종&numsp; | 알&NoBreak;아&NoBreak;채&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(&NoBreak;서 있&NoBreak;을&nbsp;때&nbsp;+&nbsp;빠&NoBreak;르&NoBreak;기&nbsp;× 배&NoBreak;수&NoBreak;,&nbsp;웅&NoBreak;크&NoBreak;리&NoBreak;면&nbsp;곱&NoBreak;함&NoBreak;) | 걷&NoBreak;기&nbsp;/ 달&NoBreak;리&NoBreak;기&nbsp;m&NoBreak;/&NoBreak;s | 달&NoBreak;아&NoBreak;나&NoBreak;는&numsp; 거&NoBreak;리 | 총&NoBreak;소&NoBreak;리&NoBreak;에&numsp; 놀&NoBreak;라&NoBreak;는 거&NoBreak;리 | 깨&NoBreak;어&nbsp;있&NoBreak;는 &numsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋 | 삼&NoBreak;각&NoBreak;형&nbsp;수&numsp; |
+| &numsp;종&numsp; | 알&NoBreak;아&NoBreak;채&NoBreak;는&nbsp;거&NoBreak;리&NoBreak;(&NoBreak;서 있&NoBreak;을&nbsp;때&nbsp;+&nbsp;빠&NoBreak;르&NoBreak;기&nbsp;× 배&NoBreak;수&NoBreak;,&nbsp;웅&NoBreak;크&NoBreak;리&NoBreak;면&nbsp;곱&NoBreak;함&NoBreak;) | 걷&NoBreak;기&nbsp;/ 달&NoBreak;리&NoBreak;기&nbsp;m&NoBreak;/&NoBreak;s | 달&NoBreak;아&NoBreak;나&NoBreak;는&numsp;<br>거&NoBreak;리 | 총&NoBreak;소&NoBreak;리&NoBreak;에&numsp;<br>놀&NoBreak;라&NoBreak;는<br>거&NoBreak;리 | 깨&NoBreak;어&nbsp;있&NoBreak;는<br>&numsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp;<br>헤&NoBreak;드&NoBreak;셋 | 삼&NoBreak;각&NoBreak;형&nbsp;수&numsp; |
 |---|---|---|---|---|---|---|
 | 노루 | 15 + 2.7v, ×0.5 | 0.9 / 11.5 | 95 m | 120 m | 170 / 105 m | 546 |
 | 토끼 | 6.5 + 1.15v, ×0.45 | 1.4 / 12.5 | 55 m | 45 m | 90 / 60 m | 388 |
@@ -675,7 +675,7 @@
 - **나룻배와 부표**: 바다에 붙은 장소 10곳의 앞바다에서 물결에 까딱인다. 한 곳에 묶어 둔 나룻배(올라설 수 있다) 둘, 부표 셋까지다.
 - **물방울**: 유황 광산, 갱도 진지, 지열 발전소, 땅끝 포대, 물숨 포구의 낮은 천장에서 저마다 열 군데까지 듣고, 바닥에 물고리가 퍼진다.
 
-| 움&NoBreak;직&NoBreak;이&NoBreak;는&nbsp;것 | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp; 헤&NoBreak;드&NoBreak;셋 |
+| 움&NoBreak;직&NoBreak;이&NoBreak;는&nbsp;것 | 보&NoBreak;이&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;<br>헤&NoBreak;드&NoBreak;셋 |
 |---|---|
 | 깜박이는 등 | 1,100 / 420 m |
 | 식힘탑의 김 | 420 / 220 m |
@@ -687,7 +687,7 @@
 
 둘레를 떠다니는 작은 것. 모두 합쳐 56 / 26마리까지다.
 
-| &numsp;&numsp;&numsp;&numsp;&numsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;한&NoBreak;꺼&NoBreak;번&NoBreak;에&NoBreak;(PC&nbsp;/&numsp;&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋&NoBreak;) |
+| &numsp;&numsp;&numsp;&numsp;&numsp;것&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;언&NoBreak;제&numsp;&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;어&NoBreak;디&NoBreak;에&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;한&NoBreak;꺼&NoBreak;번&NoBreak;에&NoBreak;(PC&nbsp;/&numsp;&numsp;&numsp;<br>헤&NoBreak;드&NoBreak;셋&NoBreak;) |
 |---|---|---|---|
 | 나비(여섯 빛깔) | 낮. 비가 0.25, 폭풍이 0.4보다 약할 때 | 풀밭, 들, 억새밭, 늪, 솔숲 | 16 / 7 |
 | 잠자리 | 낮 | 민물 가 | 9 / 4 |
@@ -731,7 +731,7 @@
 
 헤드셋은 1초마다 초당 그린 장수를 보고 네 단계 사이를 오간다.
 
-| 단&NoBreak;계 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&NoBreak;림&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;풀&numsp;&numsp; | 화&NoBreak;면&nbsp;해&NoBreak;상&NoBreak;도 | 나&NoBreak;무&NoBreak;가&nbsp;간&NoBreak;단&NoBreak;한 모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;뀌&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
+| 단&NoBreak;계 | &numsp;&numsp;&numsp;&numsp;&numsp;&numsp;그&NoBreak;림&NoBreak;자&numsp;&numsp;&numsp;&numsp;&numsp;&numsp; | &numsp;풀&numsp;&numsp; | 화&NoBreak;면&nbsp;해&NoBreak;상&NoBreak;도 | 나&NoBreak;무&NoBreak;가&nbsp;간&NoBreak;단&NoBreak;한<br>모&NoBreak;습&NoBreak;으&NoBreak;로&nbsp;바&NoBreak;뀌&NoBreak;는&nbsp;거&NoBreak;리&numsp; |
 |---|---|---|---|---|
 | 0 | 켬. 두 프레임에 한 번 새로 그린다 | 100% | 100% | 그대로 |
 | 1 | 켬. 두 프레임에 한 번 | 60% | 90% | 1/1.1 |
@@ -787,7 +787,7 @@
 
 섬을 240 m 조각 10 × 10으로 나누고, 가장 높은 곳도 −4.5 m보다 깊은 조각은 만들지 않는다. 남는 조각은 69개다.
 
-| 단&NoBreak;계 | &numsp;칸&numsp;&numsp; | 조&NoBreak;각&nbsp;하&NoBreak;나&NoBreak;의 &numsp;삼&NoBreak;각&NoBreak;형&NoBreak;(&NoBreak;치&NoBreak;마&nbsp;포&NoBreak;함&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp;&numsp; 헤&NoBreak;드&NoBreak;셋 |
+| 단&NoBreak;계 | &numsp;칸&numsp;&numsp; | 조&NoBreak;각&nbsp;하&NoBreak;나&NoBreak;의<br>&numsp;삼&NoBreak;각&NoBreak;형&NoBreak;(&NoBreak;치&NoBreak;마&nbsp;포&NoBreak;함&NoBreak;)&numsp;&numsp; | &numsp;&numsp;&numsp;쓰&NoBreak;는&nbsp;거&NoBreak;리&nbsp;PC&nbsp;/&numsp;&numsp;&numsp;<br>헤&NoBreak;드&NoBreak;셋 |
 |---|---|---|---|
 | 0 | 3 m | 13,440 | 80 / 30 m 안 |
 | 1 | 6 m | 3,520 | 270 / 120 m 안 |

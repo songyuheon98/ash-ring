@@ -37,7 +37,7 @@
 
 방식마다의 규칙은 `modes.js`의 자료(`G.MODES`) 한 벌에 들어 있다. 폭풍 계획이 따로 없는 방식은 `zone.js`의 여덟 단계를 쓴다.
 
-| 방&NoBreak;식&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;의 이&NoBreak;름&NoBreak;) | 참가자 | &numsp;한&nbsp;편&numsp;&numsp; | 편&NoBreak;의&nbsp;수 | &numsp;폭&NoBreak;풍&numsp;&numsp; 계&NoBreak;획 | 물&NoBreak;자 양 | &numsp;&numsp;되&NoBreak;돌&NoBreak;아&NoBreak;오&NoBreak;는&nbsp;법&numsp;&numsp;&numsp; | &numsp;봉&NoBreak;화&numsp; | 열&NoBreak;리&NoBreak;는 곳 |
+| 방&NoBreak;식&NoBreak;(&NoBreak;코&NoBreak;드&NoBreak;의 이&NoBreak;름&NoBreak;) | 참가자 | &numsp;한&nbsp;편&numsp;&numsp; | 편&NoBreak;의&nbsp;수 | &numsp;폭&NoBreak;풍&numsp;&numsp;<br>계&NoBreak;획 | 물&NoBreak;자 양 | &numsp;&numsp;되&NoBreak;돌&NoBreak;아&NoBreak;오&NoBreak;는&nbsp;법&numsp;&numsp;&numsp; | &numsp;봉&NoBreak;화&numsp; | 열&NoBreak;리&NoBreak;는 곳 |
 |---|---|---|---|---|---|---|---|---|
 | 개인전 `solo` | 48 | 1 | 48 | 8단계(첫 원 1,250 m) | 1배 | 없음 | 없음 | 섬 전체 |
 | 2인조 `pairs` | 48 | 2 | 24 | 8단계 | 1배 | 일으켜 세우기, 봉화 한 번 | 있음 | 섬 전체 |
@@ -637,7 +637,7 @@ PC에서 땅 위를 다닐 때를 기준으로 적고, VR에서 다른 점은 �
 
 섬에 금고가 여섯 채 있다. 같은 표식의 열쇠를 찾아야 열린다.
 
-| 번&NoBreak;호&NoBreak;(&NoBreak;벽&NoBreak;의&nbsp;점&nbsp;수&NoBreak;) | &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;지&NoBreak;붕&NoBreak;에&nbsp;얹&NoBreak;힌&nbsp;것&numsp;&numsp;&numsp; | &numsp;먼&NoBreak;저&nbsp;고&NoBreak;르&NoBreak;는&nbsp;총&nbsp;두&numsp;&numsp; 자&NoBreak;루 | &numsp;선&NoBreak;반&NoBreak;에&nbsp;더&nbsp;있&NoBreak;는&nbsp;것&numsp;&numsp; |
+| 번&NoBreak;호&NoBreak;(&NoBreak;벽&NoBreak;의&nbsp;점&nbsp;수&NoBreak;) | &numsp;&numsp;&numsp;장&NoBreak;소&numsp;&numsp;&numsp; | &numsp;&numsp;&numsp;지&NoBreak;붕&NoBreak;에&nbsp;얹&NoBreak;힌&nbsp;것&numsp;&numsp;&numsp; | &numsp;먼&NoBreak;저&nbsp;고&NoBreak;르&NoBreak;는&nbsp;총&nbsp;두&numsp;&numsp;<br>자&NoBreak;루 | &numsp;선&NoBreak;반&NoBreak;에&nbsp;더&nbsp;있&NoBreak;는&nbsp;것&numsp;&numsp; |
 |---|---|---|---|---|
 | 1 | 갱도 진지 | 모래주머니, 잠망경 | 경기관총 + 돌격소총 또는 점사소총 | 방탄 수선 2, 수류탄 3, 구급상자, 붕대 4 |
 | 2 | 레이더 기지 | 접시 안테나 | 저격총 + 지정사수소총 | 4배·2배 조준경, 물약, 구급상자, 연막 2 |
