@@ -2,6 +2,7 @@
 * text=auto eol=lf
 *.jpg binary
 *.webp binary
+*.mp4 binary
 
 # 그림과 그물을 담은 자료 파일: 차이 보기와 언어 통계에서 뺀다
 js/pfrf*.js -diff linguist-generated
